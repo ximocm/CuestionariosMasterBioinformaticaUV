@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La seleccion positiva actua cuando:",
+    "opciones": [
+      "Una variante ventajosa aumenta de frecuencia",
+      "Una variante beneficiosa disminuye por tener mayor fitness",
+      "Una variante desventajosa aumenta solo por deriva sin ventaja",
+      "Todas las variantes tienen exactamente la misma aptitud"
+    ],
+    "correcta": 0,
+    "explicacion": "La seleccion positiva favorece variantes que aumentan la aptitud."
+  },
+  {
+    "id": 2,
+    "enunciado": "La seleccion purificadora tiende a:",
+    "opciones": [
+      "Mantener variantes deletereas a frecuencia intermedia",
+      "Eliminar variantes perjudiciales",
+      "Aumentar obligatoriamente dN/dS por encima de 1",
+      "Impedir toda mutacion"
+    ],
+    "correcta": 1,
+    "explicacion": "La seleccion purificadora conserva funcion eliminando cambios deletereos."
+  },
+  {
+    "id": 3,
+    "enunciado": "La diversidad nucleotidica pi representa:",
+    "opciones": [
+      "La probabilidad de que dos secuencias al azar difieran en una posicion",
+      "El numero total de sitios segregantes sin considerar frecuencias",
+      "La divergencia corregida entre especies bajo JC69",
+      "La frecuencia del alelo mayor en una posicion"
+    ],
+    "correcta": 0,
+    "explicacion": "pi es el promedio de diferencias por sitio entre pares de secuencias."
+  },
+  {
+    "id": 4,
+    "enunciado": "El estimador de Watterson se basa en:",
+    "opciones": [
+      "El numero de sitios segregantes",
+      "El promedio de diferencias pareadas entre secuencias",
+      "La frecuencia de cada alelo derivado en todos los sitios",
+      "La proporcion de haplotipos identicos en la muestra"
+    ],
+    "correcta": 0,
+    "explicacion": "theta_W = S / a_n, donde S es el numero de sitios segregantes."
+  },
+  {
+    "id": 5,
+    "enunciado": "Tajima D compara principalmente:",
+    "opciones": [
+      "pi y theta_W",
+      "theta_W y el numero total de haplotipos",
+      "pi observada y pi esperada bajo un modelo de codones",
+      "La frecuencia del alelo mayor y la tasa de recombinacion"
+    ],
+    "correcta": 0,
+    "explicacion": "Tajima D mide la diferencia estandarizada entre diversidad media y estimador basado en sitios segregantes.",
+    "imagen": "../assets/tema4_1/tema4_1_tajima_d.svg",
+    "imagenAlt": "Comparación entre pi y theta de Watterson en la prueba de Tajima D."
+  },
+  {
+    "id": 6,
+    "enunciado": "Un Tajima D negativo suele indicar:",
+    "opciones": [
+      "Exceso de variantes raras",
+      "Exceso de variantes intermedias",
+      "Ausencia total de polimorfismo",
+      "Un valor de pi mayor que theta_W"
+    ],
+    "correcta": 0,
+    "explicacion": "D < 0 puede deberse a expansion poblacional, seleccion positiva reciente o seleccion purificadora."
+  },
+  {
+    "id": 7,
+    "enunciado": "Un Tajima D positivo puede ser compatible con:",
+    "opciones": [
+      "Seleccion balanceadora o estructura poblacional",
+      "Expansion poblacional reciente con muchos singletons",
+      "Un barrido selectivo reciente completo sin estructura",
+      "Exceso de variantes raras respecto a theta_W"
+    ],
+    "correcta": 0,
+    "explicacion": "D > 0 refleja exceso de variantes intermedias, que puede aparecer por balanceadora, estructura o cuello de botella."
+  },
+  {
+    "id": 8,
+    "enunciado": "Fu y Li D* y F* usan informacion sobre:",
+    "opciones": [
+      "Mutaciones en ramas internas y externas o singletons",
+      "El contraste entre pi y theta_W usado por Tajima D",
+      "La frecuencia de haplotipos identicos sin polarizar mutaciones",
+      "La longitud de bloques haplotipicos alrededor de un SNP"
+    ],
+    "correcta": 0,
+    "explicacion": "Estas pruebas explotan la distribucion de mutaciones recientes y antiguas en la genealogia."
+  },
+  {
+    "id": 9,
+    "enunciado": "Un barrido selectivo tiende a producir alrededor del sitio seleccionado:",
+    "opciones": [
+      "Reduccion de diversidad y aumento de desequilibrio de ligamiento",
+      "Aumento uniforme de diversidad en todo el genoma",
+      "Eliminacion de todos los haplotipos largos",
+      "Solo variantes a frecuencia exactamente 0.5"
+    ],
+    "correcta": 0,
+    "explicacion": "La mutacion beneficiosa arrastra variantes ligadas, reduciendo variacion local."
+  },
+  {
+    "id": 10,
+    "enunciado": "La prueba HKA compara:",
+    "opciones": [
+      "Polimorfismo dentro de especies y divergencia entre especies entre loci",
+      "Polimorfismo y divergencia en un solo locus sin comparar loci",
+      "Polimorfismo entre loci sin usar divergencia entre especies",
+      "Divergencia entre especies en un locus sin medir polimorfismo"
+    ],
+    "correcta": 0,
+    "explicacion": "HKA detecta loci cuyo cociente polimorfismo/divergencia se desvía de lo esperado bajo neutralidad."
+  }
+]

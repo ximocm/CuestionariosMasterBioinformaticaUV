@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La recombinacion complica la inferencia filogenetica porque:",
+    "opciones": [
+      "Obliga a que todo el genoma comparta una unica genealogia",
+      "Diferentes regiones del genoma pueden tener historias evolutivas distintas",
+      "Hace que una sola topologia explique por igual todas las ventanas",
+      "Reduce siempre a cero la homoplasia entre regiones"
+    ],
+    "correcta": 1,
+    "explicacion": "Un recombinante es una secuencia mosaico: distintos fragmentos pueden apoyar arboles distintos."
+  },
+  {
+    "id": 2,
+    "enunciado": "La rueda dentada de Muller se refiere a:",
+    "opciones": [
+      "La acumulacion irreversible de mutaciones deletereas en poblaciones asexuales finitas",
+      "La recuperacion constante de genotipos libres de mutaciones por recombinacion sexual",
+      "La fijacion reversible de mutaciones beneficiosas en poblaciones infinitas",
+      "El aumento de diversidad neutral por apareamiento panmictico"
+    ],
+    "correcta": 0,
+    "explicacion": "Sin recombinacion, la clase con menor carga deleterea puede perderse por deriva y no reconstruirse."
+  },
+  {
+    "id": 3,
+    "enunciado": "Un virus segmentado como influenza puede generar variacion por:",
+    "opciones": [
+      "Reassortment de segmentos",
+      "Recombinacion homologica que fusiona todos los segmentos en uno",
+      "Coinfeccion que mantiene siempre juntos los segmentos parentales originales",
+      "Mutacion puntual exclusivamente, sin mezclar segmentos"
+    ],
+    "correcta": 0,
+    "explicacion": "En virus segmentados, segmentos completos pueden reordenarse cuando coinfectan variantes distintas."
+  },
+  {
+    "id": 4,
+    "enunciado": "Un punto de recombinacion es:",
+    "opciones": [
+      "Una posicion donde cambia la afinidad genealogica de una secuencia mosaico",
+      "Una posicion donde aumenta la calidad del alineamiento pero no cambia la genealogia",
+      "Un sitio variable aislado que define por si solo todo un clado",
+      "El limite de una ventana elegido al azar sin senal de cambio genealogico"
+    ],
+    "correcta": 0,
+    "explicacion": "A partir del punto de recombinacion, la secuencia puede parecerse mas a otro parental."
+  },
+  {
+    "id": 5,
+    "enunciado": "La discordancia filogenetica entre dos regiones del mismo genoma puede deberse a:",
+    "opciones": [
+      "Recombinacion",
+      "Mutacion recurrente",
+      "Error de alineamiento",
+      "Todas las anteriores"
+    ],
+    "correcta": 3,
+    "explicacion": "La recombinacion es una causa importante, pero no la unica explicacion de conflicto entre regiones."
+  },
+  {
+    "id": 6,
+    "enunciado": "La recombinacion puede producir falsos positivos en dN/dS porque:",
+    "opciones": [
+      "Mezcla historias evolutivas y puede simular cambios adaptativos concentrados",
+      "Impide que existan sustituciones no sinonimas",
+      "Hace que dS sea siempre cero",
+      "Hace que todos los sitios tengan el mismo omega verdadero"
+    ],
+    "correcta": 0,
+    "explicacion": "Modelos de seleccion pueden interpretar conflicto filogenetico como exceso de cambios no sinonimos."
+  },
+  {
+    "id": 7,
+    "enunciado": "SimPlot detecta recombinacion principalmente mediante:",
+    "opciones": [
+      "Comparacion de similitud por ventanas a lo largo del genoma",
+      "Comparacion de similitud en una unica ventana que cubre todo el genoma",
+      "Eleccion del mejor modelo de sustitucion para cada ventana",
+      "Conteo de sitios invariantes sin comparar secuencias parentales"
+    ],
+    "correcta": 0,
+    "explicacion": "SimPlot recorre el genoma y muestra cuando la query cambia de similitud hacia posibles parentales.",
+    "imagen": "../assets/tema4_recombinacion/tema4_recomb_simplot.svg",
+    "imagenAlt": "Gráfica SimPlot con similitud por ventanas y cambio de parental más similar."
+  },
+  {
+    "id": 8,
+    "enunciado": "MAXCHI usa principalmente:",
+    "opciones": [
+      "Pruebas chi-cuadrado por ventanas sobre patrones de sustitucion",
+      "Pruebas exactas sobre una sola columna sin ventanas",
+      "Comparacion de identidades por ventana sin estadistico chi-cuadrado",
+      "Estimacion de puntos de corte usando solo longitudes de rama"
+    ],
+    "correcta": 0,
+    "explicacion": "MAXCHI busca agrupamientos de sustituciones incompatibles con una historia no recombinante."
+  },
+  {
+    "id": 9,
+    "enunciado": "Una split network es util cuando:",
+    "opciones": [
+      "Las relaciones son perfectamente bifurcantes",
+      "Hay señales filogeneticas incompatibles por recombinacion o HGT",
+      "No hay variacion en el alineamiento",
+      "Solo hay un taxon"
+    ],
+    "correcta": 1,
+    "explicacion": "Las redes muestran conflicto que un arbol simple puede ocultar."
+  },
+  {
+    "id": 10,
+    "enunciado": "El parametro rho de recombinacion poblacional en diploides se expresa como:",
+    "opciones": [
+      "rho = 2Ne r en diploides",
+      "rho = 4Ne r",
+      "rho = Ne r / 4",
+      "rho = c / mu sin depender de Ne"
+    ],
+    "correcta": 1,
+    "explicacion": "rho combina tamano efectivo y tasa de recombinacion por generacion."
+  }
+]

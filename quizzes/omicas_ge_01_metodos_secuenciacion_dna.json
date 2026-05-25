@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "enunciado": "El método de Sanger se basa en:",
+    "opciones": [
+      "Terminación de cadena por incorporación de ddNTPs",
+      "Ligación sucesiva de oligonucleótidos marcados",
+      "Detección de cambios de pH durante cada incorporación",
+      "Lectura directa de DNA al atravesar un nanoporo"
+    ],
+    "correcta": 0,
+    "explicacion": "Los ddNTPs impiden continuar la elongación."
+  },
+  {
+    "id": 2,
+    "enunciado": "Un ddNTP termina la síntesis porque:",
+    "opciones": [
+      "Bloquea el cebador al unirse sólo al extremo 5'",
+      "Carece de grupo 3'-OH",
+      "No puede aparearse con ninguna base del molde",
+      "Degrada la polimerasa tras incorporarse"
+    ],
+    "correcta": 1,
+    "explicacion": "Sin 3'-OH no puede añadirse el siguiente nucleótido."
+  },
+  {
+    "id": 3,
+    "enunciado": "En el Sanger original se hacían cuatro reacciones para:",
+    "opciones": [
+      "Separar lecturas largas, medianas, cortas y no amplificadas",
+      "Probar cuatro polimerasas con distinta fidelidad",
+      "Usar un ddNTP diferente en cada reacción",
+      "Generar cuatro genotecas independientes del mismo DNA"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada reacción revelaba terminaciones en una base concreta."
+  },
+  {
+    "id": 4,
+    "enunciado": "La automatización de Sanger incorporó:",
+    "opciones": [
+      "Amplificación clonal en una superficie de flujo",
+      "Lectura por cambios de corriente iónica",
+      "Incorporación reversible de nucleótidos bloqueados",
+      "ddNTPs fluorescentes y electroforesis capilar"
+    ],
+    "correcta": 3,
+    "explicacion": "Esto permitió detectar las cuatro bases en una sola reacción."
+  },
+  {
+    "id": 5,
+    "enunciado": "En Sanger automatizado, el color de fluorescencia indica:",
+    "opciones": [
+      "La base terminal del fragmento",
+      "La longitud total del cromosoma secuenciado",
+      "La especie de la que procede la muestra",
+      "El valor de calidad de todo el electroferograma"
+    ],
+    "correcta": 0,
+    "explicacion": "El orden de señales reconstruye la secuencia."
+  },
+  {
+    "id": 6,
+    "enunciado": "FASTA identifica sus cabeceras mediante:",
+    "opciones": [
+      "Una línea que empieza por el símbolo @",
+      "Una línea que empieza por el símbolo >",
+      "Una línea que empieza por un valor de calidad",
+      "Una línea que contiene siempre cuatro columnas"
+    ],
+    "correcta": 1,
+    "explicacion": "Después de la cabecera aparecen las líneas de secuencia."
+  },
+  {
+    "id": 7,
+    "enunciado": "Un archivo multifasta contiene:",
+    "opciones": [
+      "Una sola secuencia acompañada de calidades Phred",
+      "Una tabla binaria de alineamientos comprimidos",
+      "Varias secuencias FASTA concatenadas",
+      "Lecturas pareadas codificadas en dos colores"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada nueva secuencia empieza con una cabecera propia."
+  },
+  {
+    "id": 8,
+    "enunciado": "FASTQ almacena conjuntamente:",
+    "opciones": [
+      "Sólo cabeceras y secuencias sin información de error",
+      "Alineamientos contra una referencia y coordenadas genómicas",
+      "Contigs ensamblados y huecos estimados entre ellos",
+      "Secuencia y valores de calidad por base"
+    ],
+    "correcta": 3,
+    "explicacion": "Es el formato estándar de muchas plataformas de secuenciación masiva."
+  },
+  {
+    "id": 9,
+    "enunciado": "Un Q20 equivale aproximadamente a:",
+    "opciones": [
+      "Una probabilidad de error del 1 %",
+      "Una probabilidad de error del 20 %",
+      "Veinte nucleótidos leídos sin ningún error posible",
+      "Una cobertura media de veinte lecturas por base"
+    ],
+    "correcta": 0,
+    "explicacion": "El PDF lo considera una calidad adecuada."
+  },
+  {
+    "id": 10,
+    "enunciado": "La secuenciación de segunda generación también se denomina:",
+    "opciones": [
+      "Secuenciación manual por gel de poliacrilamida",
+      "Secuenciación masiva en paralelo o high-throughput sequencing",
+      "Secuenciación de molécula única sin amplificación",
+      "Cartografía física basada en clones BAC"
+    ],
+    "correcta": 1,
+    "explicacion": "Su rasgo clave es generar muchas lecturas simultáneamente."
+  },
+  {
+    "id": 11,
+    "enunciado": "Una limitación típica de NGS de segunda generación es:",
+    "opciones": [
+      "No produce suficientes lecturas para cubrir un genoma",
+      "Requiere leer cromosomas completos sin fragmentación",
+      "Lecturas más cortas que Sanger",
+      "Sólo puede secuenciar RNA y no DNA"
+    ],
+    "correcta": 2,
+    "explicacion": "El gran volumen de datos compensa parcialmente la menor longitud."
+  },
+  {
+    "id": 12,
+    "enunciado": "En NGS de segunda generación se amplifica porque:",
+    "opciones": [
+      "La polimerasa necesita convertir DNA en RNA antes de leerlo",
+      "El formato FASTQ exige duplicar cada lectura",
+      "Las bases sólo emiten señal si están metiladas",
+      "La detección de moléculas individuales no tenía suficiente señal"
+    ],
+    "correcta": 3,
+    "explicacion": "Se generan polonias o clusters clonales."
+  },
+  {
+    "id": 13,
+    "enunciado": "La PCR en emulsión amplifica:",
+    "opciones": [
+      "Fragmentos unidos a perlas dentro de gotículas acuosas",
+      "Fragmentos arqueados entre cebadores fijos de una flow cell",
+      "Moléculas individuales sin ningún paso de amplificación",
+      "Cromosomas enteros dentro de bacterias artificiales"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada gotícula funciona como microreactor independiente."
+  },
+  {
+    "id": 14,
+    "enunciado": "La PCR puente genera:",
+    "opciones": [
+      "Lecturas aisladas en perlas suspendidas en emulsión",
+      "Clusters de moléculas idénticas sobre una superficie sólida",
+      "Fragmentos terminados por ddNTPs en cuatro tubos",
+      "Moléculas que atraviesan poros proteicos sin síntesis"
+    ],
+    "correcta": 1,
+    "explicacion": "Los fragmentos se arquean entre oligonucleótidos inmovilizados."
+  },
+  {
+    "id": 15,
+    "enunciado": "Los adaptadores en una genoteca sirven para:",
+    "opciones": [
+      "Eliminar todos los errores de la polimerasa durante la lectura",
+      "Convertir automáticamente lecturas cortas en contigs completos",
+      "Permitir amplificación y secuenciación con cebadores definidos",
+      "Impedir que los fragmentos se unan a la superficie de secuenciación"
+    ],
+    "correcta": 2,
+    "explicacion": "Se ligan a los extremos de los fragmentos."
+  },
+  {
+    "id": 16,
+    "enunciado": "La secuenciación paired-end consiste en:",
+    "opciones": [
+      "Leer dos moléculas no relacionadas de muestras distintas",
+      "Leer una sola base de cada fragmento circularizado",
+      "Secuenciar sólo fragmentos que contienen adaptadores idénticos",
+      "Leer los dos extremos de un mismo fragmento"
+    ],
+    "correcta": 3,
+    "explicacion": "Ayuda a ubicar lecturas y resolver regiones repetidas."
+  },
+  {
+    "id": 17,
+    "enunciado": "Mate-pair sequencing se usa para:",
+    "opciones": [
+      "Obtener información de extremos separados por distancias mayores",
+      "Leer los dos extremos de fragmentos cortos sin separación larga",
+      "Evitar por completo la preparación de genotecas",
+      "Secuenciar únicamente fragmentos de inserto muy corto"
+    ],
+    "correcta": 0,
+    "explicacion": "Requiere fragmentos grandes y pasos adicionales como circularización."
+  },
+  {
+    "id": 18,
+    "enunciado": "La pirosecuenciación detecta:",
+    "opciones": [
+      "Fluorescencia de terminadores reversibles tras cada ciclo",
+      "Luz producida tras la liberación de PPi por incorporación de nucleótidos",
+      "Cambios de corriente generados al atravesar un nanoporo",
+      "Fragmentos separados por electroforesis capilar"
+    ],
+    "correcta": 1,
+    "explicacion": "ATP sulfurilasa y luciferasa convierten la incorporación en señal luminosa."
+  },
+  {
+    "id": 19,
+    "enunciado": "En pirosecuenciación, la apirasa sirve para:",
+    "opciones": [
+      "Añadir adaptadores a los extremos de los fragmentos",
+      "Bloquear reversiblemente el extremo 3' de cada nucleótido",
+      "Degradar dNTPs no incorporados antes del siguiente ciclo",
+      "Convertir la señal luminosa en señal de pH"
+    ],
+    "correcta": 2,
+    "explicacion": "Esto reinicia el sistema para añadir el siguiente nucleótido."
+  },
+  {
+    "id": 20,
+    "enunciado": "Ion Torrent detecta:",
+    "opciones": [
+      "Luz emitida por luciferasa tras liberar PPi",
+      "Fluoróforos unidos a terminadores reversibles",
+      "Pulsos de fluorescencia en una cavidad SMRT",
+      "Protones liberados durante la polimerización"
+    ],
+    "correcta": 3,
+    "explicacion": "Es una secuenciación por síntesis no óptica."
+  },
+  {
+    "id": 21,
+    "enunciado": "La principal ventaja técnica de Ion Torrent es:",
+    "opciones": [
+      "No requerir detección óptica",
+      "Leer moléculas nativas sin polimerasa",
+      "Usar ddNTPs para producir fragmentos terminados",
+      "Resolver homopolímeros sin ambigüedad en cualquier longitud"
+    ],
+    "correcta": 0,
+    "explicacion": "Usa semiconductores para detectar cambios de pH."
+  },
+  {
+    "id": 22,
+    "enunciado": "La secuenciación por ligación tipo SOLiD usa:",
+    "opciones": [
+      "Nucleótidos reversiblemente bloqueados incorporados por polimerasa",
+      "Oligonucleótidos marcados y un código de colores",
+      "Protones detectados por sensores semiconductores",
+      "Paso directo de una hebra por un nanoporo"
+    ],
+    "correcta": 1,
+    "explicacion": "Cada posición se evalúa mediante rondas de ligación."
+  },
+  {
+    "id": 23,
+    "enunciado": "El colour space de SOLiD permite:",
+    "opciones": [
+      "Leer bases sin necesidad de ligación ni cebadores",
+      "Convertir automáticamente lecturas cortas en lecturas largas",
+      "Distinguir mejor errores de secuencia y SNPs",
+      "Eliminar la preparación de genotecas con adaptadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada posición puede evaluarse más de una vez."
+  },
+  {
+    "id": 24,
+    "enunciado": "La tercera generación se caracteriza por:",
+    "opciones": [
+      "Usar exclusivamente electroforesis capilar",
+      "Necesitar siempre clusters clonales densos",
+      "Generar sólo lecturas ultracortas de pocos nucleótidos",
+      "Secuenciar moléculas individuales"
+    ],
+    "correcta": 3,
+    "explicacion": "Reduce la dependencia de amplificación clonal."
+  },
+  {
+    "id": 25,
+    "enunciado": "PacBio SMRT se basa en:",
+    "opciones": [
+      "Observar en tiempo real la incorporación de nucleótidos por una polimerasa",
+      "Medir protones liberados en una celda semiconductora",
+      "Separar fragmentos terminados por ddNTPs en capilares",
+      "Ligar oligonucleótidos marcados en ciclos de dos bases"
+    ],
+    "correcta": 0,
+    "explicacion": "La señal se registra a nivel de molécula individual."
+  },
+  {
+    "id": 26,
+    "enunciado": "Oxford Nanopore infiere la secuencia mediante:",
+    "opciones": [
+      "Terminadores fluorescentes separados por electroforesis",
+      "Cambios de corriente al pasar la molécula por un nanoporo",
+      "Luz generada por la acción de luciferasa",
+      "Clusters clonales formados por PCR puente"
+    ],
+    "correcta": 1,
+    "explicacion": "La señal depende de las bases que atraviesan el poro."
+  },
+  {
+    "id": 27,
+    "enunciado": "Una ventaja de lecturas largas es:",
+    "opciones": [
+      "Reducir siempre la tasa de error bruto a cero",
+      "Eliminar la necesidad de cobertura en cualquier proyecto",
+      "Facilitar ensamblajes y resolución de repeticiones",
+      "Impedir la detección de variantes estructurales"
+    ],
+    "correcta": 2,
+    "explicacion": "Las lecturas largas ayudan a atravesar regiones repetitivas."
+  },
+  {
+    "id": 28,
+    "enunciado": "Una desventaja frecuente de tecnologías de molécula única tempranas fue:",
+    "opciones": [
+      "Imposibilidad de generar lecturas largas",
+      "Necesidad de cuatro reacciones separadas por base",
+      "Ausencia completa de señal durante la secuenciación",
+      "Mayor tasa de error bruto que Sanger"
+    ],
+    "correcta": 3,
+    "explicacion": "La longitud de lectura no elimina la necesidad de corrección."
+  },
+  {
+    "id": 29,
+    "enunciado": "La tecnología Nextera usa:",
+    "opciones": [
+      "Una transposasa Tn5 modificada para fragmentar y añadir adaptadores",
+      "Apirasa para degradar nucleótidos tras cada incorporación",
+      "Nanoporos proteicos para leer moléculas intactas",
+      "Cuatro reacciones independientes con ddNTPs no marcados"
+    ],
+    "correcta": 0,
+    "explicacion": "La tagmentación simplifica la preparación de genotecas."
+  },
+  {
+    "id": 30,
+    "enunciado": "La elección de plataforma depende de:",
+    "opciones": [
+      "Sólo de si el archivo final será FASTA o FASTQ",
+      "Longitud de lectura, error, coste, rendimiento y aplicación",
+      "Únicamente del color de los fluoróforos disponibles",
+      "De usar siempre la tecnología más reciente sin evaluar el objetivo"
+    ],
+    "correcta": 1,
+    "explicacion": "No existe una plataforma universalmente óptima."
+  }
+]

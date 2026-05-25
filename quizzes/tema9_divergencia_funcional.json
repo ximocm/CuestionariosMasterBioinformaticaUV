@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La divergencia funcional describe:",
+    "opciones": [
+      "La adquisicion de diferencias funcionales entre genes o proteinas homologas",
+      "La conservacion estricta de la misma funcion en todos los homologos",
+      "La acumulacion de diferencias neutrales sin impacto funcional",
+      "La separacion de genes no homologos por ausencia de ancestro comun"
+    ],
+    "correcta": 0,
+    "explicacion": "Genes homologos pueden cambiar funcion, expresion, interacciones o tasas evolutivas."
+  },
+  {
+    "id": 2,
+    "enunciado": "Una familia genica esta formada por:",
+    "opciones": [
+      "Genes homologos derivados de un ancestro comun",
+      "Genes sin relacion evolutiva",
+      "Solo genes transferidos horizontalmente",
+      "Exclusivamente pseudogenes"
+    ],
+    "correcta": 0,
+    "explicacion": "Las familias genicas reflejan descendencia con modificacion a nivel molecular."
+  },
+  {
+    "id": 3,
+    "enunciado": "La WGD es:",
+    "opciones": [
+      "Duplicacion completa del genoma",
+      "Duplicacion de un unico gen por retrotransposicion",
+      "Duplicacion de un segmento cromosomico pequeno",
+      "Perdida completa de una copia tras una duplicacion local"
+    ],
+    "correcta": 0,
+    "explicacion": "Whole Genome Duplication duplica simultaneamente todos los genes y redes."
+  },
+  {
+    "id": 4,
+    "enunciado": "La hipotesis del balance de dosis indica que:",
+    "opciones": [
+      "Duplicar solo una parte de un complejo puede alterar proporciones y ser deletereo",
+      "Toda duplicacion es siempre ventajosa",
+      "Los genes sin interacciones son imposibles de duplicar",
+      "La dosis no afecta al fitness"
+    ],
+    "correcta": 0,
+    "explicacion": "Complejos y redes requieren proporciones adecuadas entre componentes.",
+    "imagen": "../assets/tema9_divergencia_funcional/tema9_balance_dosis.svg",
+    "imagenAlt": "Complejo proteico equilibrado que se desequilibra al duplicar solo un componente."
+  },
+  {
+    "id": 5,
+    "enunciado": "La neofuncionalizacion consiste en:",
+    "opciones": [
+      "Adquisicion de una nueva funcion por una copia duplicada",
+      "Reparto de funciones ancestrales entre las dos copias",
+      "Conservacion de la funcion ancestral por ambas copias sin cambios",
+      "Pseudogenizacion inmediata de la copia nueva"
+    ],
+    "correcta": 0,
+    "explicacion": "Una copia mantiene la funcion ancestral y otra puede adquirir una funcion nueva."
+  },
+  {
+    "id": 6,
+    "enunciado": "La subfuncionalizacion ocurre cuando:",
+    "opciones": [
+      "Copias duplicadas reparten funciones ancestrales",
+      "Una copia adquiere necesariamente una funcion completamente nueva",
+      "No hay duplicacion previa",
+      "Ambas copias conservan todas las funciones ancestrales sin especializacion"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada copia pierde parte de las subfunciones originales, pero juntas conservan el conjunto."
+  },
+  {
+    "id": 7,
+    "enunciado": "La conversion genica entre paralogos tiende a:",
+    "opciones": [
+      "Homogeneizar copias y retrasar su divergencia",
+      "Aumentar siempre la diferencia funcional",
+      "Eliminar la posibilidad de recombinacion",
+      "Convertir paralogos en ortologos"
+    ],
+    "correcta": 0,
+    "explicacion": "La conversion genica puede mantener copias parecidas pese a su origen por duplicacion."
+  },
+  {
+    "id": 8,
+    "enunciado": "La divergencia regulatoria implica cambios en:",
+    "opciones": [
+      "Cuando, donde o cuanto se expresa un gen",
+      "Solo la secuencia codificante sin afectar niveles de expresion",
+      "Cambios en el numero de copias sin variar patrones de expresion",
+      "Sustituciones sinonimas sin efecto sobre elementos reguladores"
+    ],
+    "correcta": 0,
+    "explicacion": "Cambios de expresion pueden generar diferencias funcionales sin grandes cambios proteicos."
+  },
+  {
+    "id": 9,
+    "enunciado": "La coevolucion molecular puede detectarse buscando:",
+    "opciones": [
+      "Cambios correlacionados entre posiciones o moleculas que interactuan",
+      "Independencia completa entre todos los sitios del alineamiento",
+      "Patrones de sustitucion no correlacionados entre residuos en contacto",
+      "Conservacion absoluta de una posicion sin cambios compensatorios"
+    ],
+    "correcta": 0,
+    "explicacion": "Posiciones en contacto pueden mostrar cambios compensatorios o informacion mutua."
+  },
+  {
+    "id": 10,
+    "enunciado": "Las categorias funcionales mas propensas a divergencia suelen estar relacionadas con:",
+    "opciones": [
+      "Interaccion con el ambiente, defensa, metabolismo o superficie celular",
+      "Procesamiento informacional altamente conservado exclusivamente",
+      "Genes ribosomales universales siempre invariantes",
+      "Ausencia de seleccion natural"
+    ],
+    "correcta": 0,
+    "explicacion": "Funciones ligadas al ambiente y defensa cambian mas por adaptacion a nichos y presiones externas."
+  }
+]

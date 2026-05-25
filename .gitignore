@@ -1,0 +1,5 @@
+textos_*/
+pdfs/
+*.pdf
+quizz-httpd.service
+*.sh

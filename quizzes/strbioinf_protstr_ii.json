@@ -1,0 +1,506 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La predicción estructural es necesaria porque:",
+    "opciones": [
+      "Las estructuras experimentales se obtienen más rápido que las secuencias",
+      "Todas las proteínas tienen ya estructura resuelta",
+      "Es mucho más fácil obtener secuencias que estructuras experimentales",
+      "Las secuencias no contienen ninguna pista estructural"
+    ],
+    "correcta": 2,
+    "explicacion": "La avalancha de secuencias supera la capacidad experimental de resolver estructuras."
+  },
+  {
+    "id": 2,
+    "enunciado": "Una predicción 1D de proteínas puede dar:",
+    "opciones": [
+      "Coordenadas atómicas completas de todos los átomos",
+      "Estructura cuaternaria exacta de un complejo",
+      "Trayectoria dinámica completa en solución",
+      "Estados de estructura secundaria, accesibilidad o regiones transmembrana"
+    ],
+    "correcta": 3,
+    "explicacion": "Las predicciones 1D asignan etiquetas o valores por residuo."
+  },
+  {
+    "id": 3,
+    "enunciado": "Predecir estructura secundaria ayuda a:",
+    "opciones": [
+      "Restringir y guiar la predicción 3D",
+      "Aumentar el espacio de conformaciones posibles",
+      "Sustituir completamente un modelo 3D experimental",
+      "Ignorar patrones locales de la cadena"
+    ],
+    "correcta": 0,
+    "explicacion": "Reduce el espacio de plegamientos posibles."
+  },
+  {
+    "id": 4,
+    "enunciado": "Una razón para predecir rasgos 1D aunque no haya modelo 3D es:",
+    "opciones": [
+      "Todo rasgo funcional requiere coordenadas atómicas completas",
+      "Algunas funciones se asocian a motivos locales o regiones desordenadas",
+      "Los motivos locales nunca aportan información funcional",
+      "Las regiones desordenadas siempre carecen de función"
+    ],
+    "correcta": 1,
+    "explicacion": "No siempre se necesita un modelo 3D completo."
+  },
+  {
+    "id": 5,
+    "enunciado": "Chou-Fasman representa una etapa temprana basada en:",
+    "opciones": [
+      "Redes profundas entrenadas con MSAs grandes",
+      "Plantillas estructurales completas de homólogos",
+      "Propensiones de aminoácidos a formar estructuras secundarias",
+      "Potenciales cuánticos para todos los átomos"
+    ],
+    "correcta": 2,
+    "explicacion": "Los métodos iniciales usaban preferencias estadísticas de residuos."
+  },
+  {
+    "id": 6,
+    "enunciado": "GOR introdujo información de:",
+    "opciones": [
+      "Plantillas tridimensionales de complejos",
+      "Covarianza directa entre proteínas completas",
+      "Difracción experimental de cristales",
+      "Ventanas locales de secuencia para predecir estructura secundaria"
+    ],
+    "correcta": 3,
+    "explicacion": "Considera el contexto local alrededor de cada residuo."
+  },
+  {
+    "id": 7,
+    "enunciado": "Una limitación de métodos basados sólo en ventanas locales es:",
+    "opciones": [
+      "No capturan contactos 3D de largo alcance",
+      "Sólo funcionan con estructuras cristalinas",
+      "Predicen coordenadas atómicas con demasiada precisión",
+      "Ignoran la identidad de los aminoácidos vecinos"
+    ],
+    "correcta": 0,
+    "explicacion": "La estructura final depende también de interacciones distantes."
+  },
+  {
+    "id": 8,
+    "enunciado": "El uso de alineamientos múltiples mejoró la predicción secundaria porque:",
+    "opciones": [
+      "Eliminan la necesidad de conocer la secuencia",
+      "Aporta perfiles evolutivos y conservación de patrones",
+      "Aportan coordenadas 3D experimentales directas",
+      "Convierten residuos en estados secundarios sin entrenamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "Las posiciones equivalentes de homologos contienen señal estructural."
+  },
+  {
+    "id": 9,
+    "enunciado": "PHD y JPred se relacionan con:",
+    "opciones": [
+      "Modelado de cadenas laterales por rotámeros",
+      "Docking físico de complejos proteicos",
+      "Predicción de estructura secundaria usando perfiles y redes/consenso",
+      "Cálculo de RMSD entre modelos 3D"
+    ],
+    "correcta": 2,
+    "explicacion": "Son ejemplos históricos de servidores/métodos de estructura secundaria."
+  },
+  {
+    "id": 10,
+    "enunciado": "La accesibilidad al solvente indica:",
+    "opciones": [
+      "La posición 3D exacta de cada átomo",
+      "La identidad exacta del ligando unido",
+      "La orientación absoluta de todo el complejo",
+      "Si un residuo está enterrado o expuesto"
+    ],
+    "correcta": 3,
+    "explicacion": "Es una propiedad 1D derivable de estructuras 3D o predecible desde secuencia."
+  },
+  {
+    "id": 11,
+    "enunciado": "DSSP se usa para:",
+    "opciones": [
+      "Asignar estructura secundaria y accesibilidad a partir de una estructura 3D",
+      "Predecir estructura secundaria sin estructura 3D",
+      "Construir MSAs para AlphaFold",
+      "Elegir plantillas de modelado por homología"
+    ],
+    "correcta": 0,
+    "explicacion": "DSSP define estados desde geometría y enlaces de hidrógeno."
+  },
+  {
+    "id": 12,
+    "enunciado": "Las predicciones de accesibilidad suelen usar métodos similares a:",
+    "opciones": [
+      "Cristalografía de rayos X exclusivamente",
+      "Predicción de estructura secundaria",
+      "Alineamiento estructural por RMSD",
+      "Docking proteína-proteína"
+    ],
+    "correcta": 1,
+    "explicacion": "Comparten historia: propensiones, ventanas, perfiles y redes."
+  },
+  {
+    "id": 13,
+    "enunciado": "La predicción de regiones transmembrana se apoya en:",
+    "opciones": [
+      "Picos de RMN de largo alcance",
+      "Distribución de codones sin traducir",
+      "Patrones hidrofóbicos compatibles con membrana",
+      "Abundancia de residuos cargados en el núcleo lipídico"
+    ],
+    "correcta": 2,
+    "explicacion": "Las hélices transmembrana suelen ser segmentos hidrofóbicos."
+  },
+  {
+    "id": 14,
+    "enunciado": "Las predicciones de modificaciones postraduccionales son predicciones 1D porque:",
+    "opciones": [
+      "Generan coordenadas atómicas completas de la modificación",
+      "Requieren siempre una estructura experimental de la proteína",
+      "Predicen una única conformación global de todo el complejo",
+      "Asignan probabilidad o etiqueta a posiciones concretas de la secuencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Ejemplos: miristoilación o sulfatación."
+  },
+  {
+    "id": 15,
+    "enunciado": "Los métodos 3D ab initio puros usan como entrada:",
+    "opciones": [
+      "Sólo la secuencia y principios fisicoquímicos",
+      "Una plantilla estructural de alta identidad",
+      "Un mapa de contactos experimental completo",
+      "La estructura resuelta del homólogo más cercano"
+    ],
+    "correcta": 0,
+    "explicacion": "Se basan en potenciales e interacción atómica."
+  },
+  {
+    "id": 16,
+    "enunciado": "Una limitación de ab initio puro es:",
+    "opciones": [
+      "Depende obligatoriamente de una plantilla conocida",
+      "Alto coste computacional y acumulación de errores en potenciales",
+      "Sólo puede modelar proteínas con identidad alta",
+      "No explora conformaciones alternativas"
+    ],
+    "correcta": 1,
+    "explicacion": "Por eso su utilidad práctica general ha sido limitada."
+  },
+  {
+    "id": 17,
+    "enunciado": "El modelado por homología se basa en que:",
+    "opciones": [
+      "Secuencias sin similitud siempre comparten fold",
+      "La estructura depende sólo del nombre de la proteína",
+      "Secuencias similares adoptan estructuras globales similares",
+      "Los homólogos siempre carecen de plantilla detectable"
+    ],
+    "correcta": 2,
+    "explicacion": "Es la base de la modelización comparativa."
+  },
+  {
+    "id": 18,
+    "enunciado": "Un umbral orientativo de identidad para homology modelling en proteínas medianas es:",
+    "opciones": [
+      "Alrededor del 5 % de identidad",
+      "Alrededor del 90 % de identidad como mínimo",
+      "No existe ninguna relación con la identidad",
+      "Alrededor del 25 % de identidad de secuencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Las diapositivas lo sitúan como umbral razonable aproximado."
+  },
+  {
+    "id": 19,
+    "enunciado": "El primer paso del modelado por homología es:",
+    "opciones": [
+      "Localizar una plantilla estructural adecuada",
+      "Refinar cadenas laterales antes de alinear",
+      "Construir loops antes de elegir plantilla",
+      "Validar el modelo final antes de generarlo"
+    ],
+    "correcta": 0,
+    "explicacion": "Después se alinea target-template y se construye el modelo."
+  },
+  {
+    "id": 20,
+    "enunciado": "En modelado por homología, el backbone suele tomarse de:",
+    "opciones": [
+      "Los rotámeros más frecuentes de cada aminoácido",
+      "Los átomos equivalentes de la plantilla",
+      "La secuencia target sin alinear",
+      "Los loops ab initio de regiones insertadas"
+    ],
+    "correcta": 1,
+    "explicacion": "Las coordenadas de la plantilla guían el modelo."
+  },
+  {
+    "id": 21,
+    "enunciado": "Las cadenas laterales de residuos no conservados se modelan usando:",
+    "opciones": [
+      "Copiar siempre la cadena lateral de la plantilla",
+      "Eliminar los residuos no conservados del modelo",
+      "Bibliotecas de rotámeros y átomos equivalentes cuando sea posible",
+      "Asignar cualquier conformación sin restricciones"
+    ],
+    "correcta": 2,
+    "explicacion": "Es parte de la estrategia general de modelado."
+  },
+  {
+    "id": 22,
+    "enunciado": "Los loops por inserciones o deleciones se modelan normalmente:",
+    "opciones": [
+      "Copiando siempre el backbone de una plantilla inexistente",
+      "Ignorándolos durante la validación del modelo",
+      "Tratándolos como hélices transmembrana obligatorias",
+      "Con métodos ab initio o a partir de stems/fragmentos"
+    ],
+    "correcta": 3,
+    "explicacion": "Los loops no tienen correspondencia directa completa con la plantilla."
+  },
+  {
+    "id": 23,
+    "enunciado": "SWISS-MODEL es:",
+    "opciones": [
+      "Un servidor de modelado comparativo por homología",
+      "Un predictor exclusivo de estructura secundaria",
+      "Un programa de docking proteína-proteína",
+      "Una base de datos de factores B cristalográficos"
+    ],
+    "correcta": 0,
+    "explicacion": "Es uno de los servidores públicos citados."
+  },
+  {
+    "id": 24,
+    "enunciado": "Threading o fold recognition se usa cuando:",
+    "opciones": [
+      "Hay identidad de secuencia muy alta con una plantilla",
+      "La secuencia es muy distinta pero podría adoptar un fold conocido",
+      "No existe ninguna biblioteca de folds disponible",
+      "Sólo se quiere predecir accesibilidad al solvente"
+    ],
+    "correcta": 1,
+    "explicacion": "Busca compatibilidad secuencia-estructura más allá de identidad alta."
+  },
+  {
+    "id": 25,
+    "enunciado": "En threading, la secuencia target se:",
+    "opciones": [
+      "Cristaliza para obtener difracción directa",
+      "Compara sólo con secuencias sin estructura",
+      "Encaja sobre estructuras de una biblioteca de folds y se puntúa el ajuste",
+      "Divide en péptidos para espectrometría de masas"
+    ],
+    "correcta": 2,
+    "explicacion": "Se evalúan muchos folds candidatos."
+  },
+  {
+    "id": 26,
+    "enunciado": "El threading puede puntuar usando:",
+    "opciones": [
+      "Sólo identidad de secuencia global",
+      "El orden alfabético de residuos",
+      "El peso molecular total sin geometría",
+      "Potenciales de pares, solvatación y coincidencia de estructura secundaria/accesibilidad"
+    ],
+    "correcta": 3,
+    "explicacion": "Las diapositivas listan estos criterios."
+  },
+  {
+    "id": 27,
+    "enunciado": "Los potenciales estadísticos de pares se derivan de:",
+    "opciones": [
+      "Frecuencias observadas de contactos entre tipos de residuos",
+      "Propensiones de codones en genes",
+      "Factores B de un único cristal",
+      "Nombres de familias SCOP sin coordenadas"
+    ],
+    "correcta": 0,
+    "explicacion": "Aplican el principio de Boltzmann a distribuciones conocidas."
+  },
+  {
+    "id": 28,
+    "enunciado": "HHPRED se asocia con:",
+    "opciones": [
+      "Ab initio puro sin perfiles evolutivos",
+      "Detección de homología remota mediante comparación HMM-HMM",
+      "Validación de choques estereoquímicos",
+      "Docking rígido de complejos proteicos"
+    ],
+    "correcta": 1,
+    "explicacion": "Usa perfiles probabilísticos para encontrar homologos remotos."
+  },
+  {
+    "id": 29,
+    "enunciado": "Rosetta clásico combina:",
+    "opciones": [
+      "Plantilla única copiada sin refinamiento",
+      "Sólo predicción 1D de accesibilidad",
+      "Fragmentos locales con búsqueda ab initio y scoring",
+      "Clasificación CATH de dominios ya resueltos"
+    ],
+    "correcta": 2,
+    "explicacion": "Ensambla fragmentos compatibles con secuencias locales."
+  },
+  {
+    "id": 30,
+    "enunciado": "I-TASSER combina:",
+    "opciones": [
+      "Predicción exclusiva de hélices transmembrana",
+      "Copia directa de una única plantilla sin ensamblaje",
+      "Cálculo de RMSD entre estructuras finales",
+      "Threading de fragmentos, clustering y optimización"
+    ],
+    "correcta": 3,
+    "explicacion": "Es un meta-método fragment-based con refinamiento."
+  },
+  {
+    "id": 31,
+    "enunciado": "Las mutaciones correlacionadas pueden indicar:",
+    "opciones": [
+      "Contactos espaciales entre residuos",
+      "Residuos necesariamente consecutivos en secuencia",
+      "Ausencia de interacción evolutiva entre posiciones",
+      "Identidad perfecta en todas las columnas del MSA"
+    ],
+    "correcta": 0,
+    "explicacion": "La coevolución puede reflejar compensación entre posiciones cercanas."
+  },
+  {
+    "id": 32,
+    "enunciado": "Los métodos DCA y PSICOV mejoraron la predicción de contactos porque:",
+    "opciones": [
+      "Usan sólo una secuencia sin alineamiento",
+      "Separan correlaciones directas de indirectas en alineamientos grandes",
+      "Convierten contactos en cristales experimentales",
+      "Ignoran correlaciones entre posiciones"
+    ],
+    "correcta": 1,
+    "explicacion": "La disponibilidad de muchas secuencias permitió aumentar precisión."
+  },
+  {
+    "id": 33,
+    "enunciado": "Los contactos predichos se pueden usar como:",
+    "opciones": [
+      "Coordenadas finales sin refinamiento",
+      "Plantillas de alta identidad obligatorias",
+      "Restricciones para dinámica molecular o predicción de estructura",
+      "Medidas directas de pLDDT experimental"
+    ],
+    "correcta": 2,
+    "explicacion": "Un número limitado de contactos fiables puede guiar modelos 3D."
+  },
+  {
+    "id": 34,
+    "enunciado": "AlphaFold usa como entrada principal:",
+    "opciones": [
+      "Cristales de cada proteína target",
+      "Sólo bibliotecas de rotámeros",
+      "Mapas de crio-EM obligatorios",
+      "Alineamientos múltiples de secuencias"
+    ],
+    "correcta": 3,
+    "explicacion": "Las diapositivas destacan MSA como entrada clave."
+  },
+  {
+    "id": 35,
+    "enunciado": "AlphaFold produce como salida:",
+    "opciones": [
+      "Modelo 3D y estimadores de confianza",
+      "Plantillas experimentales sin modelo final",
+      "Sólo estados 1D de estructura secundaria",
+      "Un árbol filogenético sin coordenadas"
+    ],
+    "correcta": 0,
+    "explicacion": "La confianza ayuda a interpretar regiones dudosas."
+  },
+  {
+    "id": 36,
+    "enunciado": "AlphaFold2 destacó en:",
+    "opciones": [
+      "CASP5 con métodos de ventanas locales",
+      "CASP14 con una ventaja grande frente al segundo grupo",
+      "Una competición de docking CAPRI exclusivamente",
+      "Una mejora menor sin diferencia frente a otros grupos"
+    ],
+    "correcta": 1,
+    "explicacion": "Las diapositivas comparan CASP13 y CASP14."
+  },
+  {
+    "id": 37,
+    "enunciado": "Una fortaleza de AlphaFold es:",
+    "opciones": [
+      "Requiere cristalizar cada proteína",
+      "Sólo predice hélices transmembrana",
+      "Precisión comparable a métodos experimentales en muchos casos",
+      "Funciona únicamente sin MSAs"
+    ],
+    "correcta": 2,
+    "explicacion": "Puede funcionar bien para muchos tipos de proteínas."
+  },
+  {
+    "id": 38,
+    "enunciado": "Una limitación de AlphaFold es:",
+    "opciones": [
+      "No produce ningún estimador de confianza",
+      "No puede usar información evolutiva",
+      "Siempre requiere una plantilla experimental perfecta",
+      "Puede fallar en colocación relativa de dominios y dinámica conformacional"
+    ],
+    "correcta": 3,
+    "explicacion": "PAE ayuda a detectar problemas de orientación entre dominios."
+  },
+  {
+    "id": 39,
+    "enunciado": "La precisión de AlphaFold baja claramente cuando:",
+    "opciones": [
+      "El MSA tiene menos de unas 30 secuencias",
+      "El MSA contiene muchas secuencias diversas",
+      "La proteína tiene homólogos abundantes",
+      "El modelo tiene pLDDT alto en todos los dominios"
+    ],
+    "correcta": 0,
+    "explicacion": "Las diapositivas indican dependencia de la profundidad del alineamiento."
+  },
+  {
+    "id": 40,
+    "enunciado": "AlphaFold no debe usarse directamente para:",
+    "opciones": [
+      "Obtener un modelo inicial de una proteína",
+      "Predecir efectos de mutaciones puntuales desestabilizantes",
+      "Estimar confianza local del modelo",
+      "Comparar folds predichos de proteínas relacionadas"
+    ],
+    "correcta": 1,
+    "explicacion": "Las diapositivas advierten contra ese uso directo."
+  },
+  {
+    "id": 41,
+    "enunciado": "AlphaFold-Multimer extiende AlphaFold a:",
+    "opciones": [
+      "Predicción exclusiva de estructura secundaria",
+      "Modelado de una sola cadena sin interfaz",
+      "Modelado de complejos proteicos",
+      "Clasificación jerárquica de dominios CATH"
+    ],
+    "correcta": 2,
+    "explicacion": "Ajusta el proceso para cadenas múltiples."
+  },
+  {
+    "id": 42,
+    "enunciado": "AlphaFold3 añade capacidad para modelar:",
+    "opciones": [
+      "Sólo hélices alfa y láminas beta",
+      "Únicamente proteínas monoméricas",
+      "Exclusivamente contactos de MSA sin ligandos",
+      "Ácidos nucleicos, ligandos y residuos modificados en ciertos contextos"
+    ],
+    "correcta": 3,
+    "explicacion": "Las diapositivas mencionan AF3 para interacciones biomoleculares."
+  }
+]

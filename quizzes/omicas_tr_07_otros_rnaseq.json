@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Este tema incluye RNA-Seq de:",
+    "opciones": [
+      "Virus de RNA y RNAs no codificantes",
+      "Solo mRNA codificante de organismos modelo",
+      "Únicamente accesibilidad de cromatina",
+      "Exclusivamente cuantificación proteómica"
+    ],
+    "correcta": 0,
+    "explicacion": "No todo RNA-Seq se limita a expresión de genes codificantes."
+  },
+  {
+    "id": 2,
+    "enunciado": "Un virus de RNA tiene:",
+    "opciones": [
+      "Información genética codificada en DNA cromosómico",
+      "Información genética codificada en RNA",
+      "Proteínas como material hereditario principal",
+      "Plásmidos bacterianos como genoma obligatorio"
+    ],
+    "correcta": 1,
+    "explicacion": "Coronavirus y algunos fagos son ejemplos."
+  },
+  {
+    "id": 3,
+    "enunciado": "El primer genoma de SARS-CoV-2 se obtuvo a partir de:",
+    "opciones": [
+      "Sangre periférica usada como única fuente",
+      "Proteína viral purificada antes de secuenciar",
+      "Líquido de lavado broncoalveolar",
+      "Un microarray de sondas humanas"
+    ],
+    "correcta": 2,
+    "explicacion": "El PDF menciona 200 µL de muestra."
+  },
+  {
+    "id": 4,
+    "enunciado": "La primera secuenciación de SARS-CoV-2 usó:",
+    "opciones": [
+      "Secuenciación Sanger de clones individuales",
+      "Lectura directa de RNA por Nanopore como método inicial",
+      "PCR cuantitativa sin ensamblado de genoma",
+      "Illumina MiniSeq con lecturas de 150 pb"
+    ],
+    "correcta": 3,
+    "explicacion": "Después se ensambló de novo."
+  },
+  {
+    "id": 5,
+    "enunciado": "Megahit se usó para:",
+    "opciones": [
+      "Ensamblar de novo lecturas del primer genoma de SARS-CoV-2",
+      "Confirmar extremos virales por RACE",
+      "Diseñar amplicones de un virus ya conocido",
+      "Evaluar contaminación de hospedador en contigs virales"
+    ],
+    "correcta": 0,
+    "explicacion": "Generó contigs a partir de la muestra."
+  },
+  {
+    "id": 6,
+    "enunciado": "La confirmación de extremos virales puede hacerse con:",
+    "opciones": [
+      "Megahit",
+      "RACE 5'/3'",
+      "CheckV",
+      "IMG/JGI"
+    ],
+    "correcta": 1,
+    "explicacion": "Permite determinar extremos del cDNA viral."
+  },
+  {
+    "id": 7,
+    "enunciado": "RT-PCR combina:",
+    "opciones": [
+      "Amplificación por PCR directamente sobre RNA sin cDNA",
+      "Ligación de adaptadores sin etapa de retrotranscripción",
+      "Transcripción inversa y amplificación por PCR",
+      "Ensamblado de novo sin amplificación de la diana"
+    ],
+    "correcta": 2,
+    "explicacion": "Es útil para RNA viral."
+  },
+  {
+    "id": 8,
+    "enunciado": "El kit SMARTer ayuda porque:",
+    "opciones": [
+      "Selecciona RNAs pequeños de 21-25 nt",
+      "Diseña cebadores específicos para amplicones virales",
+      "Evalúa completitud de contigs virales",
+      "Enriquece cDNA de longitud completa"
+    ],
+    "correcta": 3,
+    "explicacion": "Reduce sesgos por transcripción incompleta."
+  },
+  {
+    "id": 9,
+    "enunciado": "Cuando ya se conoce un genoma viral, se pueden usar:",
+    "opciones": [
+      "Amplicones con cebadores específicos",
+      "Oligos aleatorios para descubrir virus desconocidos",
+      "Reanálisis sin conocimiento previo de secuencia",
+      "Selección de RNAs pequeños por tamaño"
+    ],
+    "correcta": 0,
+    "explicacion": "Así se secuencian regiones esperadas de forma dirigida."
+  },
+  {
+    "id": 10,
+    "enunciado": "La metagenómica para descubrir virus permite:",
+    "opciones": [
+      "Detectar solo virus idénticos a cebadores conocidos",
+      "Detectar virus muy divergentes sin cebadores específicos",
+      "Evitar por completo el ensamblado de contigs",
+      "Limitar el análisis a una región amplificada"
+    ],
+    "correcta": 1,
+    "explicacion": "No depende de conocer previamente la secuencia."
+  },
+  {
+    "id": 11,
+    "enunciado": "Un contig viral candidato suele ser:",
+    "opciones": [
+      "Corto, escaso y sin similitud con genes virales",
+      "Un fragmento de rRNA del hospedador",
+      "Largo, abundante y con similitud a virus o genes virales",
+      "Un adaptador de secuenciación no recortado"
+    ],
+    "correcta": 2,
+    "explicacion": "Debe confirmarse para descartar artefactos."
+  },
+  {
+    "id": 12,
+    "enunciado": "El ensamblado de genomas RNA de novo puede partir de:",
+    "opciones": [
+      "Proteínas virales convertidas directamente en lecturas",
+      "Amplicones de una región conocida sin oligos aleatorios",
+      "DNA metilado tratado con bisulfito",
+      "dsRNA o ssRNA convertido a cDNA con oligos aleatorios"
+    ],
+    "correcta": 3,
+    "explicacion": "Después se añaden adaptadores y se secuencia."
+  },
+  {
+    "id": 13,
+    "enunciado": "El reciclado de datos públicos consiste en:",
+    "opciones": [
+      "Reanalizar metatranscriptomas o metagenomas depositados",
+      "Secuenciar siempre muestras nuevas desde cero",
+      "Diseñar cebadores para un único virus conocido",
+      "Confirmar extremos por RACE sin mirar bases públicas"
+    ],
+    "correcta": 0,
+    "explicacion": "Permite descubrir nuevos virus, MAGs o plásmidos sin secuenciar de nuevo."
+  },
+  {
+    "id": 14,
+    "enunciado": "IMG/JGI almacena:",
+    "opciones": [
+      "Sondas de microarrays de expresión humana",
+      "Gran cantidad de metagenomas y metatranscriptomas",
+      "Espectros de masas de péptidos virales",
+      "Valores Ct de diagnósticos clínicos"
+    ],
+    "correcta": 1,
+    "explicacion": "Sirve como fuente para reanálisis a gran escala."
+  },
+  {
+    "id": 15,
+    "enunciado": "CheckV se utiliza para:",
+    "opciones": [
+      "Ensamblar lecturas crudas de novo",
+      "Diseñar cebadores para RT-PCR",
+      "Evaluar completitud y calidad de contigs virales",
+      "Buscar clústeres biosintéticos bacterianos"
+    ],
+    "correcta": 2,
+    "explicacion": "Busca señales de genoma viral y contaminación de hospedador."
+  },
+  {
+    "id": 16,
+    "enunciado": "Un genoma viral circular puede reconocerse por:",
+    "opciones": [
+      "Una cola poliA artificial añadida al RNA",
+      "Lecturas de 150 pb de un MiniSeq",
+      "Una señal de proteínas PIWI",
+      "Solapamiento de extremos"
+    ],
+    "correcta": 3,
+    "explicacion": "Aunque debe distinguirse de plásmidos."
+  },
+  {
+    "id": 17,
+    "enunciado": "geNomad se menciona como herramienta para:",
+    "opciones": [
+      "Buscar plásmidos en metagenomas",
+      "Confirmar extremos virales con RACE",
+      "Preparar librerías de small RNA",
+      "Anotar miRNAs en RNAcentral"
+    ],
+    "correcta": 0,
+    "explicacion": "Usa enfoques modernos, incluyendo IA."
+  },
+  {
+    "id": 18,
+    "enunciado": "Los plásmidos son:",
+    "opciones": [
+      "Genomas virales de RNA encapsidados",
+      "Elementos móviles que pueden transferir capacidades accesorias",
+      "RNAs pequeños procesados por Dicer",
+      "Clústeres cromosómicos de metabolitos secundarios"
+    ],
+    "correcta": 1,
+    "explicacion": "Por ejemplo, resistencia a antibióticos."
+  },
+  {
+    "id": 19,
+    "enunciado": "Los clústeres de genes biosintéticos interesan porque:",
+    "opciones": [
+      "Sirven para confirmar extremos virales",
+      "Son siempre RNAs pequeños no codificantes",
+      "Pueden codificar metabolitos secundarios útiles",
+      "Se pierden por purificar fragmentos cortos"
+    ],
+    "correcta": 2,
+    "explicacion": "Son relevantes para nuevos fármacos y biotecnología."
+  },
+  {
+    "id": 20,
+    "enunciado": "Los small RNAs se pierden en librerías estándar porque:",
+    "opciones": [
+      "Los adaptadores bloquean todas las moléculas largas",
+      "Se enriquecen preferentemente transcritos largos",
+      "El tamaño corto impide convertirlos a cDNA",
+      "Las purificaciones suelen descartar fragmentos cortos"
+    ],
+    "correcta": 3,
+    "explicacion": "Los kits específicos invierten la selección por tamaño."
+  },
+  {
+    "id": 21,
+    "enunciado": "miRNA tiene típicamente:",
+    "opciones": [
+      "21-25 nucleótidos",
+      "150 pares de bases como una lectura MiniSeq",
+      "Varios kilobases como un transcrito largo",
+      "Tamaño variable de proteínas PIWI"
+    ],
+    "correcta": 0,
+    "explicacion": "El PDF da ese rango aproximado."
+  },
+  {
+    "id": 22,
+    "enunciado": "siRNA se origina habitualmente a partir de:",
+    "opciones": [
+      "Un transcrito largo con cola poliA",
+      "RNA de doble cadena procesado por Dicer",
+      "Un plásmido circular bacteriano",
+      "Un contig viral abundante"
+    ],
+    "correcta": 1,
+    "explicacion": "Se asocia a proteínas AGO para degradar RNA diana."
+  },
+  {
+    "id": 23,
+    "enunciado": "piRNA se asocia con:",
+    "opciones": [
+      "Proteínas AGO del complejo RISC",
+      "Dicer como enzima procesadora principal",
+      "Proteínas PIWI",
+      "Cebadores específicos de RT-PCR"
+    ],
+    "correcta": 2,
+    "explicacion": "Participa en silenciamiento y restricción epigenética."
+  },
+  {
+    "id": 24,
+    "enunciado": "TrueSeq Small RNA prepara librerías mediante:",
+    "opciones": [
+      "Ensamblado de novo de contigs virales largos",
+      "Captura de cDNA de longitud completa tipo SMARTer",
+      "Amplificación dirigida de un genoma viral conocido",
+      "Selección de RNAs pequeños, ligación de adaptadores, retrotranscripción y PCR"
+    ],
+    "correcta": 3,
+    "explicacion": "Está diseñado para conservar moléculas cortas."
+  },
+  {
+    "id": 25,
+    "enunciado": "RNAcentral es:",
+    "opciones": [
+      "Un repositorio de RNAs no codificantes",
+      "Una herramienta para evaluar contigs virales",
+      "Un ensamblador de metagenomas",
+      "Un kit de preparación de small RNA"
+    ],
+    "correcta": 0,
+    "explicacion": "Sirve para consultar y clasificar RNAs pequeños."
+  }
+]

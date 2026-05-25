@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Hipotesis del balance de dosis</title>
+  <desc id="desc">Un complejo con proporcion equilibrada se desequilibra al duplicar solo un componente.</desc>
+  <rect width="720" height="360" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">Balance de dosis</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">Duplicar solo una pieza de un complejo puede alterar sus proporciones.</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="120" y="120" font-size="18" font-weight="700" fill="#0a5f59">equilibrado</text>
+    <circle cx="130" cy="180" r="34" fill="#0e766e"/><circle cx="198" cy="180" r="34" fill="#f4b942"/><circle cx="164" cy="238" r="34" fill="#b42318"/>
+    <text x="130" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">A</text><text x="198" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#202124">B</text><text x="164" y="244" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">C</text>
+    <text x="126" y="300" font-size="16" fill="#202124">A:B:C = 1:1:1</text>
+    <path d="M308 204 H390" stroke="#202124" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="302" y="178" font-size="15" fill="#656b73">duplica A</text>
+    <text x="480" y="120" font-size="18" font-weight="700" fill="#842029">desequilibrado</text>
+    <circle cx="486" cy="174" r="32" fill="#0e766e"/><circle cx="540" cy="174" r="32" fill="#0e766e"/><circle cx="512" cy="232" r="32" fill="#f4b942"/><circle cx="572" cy="232" r="32" fill="#b42318"/>
+    <text x="486" y="180" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">A</text><text x="540" y="180" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">A</text><text x="512" y="238" text-anchor="middle" font-size="19" font-weight="700" fill="#202124">B</text><text x="572" y="238" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">C</text>
+    <text x="484" y="300" font-size="16" fill="#202124">A:B:C = 2:1:1</text>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#202124"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La huella peptídica se desarrolló históricamente asociada a:",
+    "opciones": [
+      "Spots de gel 2D recortados y digeridos",
+      "Muestras LC-MS/MS complejas sin separación previa",
+      "Proteínas intactas analizadas por top-down",
+      "Cuantificación multiplexada con iones reporteros"
+    ],
+    "correcta": 0,
+    "explicacion": "Se asumía que el spot contenía una proteína dominante."
+  },
+  {
+    "id": 2,
+    "enunciado": "En PMF, los picos del espectro corresponden a:",
+    "opciones": [
+      "Fragmentos b/y generados por MS/MS",
+      "Péptidos generados por digestión",
+      "Iones reporteros isobáricos de etiquetas TMT",
+      "Proteínas intactas sin digestión"
+    ],
+    "correcta": 1,
+    "explicacion": "No son fragmentos MS/MS porque no se ha fragmentado el precursor."
+  },
+  {
+    "id": 3,
+    "enunciado": "PMF identifica comparando:",
+    "opciones": [
+      "Intensidades de spots sin valores de masa",
+      "Secuencias de RNA alineadas a un genoma",
+      "Masas experimentales con masas teóricas de digestiones in silico",
+      "Espectros MS/MS con librerías de fragmentos"
+    ],
+    "correcta": 2,
+    "explicacion": "El patrón de masas funciona como huella de la proteína."
+  },
+  {
+    "id": 4,
+    "enunciado": "La digestión in silico usa:",
+    "opciones": [
+      "Una enzima diferente para aumentar coincidencias",
+      "Cortes aleatorios independientes de la especificidad",
+      "Solo la masa intacta sin considerar cortes",
+      "La misma enzima que el experimento"
+    ],
+    "correcta": 3,
+    "explicacion": "Así se predicen los péptidos esperados."
+  },
+  {
+    "id": 5,
+    "enunciado": "PMF funciona peor cuando:",
+    "opciones": [
+      "El spot contiene mezcla de proteínas",
+      "El spot contiene una proteína purificada dominante",
+      "Los péptidos coinciden con una sola digestión teórica",
+      "Las masas tienen baja tolerancia instrumental"
+    ],
+    "correcta": 0,
+    "explicacion": "El patrón de masas deja de corresponder a una sola proteína."
+  },
+  {
+    "id": 6,
+    "enunciado": "Los datos profile contienen:",
+    "opciones": [
+      "Solo una masa e intensidad centroidada por pico",
+      "Muchos puntos de intensidad a lo largo del pico",
+      "Una lista final de proteínas identificadas",
+      "El umbral estadístico de MASCOT"
+    ],
+    "correcta": 1,
+    "explicacion": "Describen el perfil completo del espectro."
+  },
+  {
+    "id": 7,
+    "enunciado": "Los datos centroides contienen:",
+    "opciones": [
+      "Todos los puntos del perfil bruto",
+      "Cromatogramas LC organizados por tiempo",
+      "Una masa e intensidad resumida por pico",
+      "La secuencia completa del péptido"
+    ],
+    "correcta": 2,
+    "explicacion": "Reducen la información a picos procesados."
+  },
+  {
+    "id": 8,
+    "enunciado": "Para enviar a MASCOT conviene usar:",
+    "opciones": [
+      "El espectro profile completo sin procesar",
+      "Imágenes del gel sin lista de masas",
+      "Secuencias de proteínas sin valores m/z",
+      "Listados de picos centroides"
+    ],
+    "correcta": 3,
+    "explicacion": "Evita ruido y exceso de puntos del espectro completo."
+  },
+  {
+    "id": 9,
+    "enunciado": "El pico monoisotópico se selecciona porque:",
+    "opciones": [
+      "Representa una masa única interpretable del péptido",
+      "Representa la suma de toda la envolvente isotópica",
+      "Es siempre el pico más intenso de la envolvente",
+      "Corresponde a un fragmento MS/MS del péptido"
+    ],
+    "correcta": 0,
+    "explicacion": "Toda la envolvente isotópica pertenece al mismo ion."
+  },
+  {
+    "id": 10,
+    "enunciado": "Missed cleavages son:",
+    "opciones": [
+      "Cortes en residuos no específicos",
+      "Sitios de corte esperados que la enzima no cortó",
+      "Picos eliminados durante el centroidado",
+      "Modificaciones variables no consideradas"
+    ],
+    "correcta": 1,
+    "explicacion": "Permitir 1-2 fallos aumenta realismo de la búsqueda."
+  },
+  {
+    "id": 11,
+    "enunciado": "Indicar taxonomía en MASCOT ayuda a:",
+    "opciones": [
+      "Aumentar deliberadamente toda la base de datos",
+      "Cambiar la especificidad de la enzima de digestión",
+      "Reducir el espacio de búsqueda a especies probables",
+      "Corregir automáticamente la calibración del equipo"
+    ],
+    "correcta": 2,
+    "explicacion": "Hace la búsqueda más eficiente y específica."
+  },
+  {
+    "id": 12,
+    "enunciado": "Una modificación fija significa:",
+    "opciones": [
+      "Se prueba solo en algunos péptidos",
+      "Se ignora durante el cálculo de masa",
+      "Se aplica al azar para mejorar el score",
+      "Se asume presente en todos los residuos correspondientes"
+    ],
+    "correcta": 3,
+    "explicacion": "Ejemplo típico: alquilación de cisteínas."
+  },
+  {
+    "id": 13,
+    "enunciado": "Una modificación variable significa:",
+    "opciones": [
+      "Puede estar o no estar en un péptido",
+      "Se fuerza en todos los residuos posibles",
+      "No cambia la masa calculada",
+      "Se usa para indicar la taxonomía"
+    ],
+    "correcta": 0,
+    "explicacion": "Ejemplo típico: oxidación de metionina."
+  },
+  {
+    "id": 14,
+    "enunciado": "Incluir demasiadas modificaciones variables puede:",
+    "opciones": [
+      "Reducir siempre el espacio de búsqueda",
+      "Aumentar mucho el espacio de búsqueda y dificultar identificación",
+      "Mejorar la puntuación sin penalización",
+      "Convertir todas las modificaciones en fijas"
+    ],
+    "correcta": 1,
+    "explicacion": "Hay que equilibrar realismo y complejidad."
+  },
+  {
+    "id": 15,
+    "enunciado": "La tolerancia de masa debe reflejar:",
+    "opciones": [
+      "El número de proteínas en el gel",
+      "El porcentaje de cobertura deseado",
+      "Exactitud del instrumento",
+      "El tamaño de la base de datos taxonómica"
+    ],
+    "correcta": 2,
+    "explicacion": "Una tolerancia adecuada reduce falsos matches."
+  },
+  {
+    "id": 16,
+    "enunciado": "El score de MASCOT es:",
+    "opciones": [
+      "Porcentaje de cobertura de secuencia",
+      "Número bruto de picos enviados",
+      "Masa monoisotópica del péptido",
+      "-10*log(P)"
+    ],
+    "correcta": 3,
+    "explicacion": "P es la probabilidad de observar ese match por azar."
+  },
+  {
+    "id": 17,
+    "enunciado": "Una proteína con score por encima del umbral se considera:",
+    "opciones": [
+      "Asignación significativa",
+      "Un match esperado por azar",
+      "Una proteína descartada por baja cobertura",
+      "Un péptido sin masa asignada"
+    ],
+    "correcta": 0,
+    "explicacion": "El umbral depende de la búsqueda y p-valor."
+  },
+  {
+    "id": 18,
+    "enunciado": "La cobertura de secuencia indica:",
+    "opciones": [
+      "Porcentaje de picos no asignados",
+      "Porcentaje de residuos cubiertos por péptidos asignados",
+      "Probabilidad estadística del match",
+      "Número de taxones incluidos en la búsqueda"
+    ],
+    "correcta": 1,
+    "explicacion": "Ayuda a evaluar la calidad de la identificación."
+  },
+  {
+    "id": 19,
+    "enunciado": "Un error de masa centrado cerca de cero indica:",
+    "opciones": [
+      "Sesgo sistemático de calibración",
+      "Tolerancia demasiado amplia sin control",
+      "Buena calibración y asignación coherente",
+      "Picos procedentes solo de contaminantes"
+    ],
+    "correcta": 2,
+    "explicacion": "Los errores aleatorios alrededor de cero dan confianza."
+  },
+  {
+    "id": 20,
+    "enunciado": "Péptidos sin asignar pueden deberse a:",
+    "opciones": [
+      "Todos deben descartarse como ruido",
+      "Son solo errores de lectura de DNA",
+      "Demuestran que no hubo digestión",
+      "Otra proteína en la muestra o modificaciones no especificadas"
+    ],
+    "correcta": 3,
+    "explicacion": "No todos los picos encajan necesariamente con la proteína principal."
+  },
+  {
+    "id": 21,
+    "enunciado": "La búsqueda tolerante de MASCOT intenta:",
+    "opciones": [
+      "Reasignar péptidos no explicados considerando modificaciones",
+      "Repetir la búsqueda sin proteínas candidatas",
+      "Ignorar los picos no asignados",
+      "Convertir datos profile en centroides"
+    ],
+    "correcta": 0,
+    "explicacion": "Se aplica sobre un número reducido de proteínas candidatas."
+  },
+  {
+    "id": 22,
+    "enunciado": "Una ventaja de PMF es:",
+    "opciones": [
+      "Identificar mezclas complejas sin ambigüedad",
+      "Rapidez y simplicidad del análisis",
+      "Obtener la secuencia completa de todos los péptidos",
+      "No necesitar base de datos para ninguna identificación"
+    ],
+    "correcta": 1,
+    "explicacion": "Es útil cuando hay proteína purificada o spots simples."
+  },
+  {
+    "id": 23,
+    "enunciado": "Una limitación clave de PMF es:",
+    "opciones": [
+      "Solo puede usar datos MS/MS",
+      "No permite elegir taxonomía",
+      "Requerir que la proteína esté en la base de datos",
+      "No usa masas experimentales"
+    ],
+    "correcta": 2,
+    "explicacion": "Si no está representada, la huella no encontrará coincidencia fiable."
+  },
+  {
+    "id": 24,
+    "enunciado": "MS/MS supera parte de las limitaciones de PMF porque:",
+    "opciones": [
+      "Usa solo la masa intacta sin fragmentación",
+      "Reduce la información a intensidad del spot",
+      "Elimina la necesidad de interpretar fragmentos",
+      "Aporta información de secuencia de péptidos"
+    ],
+    "correcta": 3,
+    "explicacion": "Permite búsquedas más informativas que sólo masas."
+  }
+]

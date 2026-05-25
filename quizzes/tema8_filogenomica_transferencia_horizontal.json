@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La filogenomica combina:",
+    "opciones": [
+      "Filogenetica y genomica",
+      "Filogenetica basada en un unico marcador aislado",
+      "Comparacion de genomas sin inferir relaciones evolutivas",
+      "Genomica funcional sin reconstruccion de arboles"
+    ],
+    "correcta": 0,
+    "explicacion": "La filogenomica usa datos genomicos para reconstruir relaciones, familias genicas y HGT."
+  },
+  {
+    "id": 2,
+    "enunciado": "La transferencia horizontal de genes es:",
+    "opciones": [
+      "Movimiento de genes entre linajes no explicado por herencia vertical directa",
+      "Transmision de genes solo de ancestro a descendiente",
+      "Duplicacion de un gen dentro del mismo linaje seguida de paralogia",
+      "Perdida de un gen ancestral en varias ramas independientes"
+    ],
+    "correcta": 0,
+    "explicacion": "La HGT mueve genes entre especies o linajes, especialmente en bacterias."
+  },
+  {
+    "id": 3,
+    "enunciado": "Los ortologos son genes homologos separados por:",
+    "opciones": [
+      "Especiacion",
+      "Duplicacion",
+      "Transferencia horizontal",
+      "Conversion genica exclusivamente"
+    ],
+    "correcta": 0,
+    "explicacion": "Los ortologos son los marcadores mas directos para inferir arboles de especies."
+  },
+  {
+    "id": 4,
+    "enunciado": "Los paralogos son genes homologos separados por:",
+    "opciones": [
+      "Duplicacion genica",
+      "Especiacion",
+      "Transferencia horizontal entre especies",
+      "Perdida diferencial de copias despues de una duplicacion"
+    ],
+    "correcta": 0,
+    "explicacion": "La paralogia se origina por duplicacion, no por separacion de especies."
+  },
+  {
+    "id": 5,
+    "enunciado": "Los genes de traduccion suelen ser buenos marcadores filogenomicos porque:",
+    "opciones": [
+      "Son conservados, esenciales y se transfieren poco",
+      "Siempre tienen muchas copias recientes",
+      "No contienen informacion filogenetica",
+      "Son todos genes accesorios"
+    ],
+    "correcta": 0,
+    "explicacion": "Proteinas ribosomales y genes informacionales suelen tener historia vertical estable."
+  },
+  {
+    "id": 6,
+    "enunciado": "La hipotesis de la complejidad propone que:",
+    "opciones": [
+      "Genes con muchas interacciones se transfieren menos porque dependen de su contexto molecular",
+      "Todos los genes se transfieren con igual probabilidad",
+      "Genes muy conectados se transfieren mas porque encajan en cualquier contexto",
+      "Los genes informacionales se transfieren mas por tener mas interacciones"
+    ],
+    "correcta": 0,
+    "explicacion": "Proteinas muy interactivas pueden no funcionar si se insertan en redes no coadaptadas."
+  },
+  {
+    "id": 7,
+    "enunciado": "La concatenacion filogenomica consiste en:",
+    "opciones": [
+      "Unir alineamientos de varios genes en una supermatriz",
+      "Analizar cada gen por separado sin combinar matrices",
+      "Unir genes no homologos sin conservar particiones ni alineamientos",
+      "Promediar distancias entre genomas sin usar columnas alineadas"
+    ],
+    "correcta": 0,
+    "explicacion": "La concatenacion aumenta señal, pero puede mezclar historias incompatibles.",
+    "imagen": "../assets/tema8_filogenomica/tema8_concatenacion_filogenomica.svg",
+    "imagenAlt": "Varios alineamientos de genes unidos en una supermatriz filogenómica."
+  },
+  {
+    "id": 8,
+    "enunciado": "El coeficiente de Jaccard puede usarse para comparar:",
+    "opciones": [
+      "Contenido genico compartido entre genomas",
+      "La proporcion de genes no compartidos ignorando la interseccion",
+      "Longitudes de ramas en un arbol de secuencias concatenadas",
+      "Identidad nucleotidica media de un unico gen alineado"
+    ],
+    "correcta": 0,
+    "explicacion": "Jaccard mide similitud entre conjuntos, por ejemplo genes presentes en dos genomas."
+  },
+  {
+    "id": 9,
+    "enunciado": "El mobiloma incluye:",
+    "opciones": [
+      "Plasmidos, fagos, transposones e integrones",
+      "Solo genes cromosomicos esenciales de copia unica",
+      "Unicamente genes verticales sin movilidad",
+      "Elementos moviles excluyendo plasmidos y fagos"
+    ],
+    "correcta": 0,
+    "explicacion": "El mobiloma agrupa elementos geneticos moviles implicados en transferencia y reorganizacion."
+  },
+  {
+    "id": 10,
+    "enunciado": "La idea de red de la vida surge porque:",
+    "opciones": [
+      "La transferencia horizontal crea relaciones reticuladas entre linajes",
+      "Todos los genes tienen exactamente el mismo arbol",
+      "No existen genomas accesorios",
+      "Los arboles filogeneticos nunca son utiles"
+    ],
+    "correcta": 0,
+    "explicacion": "La HGT no elimina la utilidad de arboles, pero obliga a representar tambien flujos horizontales."
+  }
+]

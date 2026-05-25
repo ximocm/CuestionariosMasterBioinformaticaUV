@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Una mutacion sinonima es aquella que:",
+    "opciones": [
+      "No cambia el aminoacido codificado",
+      "Siempre cambia el aminoacido codificado",
+      "Introduce un codon stop prematuro",
+      "Ocurre fuera de una region codificante"
+    ],
+    "correcta": 0,
+    "explicacion": "Por la degeneracion del codigo genetico, distintos codones pueden codificar el mismo aminoacido."
+  },
+  {
+    "id": 2,
+    "enunciado": "dN mide:",
+    "opciones": [
+      "Sustituciones no sinonimas por sitio no sinonimo",
+      "Sustituciones sinonimas por sitio sinonimo",
+      "Cambios aminoacidicos sin normalizar por sitios no sinonimos",
+      "Sustituciones totales por sitio codificante sin separar clase"
+    ],
+    "correcta": 0,
+    "explicacion": "dN cuantifica cambios que alteran aminoacidos, normalizados por sitios no sinonimos."
+  },
+  {
+    "id": 3,
+    "enunciado": "dS mide:",
+    "opciones": [
+      "Sustituciones no sinonimas por sitio no sinonimo",
+      "Sustituciones sinonimas por sitio sinonimo",
+      "Sustituciones totales por sitio codificante sin distinguir efecto",
+      "Mutaciones sinonimas polimorficas dentro de una sola poblacion"
+    ],
+    "correcta": 1,
+    "explicacion": "dS se usa a menudo como referencia aproximada de evolucion neutral en regiones codificantes."
+  },
+  {
+    "id": 4,
+    "enunciado": "Si omega = dN/dS es menor que 1, la interpretacion habitual es:",
+    "opciones": [
+      "Seleccion purificadora",
+      "Seleccion positiva intensa",
+      "Ausencia de restricciones funcionales",
+      "Seleccion balanceadora obligatoria en todos los sitios"
+    ],
+    "correcta": 0,
+    "explicacion": "Omega menor que 1 indica que los cambios aminoacidicos se fijan menos que los sinonimos."
+  },
+  {
+    "id": 5,
+    "enunciado": "Un omega mayor que 1 sugiere:",
+    "opciones": [
+      "Seleccion positiva sobre cambios aminoacidicos",
+      "Que no hay cambios no sinonimos",
+      "Que todas las mutaciones son silenciosas",
+      "Que el alineamiento no tiene codones"
+    ],
+    "correcta": 0,
+    "explicacion": "dN superior a dS indica exceso de fijacion de cambios aminoacidicos respecto a neutralidad."
+  },
+  {
+    "id": 6,
+    "enunciado": "Los metodos por pares tienen poca potencia para detectar seleccion positiva porque:",
+    "opciones": [
+      "Promedian sobre todos los sitios y toda la distancia evolutiva",
+      "Separan todos los sitios bajo un omega propio con alta precision",
+      "Aislan automaticamente las ramas sometidas a seleccion",
+      "Corrigen por recombinacion sin necesidad de filogenia"
+    ],
+    "correcta": 0,
+    "explicacion": "La señal de pocos sitios seleccionados puede quedar diluida por muchos sitios bajo purificadora."
+  },
+  {
+    "id": 7,
+    "enunciado": "Un modelo de ramas en PAML responde principalmente a:",
+    "opciones": [
+      "Si algunas ramas tienen omega distinto",
+      "Si algunos sitios tienen omega distinto en todas las ramas",
+      "Si solo algunos sitios de una rama concreta tienen omega elevado",
+      "Si todas las ramas comparten obligatoriamente omega = 1"
+    ],
+    "correcta": 0,
+    "explicacion": "Los modelos de ramas permiten probar cambios de presion selectiva entre linajes.",
+    "imagen": "../assets/tema4_2/tema4_2_paml_branch_model.svg",
+    "imagenAlt": "Árbol con una rama foreground para probar si omega difiere entre linajes."
+  },
+  {
+    "id": 8,
+    "enunciado": "Un modelo de sitios pregunta si:",
+    "opciones": [
+      "Hay posiciones con diferentes clases de omega",
+      "Una rama concreta tiene omega distinto del resto",
+      "La topologia cambia entre regiones recombinantes",
+      "Todos los sitios comparten necesariamente omega = 1"
+    ],
+    "correcta": 0,
+    "explicacion": "Los modelos de sitios permiten clases conservadas, neutrales y potencialmente positivas entre posiciones."
+  },
+  {
+    "id": 9,
+    "enunciado": "Los modelos rama-sitio son utiles para detectar:",
+    "opciones": [
+      "Seleccion positiva en algunos sitios de ramas concretas",
+      "Solo seleccion global en todo el genoma",
+      "Exclusivamente cambios sinonimos",
+      "Solo diferencias de omega entre genes completos sin asignar sitios"
+    ],
+    "correcta": 0,
+    "explicacion": "Combinan heterogeneidad entre sitios y ramas foreground."
+  },
+  {
+    "id": 10,
+    "enunciado": "Antes de hacer dN/dS es especialmente importante:",
+    "opciones": [
+      "Revisar que el alineamiento codon conserva el marco de lectura",
+      "Alinear codones ignorando inserciones que rompen tripletes",
+      "Incluir pseudogenes con stop prematuros sin filtrado",
+      "Usar un alineamiento de nucleotidos no codificantes como si tuviera codones"
+    ],
+    "correcta": 0,
+    "explicacion": "Errores de alineamiento o frameshifts pueden generar falsos positivos de seleccion."
+  }
+]

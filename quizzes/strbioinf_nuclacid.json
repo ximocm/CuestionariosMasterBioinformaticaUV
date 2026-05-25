@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "enunciado": "El DNA está formado por:",
+    "opciones": [
+      "Sólo bases nitrogenadas sin esqueleto covalente",
+      "Un esqueleto de ribosa-fosfato con uracilo obligatorio",
+      "Un esqueleto azúcar-fosfato y cuatro tipos de bases",
+      "Azúcares y fosfatos sin bases nitrogenadas"
+    ],
+    "correcta": 2,
+    "explicacion": "La estructura local del DNA depende de este esqueleto y las bases."
+  },
+  {
+    "id": 2,
+    "enunciado": "En DNA, las bases canónicas son:",
+    "opciones": [
+      "A, C, G y U",
+      "A, G, U y T",
+      "C, G, U y T",
+      "A, C, G y T"
+    ],
+    "correcta": 3,
+    "explicacion": "La timina es característica del DNA frente al uracilo del RNA."
+  },
+  {
+    "id": 3,
+    "enunciado": "En RNA, la base que sustituye a timina es:",
+    "opciones": [
+      "Uracilo",
+      "Timina",
+      "Citosina",
+      "Guanina"
+    ],
+    "correcta": 0,
+    "explicacion": "La diapositiva destaca esta diferencia atómica/química."
+  },
+  {
+    "id": 4,
+    "enunciado": "Una diferencia química clave entre DNA y RNA es:",
+    "opciones": [
+      "El DNA tiene grupo 2'-OH y el RNA no",
+      "El RNA tiene un grupo 2'-OH en la ribosa",
+      "Ambos usan siempre el mismo azúcar",
+      "El RNA carece de grupos fosfato en su esqueleto"
+    ],
+    "correcta": 1,
+    "explicacion": "Ese grupo cambia propiedades estructurales y estabilidad."
+  },
+  {
+    "id": 5,
+    "enunciado": "El surco mayor y el surco menor del DNA son relevantes porque:",
+    "opciones": [
+      "Ocultan por completo los patrones químicos de bases",
+      "Impiden cualquier contacto con proteínas",
+      "Permiten reconocimiento específico por proteínas y ligandos",
+      "Sólo determinan la longitud total del cromosoma"
+    ],
+    "correcta": 2,
+    "explicacion": "Las proteínas pueden leer patrones químicos expuestos en los surcos."
+  },
+  {
+    "id": 6,
+    "enunciado": "La forma B-DNA es:",
+    "opciones": [
+      "Una forma levógira rara de DNA",
+      "Una forma corta y compacta típica de baja hidratación",
+      "Una hélice de RNA de doble cadena",
+      "La conformación canónica más frecuente del DNA"
+    ],
+    "correcta": 3,
+    "explicacion": "Las diapositivas la contrastan con A-DNA y Z-DNA."
+  },
+  {
+    "id": 7,
+    "enunciado": "A-DNA se caracteriza por:",
+    "opciones": [
+      "Ser una hélice más corta y compacta con pares de bases inclinados",
+      "La forma canónica más frecuente en condiciones celulares",
+      "Una hélice levógira con zigzag del esqueleto",
+      "Una molécula de cadena sencilla sin apareamiento de bases"
+    ],
+    "correcta": 0,
+    "explicacion": "También aparece en dobles hélices de RNA y DNA-RNA."
+  },
+  {
+    "id": 8,
+    "enunciado": "Z-DNA se caracteriza por:",
+    "opciones": [
+      "La conformación B-DNA diestra habitual",
+      "Una hélice levógira y menos frecuente",
+      "Una hélice A-DNA corta y compacta",
+      "Una doble hélice sin surcos reconocibles"
+    ],
+    "correcta": 1,
+    "explicacion": "Es una forma no canónica de DNA."
+  },
+  {
+    "id": 9,
+    "enunciado": "Las formas no canónicas de DNA son importantes porque:",
+    "opciones": [
+      "Aparecen siempre sin impacto funcional",
+      "Sustituyen de forma permanente a todo el B-DNA genómico",
+      "Pueden aparecer en contextos concretos y afectar reconocimiento o regulación",
+      "Eliminan la posibilidad de unión de proteínas"
+    ],
+    "correcta": 2,
+    "explicacion": "No todo DNA celular se comporta como B-DNA ideal."
+  },
+  {
+    "id": 10,
+    "enunciado": "La estructura secundaria de RNA describe:",
+    "opciones": [
+      "La estructura terciaria completa con todos los contactos",
+      "La actividad catalítica de cada RNA",
+      "Sólo la identidad de bases sin apareamiento",
+      "El patrón de bases apareadas y no apareadas"
+    ],
+    "correcta": 3,
+    "explicacion": "Antes de la estructura terciaria se define qué regiones se aparean."
+  },
+  {
+    "id": 11,
+    "enunciado": "Las cadenas de RNA pueden formar interacciones:",
+    "opciones": [
+      "RNA-DNA, RNA-RNA intramolecular o RNA-RNA intermolecular",
+      "Únicamente puentes disulfuro entre bases",
+      "Sólo apareamientos dentro de proteínas",
+      "Sólo interacciones covalentes entre moléculas de RNA"
+    ],
+    "correcta": 0,
+    "explicacion": "Las diapositivas listan interacciones con DNA, consigo mismo o con otras moléculas de RNA."
+  },
+  {
+    "id": 12,
+    "enunciado": "Un ejemplo de RNA-RNA intramolecular es:",
+    "opciones": [
+      "Un microRNA apareado con un mRNA distinto",
+      "mRNA o tRNA plegándose sobre sí mismo",
+      "Una doble hélice DNA-DNA genómica",
+      "Un complejo proteína-RNA sin apareamiento interno"
+    ],
+    "correcta": 1,
+    "explicacion": "El apareamiento ocurre dentro de la misma cadena."
+  },
+  {
+    "id": 13,
+    "enunciado": "Un ejemplo de RNA-RNA intermolecular es:",
+    "opciones": [
+      "Un tRNA plegándose sobre sí mismo",
+      "Un mRNA formando un tallo interno",
+      "MicroRNA apareado con otro RNA",
+      "Una horquilla de RNA dentro de la misma molécula"
+    ],
+    "correcta": 2,
+    "explicacion": "Aquí participan cadenas diferentes."
+  },
+  {
+    "id": 14,
+    "enunciado": "Los ribozimas muestran que:",
+    "opciones": [
+      "Todo RNA es sólo una molécula informativa pasiva",
+      "La catálisis requiere siempre proteínas",
+      "El RNA no puede adoptar estructuras terciarias",
+      "Algunas moléculas de RNA pueden tener función catalítica"
+    ],
+    "correcta": 3,
+    "explicacion": "RNA no sólo almacena o transmite información."
+  },
+  {
+    "id": 15,
+    "enunciado": "La predicción computacional de estructura de RNA suele buscar:",
+    "opciones": [
+      "Estructuras secundarias y terciarias compatibles con apareamientos y energía",
+      "Ignorar apareamientos de bases y energía",
+      "Predecir sólo la composición A,C,G,U",
+      "Modelar únicamente la secuencia primaria sin plegamiento"
+    ],
+    "correcta": 0,
+    "explicacion": "Las diapositivas remiten a RNA structural bioinformatics."
+  },
+  {
+    "id": 16,
+    "enunciado": "Los modelos de covarianza en RNA ayudan a:",
+    "opciones": [
+      "Buscar homología usando sólo longitud de secuencia",
+      "Buscar homología estructural considerando secuencia y apareamientos",
+      "Ignorar covariaciones compensatorias de bases",
+      "Detectar proteínas sin considerar RNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Capturan conservación compensatoria en pares de bases."
+  },
+  {
+    "id": 17,
+    "enunciado": "La predicción física de complejos proteína-DNA puede usar:",
+    "opciones": [
+      "Sólo alineamientos de secuencia sin geometría",
+      "Predicción de estructura secundaria de RNA aislado",
+      "Docking con potenciales energéticos o de pares dependientes de distancia",
+      "Medición de bases canónicas sin proteína"
+    ],
+    "correcta": 2,
+    "explicacion": "Se evalúan poses según contactos átomo-átomo."
+  },
+  {
+    "id": 18,
+    "enunciado": "Un potencial pseudoenergético proteína-DNA se deriva de:",
+    "opciones": [
+      "Frecuencias de expresión de los genes unidos",
+      "Nombres de proteínas en artículos",
+      "La identidad de bases sin posiciones atómicas",
+      "Distribuciones de distancias observadas entre pares de átomos"
+    ],
+    "correcta": 3,
+    "explicacion": "Las frecuencias estructurales se convierten en puntuaciones."
+  },
+  {
+    "id": 19,
+    "enunciado": "RoseTTAFoldNA y AlphaFold3 representan:",
+    "opciones": [
+      "Sistemas de deep learning para complejos proteína-ácido nucleico",
+      "Métodos de química húmeda para FISH",
+      "Bases de datos de secuencias sin modelado",
+      "Algoritmos exclusivos para B-DNA aislado"
+    ],
+    "correcta": 0,
+    "explicacion": "Están entrenados con estructuras conocidas de complejos."
+  },
+  {
+    "id": 20,
+    "enunciado": "La cromatina está altamente compactada porque:",
+    "opciones": [
+      "El DNA nuclear es demasiado corto para compactarse",
+      "El DNA celular es muy largo respecto al tamaño nuclear",
+      "Las histonas impiden todo contacto entre regiones",
+      "La cromatina sólo existe en moléculas de RNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Las diapositivas usan la analogía de hilo muy largo en una pelota."
+  },
+  {
+    "id": 21,
+    "enunciado": "La organización 3D de la cromatina afecta a:",
+    "opciones": [
+      "Sólo colorantes usados en microscopía",
+      "Únicamente la masa molecular del DNA",
+      "Expresión génica, replicación y otros procesos celulares",
+      "Nada relacionado con procesos celulares"
+    ],
+    "correcta": 2,
+    "explicacion": "La conformación nuclear tiene consecuencias funcionales."
+  },
+  {
+    "id": 22,
+    "enunciado": "FISH permite:",
+    "opciones": [
+      "Medir contactos 3D por ligación y secuenciación",
+      "Predecir estructura secundaria de RNA",
+      "Modelar complejos proteína-DNA por docking",
+      "Visualizar regiones específicas de DNA mediante sondas fluorescentes"
+    ],
+    "correcta": 3,
+    "explicacion": "Sirve para medir distancias o posiciones de regiones cromosómicas."
+  },
+  {
+    "id": 23,
+    "enunciado": "Los métodos 3C se basan en:",
+    "opciones": [
+      "Enlazar químicamente segmentos de DNA cercanos en 3D e identificarlos",
+      "Visualizar loci con sondas fluorescentes sin ligación",
+      "Secuenciar sólo bases canónicas del DNA",
+      "Predecir surcos mayor y menor desde una estructura"
+    ],
+    "correcta": 0,
+    "explicacion": "Estimulan frecuencias de contacto en poblaciones celulares."
+  },
+  {
+    "id": 24,
+    "enunciado": "Hi-C es:",
+    "opciones": [
+      "Una técnica local para un único par de loci predefinidos",
+      "Una aproximación 3C de captura de conformación cromosómica a escala genómica",
+      "Un método de FISH sin secuenciación",
+      "Un predictor de estructura secundaria de RNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Forma parte de la familia 3C/4C/5C/Hi-C."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un mapa de contactos 3C refleja:",
+    "opciones": [
+      "La secuencia exacta de bases de cada región",
+      "La distancia covalente entre nucleótidos adyacentes",
+      "Frecuencias promedio de contacto entre regiones de cromatina",
+      "La estructura atómica de cada nucleosoma"
+    ],
+    "correcta": 2,
+    "explicacion": "No es una única estructura determinista."
+  },
+  {
+    "id": 26,
+    "enunciado": "Un TAD es:",
+    "opciones": [
+      "Una región sin contactos internos preferentes",
+      "Un único contacto puntual entre dos loci",
+      "Una proteína aisladora sin dominio cromatínico",
+      "Un dominio cromatínico con muchos contactos internos y pocos externos"
+    ],
+    "correcta": 3,
+    "explicacion": "Topological association domains actúan como clústeres topológicos."
+  },
+  {
+    "id": 27,
+    "enunciado": "Los TADs suelen estar separados por:",
+    "opciones": [
+      "Elementos aisladores o fronteras topológicas",
+      "Regiones con contactos internos máximos",
+      "Nucleótidos canónicos A,C,G,T",
+      "Mapas de contactos sin fronteras"
+    ],
+    "correcta": 0,
+    "explicacion": "Las diapositivas indican coherencia funcional y barreras entre dominios."
+  },
+  {
+    "id": 28,
+    "enunciado": "La ruptura de TADs puede asociarse con:",
+    "opciones": [
+      "Mayor aislamiento regulador siempre beneficioso",
+      "Enfermedades por alteración reguladora",
+      "Sólo cambios en la base uracilo",
+      "Ausencia de cualquier efecto sobre enhancers y genes"
+    ],
+    "correcta": 1,
+    "explicacion": "Cambiar contactos puede alterar expresión génica."
+  },
+  {
+    "id": 29,
+    "enunciado": "Reconstruir cromatina 3D a partir de Hi-C implica:",
+    "opciones": [
+      "Traducir frecuencias de contacto a secuencia proteica",
+      "Ignorar las frecuencias de contacto del mapa",
+      "Usar densidades/contactos como restricciones geométricas",
+      "Usar sólo la lista de bases A,C,G,T"
+    ],
+    "correcta": 2,
+    "explicacion": "Los contactos guían conformaciones compatibles."
+  },
+  {
+    "id": 30,
+    "enunciado": "Los navegadores 3D genome permiten:",
+    "opciones": [
+      "Determinar puentes disulfuro de proteínas",
+      "Predecir exclusivamente bases de RNA",
+      "Sustituir la captura 3C por cristalografía",
+      "Visualizar e interpretar contactos cromatínicos de datasets públicos o propios"
+    ],
+    "correcta": 3,
+    "explicacion": "Las diapositivas mencionan 3D Genome Browser."
+  }
+]

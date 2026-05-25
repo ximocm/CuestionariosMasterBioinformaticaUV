@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "En un alineamiento multiple, colocar dos residuos en la misma columna significa principalmente que:",
+    "opciones": [
+      "Tienen necesariamente el mismo estado molecular",
+      "Se propone que son caracteres comparables, normalmente homologos",
+      "Se garantiza que ocupan la misma posicion espacial en la proteina plegada",
+      "No han sufrido inserciones ni deleciones en esa region"
+    ],
+    "correcta": 1,
+    "explicacion": "Un MSA es una hipotesis de homologia posicional: las columnas representan caracteres comparables."
+  },
+  {
+    "id": 2,
+    "enunciado": "La homoplasia molecular puede aparecer por:",
+    "opciones": [
+      "Convergencia, paralelismo o reversion",
+      "Herencia de un mismo estado desde el ancestro comun",
+      "Duplicacion seguida de especiacion sin cambio de estado",
+      "Conservacion del estado ancestral en todos los linajes"
+    ],
+    "correcta": 0,
+    "explicacion": "La homoplasia es similitud sin origen comun directo y puede deberse a convergencia, paralelismo o reversion."
+  },
+  {
+    "id": 3,
+    "enunciado": "Para genes codificantes, una estrategia recomendable antes de analizar dN/dS es:",
+    "opciones": [
+      "Alinear nucleotidos sin considerar codones",
+      "Eliminar todas las posiciones sinonimas",
+      "Alinear proteinas y proyectar el alineamiento a codones",
+      "Tratar los gaps como una quinta base"
+    ],
+    "correcta": 2,
+    "explicacion": "Alinear aminoacidos ayuda a conservar homologia funcional y evita romper el marco de lectura al volver a codones."
+  },
+  {
+    "id": 4,
+    "enunciado": "El alineamiento local es especialmente adecuado cuando:",
+    "opciones": [
+      "Las secuencias completas son homologas de extremo a extremo",
+      "Solo una region o dominio de las secuencias es comparable",
+      "Se quiere forzar que no existan gaps",
+      "Las secuencias tienen exactamente la misma longitud"
+    ],
+    "correcta": 1,
+    "explicacion": "El alineamiento local busca la region con mayor similitud dentro de secuencias mas largas."
+  },
+  {
+    "id": 5,
+    "enunciado": "La penalizacion afin de gaps distingue entre:",
+    "opciones": [
+      "Gaps en DNA y gaps en proteinas",
+      "Gaps sinonimos y no sinonimos",
+      "Apertura de gap y extension de gap",
+      "Gaps homologos y gaps analogos"
+    ],
+    "correcta": 2,
+    "explicacion": "Abrir un gap suele penalizarse mas que extenderlo, porque un mismo indel puede afectar varios residuos contiguos."
+  },
+  {
+    "id": 6,
+    "enunciado": "Una limitacion importante del alineamiento progresivo es que:",
+    "opciones": [
+      "No puede usar un arbol guia",
+      "Requiere que todas las secuencias tengan la misma longitud inicial",
+      "Los errores tempranos pueden propagarse al resto del alineamiento",
+      "Reoptimiza exhaustivamente todos los pares en cada paso"
+    ],
+    "correcta": 2,
+    "explicacion": "En metodos progresivos, decisiones iniciales pueden quedar fijadas y condicionar las siguientes etapas."
+  },
+  {
+    "id": 7,
+    "enunciado": "BLOSUM62 es:",
+    "opciones": [
+      "Una matriz de nucleotidos con cuatro estados equiprobables",
+      "Una matriz de sustitucion de aminoacidos",
+      "Un sistema de penalizacion afin de gaps",
+      "Una tabla derivada solo de secuencias identicas al 100%"
+    ],
+    "correcta": 1,
+    "explicacion": "BLOSUM62 asigna puntuaciones a pares de aminoacidos segun sustituciones observadas en bloques conservados.",
+    "imagen": "../assets/tema1/tema1_blosum62.svg",
+    "imagenAlt": "Matriz BLOSUM62 con puntuaciones para pares de aminoácidos."
+  },
+  {
+    "id": 8,
+    "enunciado": "Gblocks se usa principalmente para:",
+    "opciones": [
+      "Eliminar regiones ambiguas de un alineamiento",
+      "Mantener columnas mal alineadas para aumentar la longitud",
+      "Cambiar la matriz de sustitucion usada por el alineador",
+      "Asignar soporte bootstrap a cada columna conservada"
+    ],
+    "correcta": 0,
+    "explicacion": "Gblocks filtra bloques ambiguos del MSA antes de analisis como la inferencia filogenetica."
+  },
+  {
+    "id": 9,
+    "enunciado": "En RNA estructural, el alineamiento puede necesitar informacion de estructura porque:",
+    "opciones": [
+      "El RNA no tiene sustituciones",
+      "Las bases apareadas pueden covariar manteniendo la estructura",
+      "Todos los RNAs tienen la misma longitud",
+      "Los gaps no existen en RNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Cambios compensatorios como G-C a A-U pueden conservar tallos aunque cambie la secuencia primaria."
+  },
+  {
+    "id": 10,
+    "enunciado": "La idea comun de BAli-Phy y SATe es que:",
+    "opciones": [
+      "Ignoran la filogenia para mejorar el alineamiento",
+      "Tratan alineamiento y filogenia como problemas relacionados",
+      "Fijan un unico alineamiento previo y solo optimizan el arbol",
+      "Separan por completo inserciones y deleciones de la inferencia del arbol"
+    ],
+    "correcta": 1,
+    "explicacion": "Ambos enfoques reconocen que el arbol ayuda a alinear y el alineamiento condiciona el arbol."
+  }
+]

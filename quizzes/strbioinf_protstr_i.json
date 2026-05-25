@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Las proteínas se describen en las diapositivas como:",
+    "opciones": [
+      "Cadenas de aminoácidos que permanecen siempre extendidas y sin función",
+      "Complejos formados necesariamente por varias cadenas idénticas",
+      "Polímeros lineales de aminoácidos que se pliegan en estructuras 3D funcionales",
+      "Moléculas sin enlaces peptídicos regulares"
+    ],
+    "correcta": 2,
+    "explicacion": "La secuencia aminoacídica codificada por el gen determina un polímero que puede plegarse y actuar como máquina molecular."
+  },
+  {
+    "id": 2,
+    "enunciado": "El enlace peptídico limita la conformación de una proteína porque:",
+    "opciones": [
+      "Es un enlace iónico reversible entre cadenas laterales",
+      "Rota libremente alrededor de C-N como un enlace simple",
+      "Sólo aparece dentro de hélices alfa y láminas beta",
+      "Tiene carácter parcialmente doble y define estructuras planares"
+    ],
+    "correcta": 3,
+    "explicacion": "La configuración electrónica del enlace peptídico reduce la libertad de rotación."
+  },
+  {
+    "id": 3,
+    "enunciado": "La estructura primaria de una proteína es:",
+    "opciones": [
+      "La secuencia lineal de aminoácidos",
+      "El plegamiento global de una cadena única",
+      "La asociación estable entre varias cadenas",
+      "El patrón local de hélices, láminas y giros"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el nivel más básico de organización proteica."
+  },
+  {
+    "id": 4,
+    "enunciado": "La estructura secundaria corresponde a:",
+    "opciones": [
+      "La secuencia completa de aminoácidos",
+      "Arreglos locales del esqueleto proteico estabilizados por interacciones rápidas",
+      "El empaquetamiento global de todos los dominios",
+      "La asociación estable de varias subunidades"
+    ],
+    "correcta": 1,
+    "explicacion": "Incluye hélices, láminas y giros formados localmente."
+  },
+  {
+    "id": 5,
+    "enunciado": "Una alfa hélice típica tiene aproximadamente:",
+    "opciones": [
+      "2,0 aminoácidos por vuelta",
+      "4,8 aminoácidos por vuelta",
+      "3,6 aminoácidos por vuelta",
+      "10 aminoácidos por vuelta"
+    ],
+    "correcta": 2,
+    "explicacion": "Es una propiedad geométrica clásica de la alfa hélice."
+  },
+  {
+    "id": 6,
+    "enunciado": "La estructura terciaria es:",
+    "opciones": [
+      "La secuencia lineal de residuos",
+      "Los patrones locales de hélice, lámina y giro",
+      "La asociación de varias cadenas ya plegadas",
+      "La disposición tridimensional final de los elementos de estructura secundaria"
+    ],
+    "correcta": 3,
+    "explicacion": "Representa el plegamiento global de una cadena proteica."
+  },
+  {
+    "id": 7,
+    "enunciado": "La estructura cuaternaria describe:",
+    "opciones": [
+      "La asociación de varias cadenas proteicas en un complejo",
+      "El orden lineal de aminoácidos",
+      "Los giros y hélices locales de una cadena",
+      "El plegamiento de una sola cadena proteica"
+    ],
+    "correcta": 0,
+    "explicacion": "Puede implicar subunidades iguales o diferentes."
+  },
+  {
+    "id": 8,
+    "enunciado": "La principal fuerza conductora del plegamiento de proteínas globulares es:",
+    "opciones": [
+      "La formación obligatoria de puentes disulfuro en todas las proteínas",
+      "El efecto hidrofóbico",
+      "La repulsión entre enlaces peptídicos planares",
+      "La atracción universal entre residuos cargados opuestos"
+    ],
+    "correcta": 1,
+    "explicacion": "Los residuos apolares tienden a quedar enterrados en el interior."
+  },
+  {
+    "id": 9,
+    "enunciado": "En proteínas de membrana, la lógica del efecto hidrofóbico se invierte en parte porque:",
+    "opciones": [
+      "Los residuos polares siempre quedan expuestos al núcleo lipídico",
+      "Las hélices de membrana carecen de interacciones de van der Waals",
+      "Los residuos hidrofóbicos pueden quedar expuestos al entorno lipídico",
+      "El entorno de membrana favorece superficies externas cargadas"
+    ],
+    "correcta": 2,
+    "explicacion": "El medio de membrana favorece superficies apolares."
+  },
+  {
+    "id": 10,
+    "enunciado": "Un puente disulfuro estabiliza una proteína mediante:",
+    "opciones": [
+      "Una red de puentes de hidrógeno entre carbonilos",
+      "Una interacción electrostática entre lisina y glutamato",
+      "El enterramiento reversible de residuos apolares",
+      "Un enlace covalente entre cisteínas"
+    ],
+    "correcta": 3,
+    "explicacion": "Es una interacción covalente fuerte entre cadenas laterales."
+  },
+  {
+    "id": 11,
+    "enunciado": "Un puente salino es:",
+    "opciones": [
+      "Una interacción electrostática entre residuos cargados",
+      "Un enlace covalente entre dos cisteínas",
+      "Un puente de hidrógeno entre grupos peptídicos",
+      "Una interacción hidrofóbica entre residuos apolares"
+    ],
+    "correcta": 0,
+    "explicacion": "También se denomina enlace iónico o interacción electrostática."
+  },
+  {
+    "id": 12,
+    "enunciado": "El experimento de Anfinsen demostró que:",
+    "opciones": [
+      "La estructura nativa requiere siempre una plantilla externa",
+      "La secuencia puede contener la información necesaria para alcanzar la estructura nativa",
+      "La secuencia pierde toda información al desnaturalizarse",
+      "Sólo las chaperonas determinan el plegamiento final"
+    ],
+    "correcta": 1,
+    "explicacion": "La ribonucleasa podía recuperar actividad tras desnaturalización y renaturalización."
+  },
+  {
+    "id": 13,
+    "enunciado": "Un homocomplejo está formado por:",
+    "opciones": [
+      "Subunidades de familias proteicas no relacionadas",
+      "Una única cadena con varios dominios",
+      "Subunidades iguales o del mismo tipo de proteína",
+      "Subunidades distintas en proporciones variables"
+    ],
+    "correcta": 2,
+    "explicacion": "Se opone a heterocomplejos, formados por cadenas distintas."
+  },
+  {
+    "id": 14,
+    "enunciado": "Un heterocomplejo está formado por:",
+    "opciones": [
+      "Subunidades idénticas repetidas",
+      "Una sola cadena con estructura terciaria",
+      "Residuos iguales en todos los sitios de unión",
+      "Subunidades proteicas diferentes"
+    ],
+    "correcta": 3,
+    "explicacion": "La estructura cuaternaria puede implicar proteínas distintas."
+  },
+  {
+    "id": 15,
+    "enunciado": "Las proteínas intrínsecamente desordenadas rompen el paradigma clásico porque:",
+    "opciones": [
+      "Pueden ser funcionales sin una estructura 3D fija única",
+      "Siempre carecen de función biológica medible",
+      "Sólo funcionan cuando forman cristales ordenados",
+      "Adoptan una única conformación rígida antes de unirse"
+    ],
+    "correcta": 0,
+    "explicacion": "Funcionan como conjuntos de conformaciones interconvertibles."
+  },
+  {
+    "id": 16,
+    "enunciado": "Los dominios proteicos son importantes porque:",
+    "opciones": [
+      "Son segmentos siempre sin estructura estable",
+      "Actúan como unidades estructurales, funcionales y evolutivas",
+      "Sólo aparecen en proteínas multiméricas",
+      "Impiden la evolución modular de nuevas funciones"
+    ],
+    "correcta": 1,
+    "explicacion": "Los dominios ayudan a organizar el universo de proteínas."
+  },
+  {
+    "id": 17,
+    "enunciado": "La difracción de rayos X se usa sobre todo para:",
+    "opciones": [
+      "Medir directamente movimientos rápidos en solución",
+      "Secuenciar aminoácidos de proteínas desconocidas",
+      "Determinar estructuras 3D de proteínas y complejos cristalizables",
+      "Inferir estructura secundaria sin cristal ni difracción"
+    ],
+    "correcta": 2,
+    "explicacion": "Es una técnica experimental central en estructura terciaria."
+  },
+  {
+    "id": 18,
+    "enunciado": "Una limitación de la difracción de rayos X es:",
+    "opciones": [
+      "No puede generar mapas de densidad electrónica",
+      "No permite estudiar complejos cristalizables",
+      "Requiere siempre proteínas completamente desordenadas",
+      "Aporta poca información dinámica directa"
+    ],
+    "correcta": 3,
+    "explicacion": "La estructura cristalina puede no reflejar todos los movimientos de la proteína."
+  },
+  {
+    "id": 19,
+    "enunciado": "La RMN es especialmente útil para:",
+    "opciones": [
+      "Proteínas relativamente pequeñas y dinámica en solución",
+      "Cristales grandes con redes periódicas rígidas",
+      "Partículas gigantes vitrificadas en hielo",
+      "Modelos sin información experimental de solución"
+    ],
+    "correcta": 0,
+    "explicacion": "NMR aporta restricciones estructurales y puede capturar dinámica."
+  },
+  {
+    "id": 20,
+    "enunciado": "La crio-microscopía electrónica es especialmente adecuada para:",
+    "opciones": [
+      "Péptidos muy pequeños y altamente flexibles",
+      "Complejos muy grandes y proteínas difíciles de cristalizar",
+      "Cristales proteicos con difracción de alta resolución",
+      "Seguimiento atómico de proteínas pequeñas en solución"
+    ],
+    "correcta": 1,
+    "explicacion": "Cryo-EM ha ganado importancia para grandes ensamblajes macromoleculares."
+  },
+  {
+    "id": 21,
+    "enunciado": "Una señal experimental de desorden en rayos X es:",
+    "opciones": [
+      "Muchas restricciones NOE de largo alcance",
+      "Picos bien dispersos en espectros de RMN",
+      "Densidad electrónica ausente o factores B muy altos",
+      "Densidad electrónica continua y factores B bajos"
+    ],
+    "correcta": 2,
+    "explicacion": "Las regiones móviles o desordenadas pueden no resolverse bien."
+  },
+  {
+    "id": 22,
+    "enunciado": "Una señal experimental de desorden en RMN es:",
+    "opciones": [
+      "Difracción cristalina con densidad bien definida",
+      "Factores B bajos en toda la cadena",
+      "Muchas restricciones NOE de largo alcance",
+      "Falta de restricciones NOE suficientes"
+    ],
+    "correcta": 3,
+    "explicacion": "La ausencia de NOEs indica flexibilidad o ausencia de estructura estable."
+  },
+  {
+    "id": 23,
+    "enunciado": "La bioinformática participa en la determinación estructural mediante:",
+    "opciones": [
+      "Procesamiento de datos experimentales, validación y predicción de estructuras",
+      "Sustituir por completo la recogida de datos experimentales",
+      "Convertir secuencias en cristales aptos para difracción",
+      "Eliminar la necesidad de validar modelos estructurales"
+    ],
+    "correcta": 0,
+    "explicacion": "Las diapositivas destacan procesamiento, validación y predicción."
+  },
+  {
+    "id": 24,
+    "enunciado": "La validación estructural evalúa, entre otros aspectos:",
+    "opciones": [
+      "Sólo el número de publicaciones que citan la estructura",
+      "Ángulos diedros, choques, accesibilidad y estereoquímica",
+      "La especie de origen sin revisar coordenadas",
+      "Únicamente el tamaño total de la proteína"
+    ],
+    "correcta": 1,
+    "explicacion": "Sirve para detectar modelos físicamente improbables."
+  },
+  {
+    "id": 25,
+    "enunciado": "El alineamiento estructural busca:",
+    "opciones": [
+      "Ordenar secuencias por identidad global",
+      "Comparar sólo masas moleculares de proteínas",
+      "Equivalencias entre residuos basadas en criterios geométricos",
+      "Medir expresión génica de dominios homólogos"
+    ],
+    "correcta": 2,
+    "explicacion": "No se basa principalmente en similitud de secuencia."
+  },
+  {
+    "id": 26,
+    "enunciado": "El alineamiento estructural es especialmente útil para:",
+    "opciones": [
+      "Secuencias idénticas con estructura ya conocida",
+      "Comparar proteínas sin coordenadas 3D",
+      "Detectar únicamente motivos de secuencia cortos",
+      "Homólogos remotos y análogos estructurales sin similitud clara de secuencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Permite comparar proteínas cuando la secuencia ya no alinea bien."
+  },
+  {
+    "id": 27,
+    "enunciado": "RMSD se usa habitualmente para:",
+    "opciones": [
+      "Puntuar la desviación entre estructuras equivalentes superpuestas",
+      "Contar residuos hidrofóbicos expuestos",
+      "Asignar clases CATH a partir de secuencia",
+      "Predecir enlaces peptídicos planares"
+    ],
+    "correcta": 0,
+    "explicacion": "Root mean square deviation resume diferencias espaciales."
+  },
+  {
+    "id": 28,
+    "enunciado": "Una variante del alineamiento estructural es:",
+    "opciones": [
+      "Alineamiento sólo por identidad de secuencia",
+      "Alineamiento local, flexible o múltiple",
+      "Clasificación jerárquica SCOP",
+      "Validación estereoquímica del modelo"
+    ],
+    "correcta": 1,
+    "explicacion": "Las diapositivas listan estas variantes."
+  },
+  {
+    "id": 29,
+    "enunciado": "El espacio de folds proteicos naturales se considera:",
+    "opciones": [
+      "Tan grande como todas las secuencias posibles",
+      "Uniformemente poblado por todas las familias",
+      "Relativamente pequeño y con población de secuencias muy desigual",
+      "Limitado sólo a proteínas de membrana"
+    ],
+    "correcta": 2,
+    "explicacion": "Se estima que hay muchos menos folds que secuencias posibles."
+  },
+  {
+    "id": 30,
+    "enunciado": "Secuencias muy similares suelen:",
+    "opciones": [
+      "Adoptar siempre folds no relacionados",
+      "Perder cualquier similitud estructural",
+      "Requerir distintas clases CATH por definición",
+      "Plegarse en la misma estructura 3D"
+    ],
+    "correcta": 3,
+    "explicacion": "La similitud de secuencia alta conserva estructura."
+  },
+  {
+    "id": 31,
+    "enunciado": "Secuencias muy diferentes pueden compartir fold por:",
+    "opciones": [
+      "Homología remota o convergencia evolutiva",
+      "Identidad de secuencia necesariamente alta",
+      "Errores de alineamiento estructural únicamente",
+      "Ausencia total de restricciones físicas"
+    ],
+    "correcta": 0,
+    "explicacion": "Mismo fold no siempre implica similitud de secuencia detectable."
+  },
+  {
+    "id": 32,
+    "enunciado": "En SCOP, la categoría superfamily agrupa proteínas con:",
+    "opciones": [
+      "La misma secuencia casi idéntica",
+      "El mismo origen evolutivo aunque la similitud de secuencia sea baja",
+      "Sólo el mismo contenido de hélices y láminas",
+      "Ausencia de cualquier indicio evolutivo"
+    ],
+    "correcta": 1,
+    "explicacion": "Superfamily implica homología."
+  },
+  {
+    "id": 33,
+    "enunciado": "En SCOP, la categoría family exige:",
+    "opciones": [
+      "Sólo parecido de arquitectura global",
+      "Convergencia estructural sin homología",
+      "Clara similitud de secuencia",
+      "Únicamente pertenecer a la misma clase secundaria"
+    ],
+    "correcta": 2,
+    "explicacion": "Family es un nivel más cercano que superfamily."
+  },
+  {
+    "id": 34,
+    "enunciado": "CATH organiza dominios siguiendo la jerarquía:",
+    "opciones": [
+      "Family, Superfamily, Fold, Class",
+      "Primary, Secondary, Tertiary, Quaternary",
+      "Domain, Motif, Active site, Ligand",
+      "Class, Architecture, Topology, Homologous superfamily"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la jerarquía indicada en las diapositivas."
+  }
+]

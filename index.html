@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuizForge</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="quiz-panel" aria-labelledby="quiz-title">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">QuizForge</p>
+            <h1 id="quiz-title">Entrena examen a examen</h1>
+          </div>
+          <div class="score" aria-live="polite">
+            <span id="progress">0 / 0</span>
+            <strong id="score">0 aciertos</strong>
+          </div>
+        </header>
+
+        <div class="loader-row">
+          <label for="quiz-select" class="select-label">Asignatura y quiz</label>
+          <select id="quiz-select" disabled>
+            <option>Cargando quizzes...</option>
+          </select>
+          <button id="refresh-quizzes-button" type="button" class="ghost-button">Actualizar</button>
+          <button id="restart-button" type="button" class="ghost-button">Reiniciar</button>
+        </div>
+
+        <article class="question-area">
+          <p id="question-text" class="question-text">Cargando preguntas...</p>
+          <figure id="question-image-wrap" class="question-image-wrap" hidden>
+            <img id="question-image" class="question-image" alt="" />
+          </figure>
+          <div id="options" class="options" role="list"></div>
+        </article>
+
+        <section id="feedback" class="feedback" aria-live="polite" hidden>
+          <h2 id="feedback-title"></h2>
+          <p id="feedback-text"></p>
+          <button id="explanation-button" type="button" class="ghost-button">Ver explicación</button>
+          <p id="explanation" class="explanation" hidden></p>
+        </section>
+
+        <footer class="actions">
+          <button id="next-button" type="button" disabled>Siguiente</button>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

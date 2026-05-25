@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Antes de un experimento proteómico hay que considerar:",
+    "opciones": [
+      "Tipo de muestra, complejidad, contaminantes e instrumentación",
+      "Únicamente la enzima de digestión que se usará",
+      "Solo el modelo de software de búsqueda",
+      "Exclusivamente el número de genes anotados"
+    ],
+    "correcta": 0,
+    "explicacion": "Estos factores definen la estrategia analítica."
+  },
+  {
+    "id": 2,
+    "enunciado": "La preparación de muestra busca:",
+    "opciones": [
+      "Añadir sales y detergentes incompatibles con MS",
+      "Concentrar, limpiar, reducir/alquilar, digerir y ajustar medio",
+      "Mantener puentes disulfuro intactos antes de digerir",
+      "Evitar cualquier control de pH o contaminantes"
+    ],
+    "correcta": 1,
+    "explicacion": "El objetivo es hacer la muestra compatible y reproducible."
+  },
+  {
+    "id": 3,
+    "enunciado": "Reducir y alquilar cisteínas evita:",
+    "opciones": [
+      "El corte de lisina y arginina por tripsina",
+      "La formación de gotitas cargadas en ESI",
+      "Puentes disulfuro y artefactos de tioles reactivos",
+      "La selección de iones por un cuadrupolo"
+    ],
+    "correcta": 2,
+    "explicacion": "Bloquea grupos tiol antes del análisis."
+  },
+  {
+    "id": 4,
+    "enunciado": "En bottom-up se requiere:",
+    "opciones": [
+      "Analizar siempre proteínas intactas sin corte",
+      "Usar solo imagen MALDI de tejidos",
+      "Omitir la digestión para conservar todos los enlaces peptídicos",
+      "Proteólisis para generar péptidos"
+    ],
+    "correcta": 3,
+    "explicacion": "Las proteínas se digieren antes de LC-MS/MS."
+  },
+  {
+    "id": 5,
+    "enunciado": "La tripsina corta después de:",
+    "opciones": [
+      "Lisina y arginina, salvo antes de prolina",
+      "Fenilalanina y tirosina, salvo antes de prolina",
+      "Antes de todos los residuos ácidos",
+      "Al azar en cualquier enlace peptídico"
+    ],
+    "correcta": 0,
+    "explicacion": "Genera péptidos adecuados para MS."
+  },
+  {
+    "id": 6,
+    "enunciado": "La tripsina es útil porque:",
+    "opciones": [
+      "Genera únicamente iones monocargados para MALDI",
+      "Produce péptidos de tamaño adecuado y carga positiva",
+      "Evita por completo la separación cromatográfica",
+      "Produce siempre proteínas intactas cargadas negativamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Lys y Arg facilitan ionización positiva."
+  },
+  {
+    "id": 7,
+    "enunciado": "La quimiotripsina corta preferentemente:",
+    "opciones": [
+      "Lisina y arginina, salvo antes de prolina",
+      "Cisteínas después de la alquilación",
+      "Residuos apolares o aromáticos",
+      "El extremo N-terminal de todas las proteínas"
+    ],
+    "correcta": 2,
+    "explicacion": "Es una alternativa a tripsina."
+  },
+  {
+    "id": 8,
+    "enunciado": "Fraccionar una muestra sirve para:",
+    "opciones": [
+      "Aumentar deliberadamente el rango dinámico de la muestra",
+      "Mezclar fracciones para ocultar péptidos minoritarios",
+      "Eliminar la necesidad de ionizar los péptidos",
+      "Reducir complejidad antes de la MS"
+    ],
+    "correcta": 3,
+    "explicacion": "Aumenta la probabilidad de detectar péptidos menos abundantes."
+  },
+  {
+    "id": 9,
+    "enunciado": "El fraccionamiento celular permite:",
+    "opciones": [
+      "Relacionar proteínas con compartimentos subcelulares",
+      "Separar péptidos por m/z dentro del analizador",
+      "Calcular masa monoisotópica desde la envolvente isotópica",
+      "Fragmentar precursores en una cámara de colisión"
+    ],
+    "correcta": 0,
+    "explicacion": "Puede detectar cambios de localización."
+  },
+  {
+    "id": 10,
+    "enunciado": "Una inmunoprecipitación de complejos permite:",
+    "opciones": [
+      "Medir únicamente la masa exacta de un péptido aislado",
+      "Estudiar proteínas que interaccionan con una proteína de interés",
+      "Enriquecer proteínas por punto isoeléctrico sin anticuerpo",
+      "Romper todas las interacciones antes de la captura"
+    ],
+    "correcta": 1,
+    "explicacion": "Enriquece subproteomas específicos."
+  },
+  {
+    "id": 11,
+    "enunciado": "nanoHPLC trabaja típicamente a:",
+    "opciones": [
+      "Flujos de mililitros por minuto",
+      "Flujos de litros por minuto",
+      "Flujos de cientos de nL/min",
+      "Flujos de microlitros por segundo"
+    ],
+    "correcta": 2,
+    "explicacion": "El PDF menciona 100-300 nL/min."
+  },
+  {
+    "id": 12,
+    "enunciado": "Un flujo bajo en electrospray mejora:",
+    "opciones": [
+      "La tolerancia a sales sin limpieza de muestra",
+      "La especificidad de corte de la enzima de digestión",
+      "La masa teórica de cada péptido antes de ionizar",
+      "La sensibilidad de ionización"
+    ],
+    "correcta": 3,
+    "explicacion": "La ionización ESI es más eficiente a flujos bajos."
+  },
+  {
+    "id": 13,
+    "enunciado": "La precolumna en nanoHPLC permite:",
+    "opciones": [
+      "Retener y lavar muestra antes de la columna analítica",
+      "Fragmentar precursores seleccionados",
+      "Medir frecuencia orbital de iones",
+      "Introducir matriz para ionización MALDI"
+    ],
+    "correcta": 0,
+    "explicacion": "Conecta sistema de alto y bajo flujo."
+  },
+  {
+    "id": 14,
+    "enunciado": "Un espectrómetro de masas contiene:",
+    "opciones": [
+      "Columna de electroforesis, membrana y anticuerpo",
+      "Fuente de ionización, analizador y detector",
+      "Matriz, gel 2D y fluoróforo",
+      "Termociclador, cebadores y polimerasa"
+    ],
+    "correcta": 1,
+    "explicacion": "Son los tres bloques instrumentales principales."
+  },
+  {
+    "id": 15,
+    "enunciado": "MALDI significa:",
+    "opciones": [
+      "Mass Analyzer Laser Detection Ionization",
+      "Magnetic Assisted Linear Detector Imaging",
+      "Matrix-Assisted Laser Desorption/Ionization",
+      "Molecular Affinity Labeling and Direct Ionization"
+    ],
+    "correcta": 2,
+    "explicacion": "Usa matriz y láser para desorber/ionizar."
+  },
+  {
+    "id": 16,
+    "enunciado": "MALDI produce mayoritariamente:",
+    "opciones": [
+      "Series extensas de iones con cargas múltiples",
+      "Moléculas neutras sin ionización detectable",
+      "Fragmentos b e y como producto dominante de la fuente",
+      "Iones monocargados"
+    ],
+    "correcta": 3,
+    "explicacion": "Esto simplifica interpretación de espectros."
+  },
+  {
+    "id": 17,
+    "enunciado": "ESI requiere:",
+    "opciones": [
+      "Muestra en solución y alto voltaje",
+      "Matriz cristalina irradiada por láser",
+      "Proteínas inmovilizadas sobre una membrana",
+      "Muestra seca sin campo eléctrico"
+    ],
+    "correcta": 0,
+    "explicacion": "Genera gotitas cargadas y después iones gaseosos."
+  },
+  {
+    "id": 18,
+    "enunciado": "ESI produce frecuentemente:",
+    "opciones": [
+      "Solo iones monocargados como señal principal",
+      "Iones con múltiples cargas",
+      "Únicamente moléculas neutras sin carga",
+      "Iones reporteros isobáricos como señal de la fuente"
+    ],
+    "correcta": 1,
+    "explicacion": "Permite observar moléculas grandes a m/z más bajos."
+  },
+  {
+    "id": 19,
+    "enunciado": "TOF separa iones por:",
+    "opciones": [
+      "Estabilidad de trayectorias en campos de radiofrecuencia",
+      "Frecuencia orbital en una trampa electrostática",
+      "Tiempo de vuelo proporcional a m/z",
+      "Movilidad frente a gas de deriva"
+    ],
+    "correcta": 2,
+    "explicacion": "Los iones llegan al detector a tiempos distintos."
+  },
+  {
+    "id": 20,
+    "enunciado": "Un cuadrupolo actúa como:",
+    "opciones": [
+      "Detector que mide únicamente abundancia de electrones",
+      "Cámara de colisión que fragmenta todos los iones",
+      "Fuente láser para desorción de la muestra",
+      "Filtro de masas por estabilidad de trayectorias"
+    ],
+    "correcta": 3,
+    "explicacion": "Sólo pasan iones con m/z compatible con las condiciones."
+  },
+  {
+    "id": 21,
+    "enunciado": "Orbitrap mide:",
+    "opciones": [
+      "Frecuencia orbital de iones para calcular m/z",
+      "Tiempo que tarda el ion en cruzar un tubo libre",
+      "Trayectoria estable entre cuatro barras",
+      "Movilidad en un gas de arrastre"
+    ],
+    "correcta": 0,
+    "explicacion": "Usa transformada de Fourier y ofrece alta resolución."
+  },
+  {
+    "id": 22,
+    "enunciado": "La movilidad iónica separa por:",
+    "opciones": [
+      "Solo masa exacta en vacío",
+      "Conformación o superficie del ion",
+      "Intensidad total del pico cromatográfico",
+      "Secuencia de aminoácidos por diferencias de masa"
+    ],
+    "correcta": 1,
+    "explicacion": "Añade un criterio distinto a m/z."
+  },
+  {
+    "id": 23,
+    "enunciado": "TIMS acumula y eluye iones según:",
+    "opciones": [
+      "Solo masa monoisotópica del precursor",
+      "Tiempo de retención cromatográfico",
+      "Movilidad iónica frente a campo eléctrico y gas",
+      "Intensidad absoluta del pico MS1"
+    ],
+    "correcta": 2,
+    "explicacion": "Permite separar especies con igual masa y distinta forma."
+  },
+  {
+    "id": 24,
+    "enunciado": "Un espectro de masas muestra:",
+    "opciones": [
+      "Tiempo de retención frente a pH",
+      "Cobertura de secuencia frente a longitud proteica",
+      "Fluorescencia frente a ciclo de amplificación",
+      "Intensidad frente a m/z"
+    ],
+    "correcta": 3,
+    "explicacion": "Cada pico representa iones detectados."
+  },
+  {
+    "id": 25,
+    "enunciado": "La envolvente isotópica se debe a:",
+    "opciones": [
+      "Isótopos naturales de los elementos",
+      "Fragmentación inducida por colisión",
+      "Errores de calibración aleatorios",
+      "Diferentes tiempos de retención cromatográfica"
+    ],
+    "correcta": 0,
+    "explicacion": "Varios picos pueden pertenecer al mismo ion."
+  },
+  {
+    "id": 26,
+    "enunciado": "El pico monoisotópico es:",
+    "opciones": [
+      "El pico promedio ponderado por todos los isótopos",
+      "El de composición con isótopos más abundantes y ligeros en proteómica",
+      "El pico más intenso aunque contenga isótopos pesados",
+      "Un fragmento C-terminal generado en MS/MS"
+    ],
+    "correcta": 1,
+    "explicacion": "Es el pico de masa exacta usada para identificación."
+  },
+  {
+    "id": 27,
+    "enunciado": "La masa promedio es:",
+    "opciones": [
+      "La masa del pico monoisotópico más ligero",
+      "La masa de un único fragmento b",
+      "Un cálculo ponderado por abundancias isotópicas",
+      "La carga calculada por separación entre picos"
+    ],
+    "correcta": 2,
+    "explicacion": "No necesariamente coincide con un pico experimental."
+  },
+  {
+    "id": 28,
+    "enunciado": "La separación isotópica permite calcular:",
+    "opciones": [
+      "El tiempo de retención cromatográfico",
+      "La longitud de la proteína de origen",
+      "La frecuencia de corte de la tripsina",
+      "La carga del ion como inversa de la diferencia m/z"
+    ],
+    "correcta": 3,
+    "explicacion": "Si Δm/z es 0,5, la carga es 2."
+  },
+  {
+    "id": 29,
+    "enunciado": "La intensidad de un pico depende de:",
+    "opciones": [
+      "Abundancia y facilidad de ionización",
+      "Solo la masa molecular del péptido",
+      "Solo la carga nominal del ion",
+      "Solo la exactitud de calibración del instrumento"
+    ],
+    "correcta": 0,
+    "explicacion": "No todos los péptidos ionizan igual."
+  },
+  {
+    "id": 30,
+    "enunciado": "La precisión es:",
+    "opciones": [
+      "Proximidad al valor teórico",
+      "Reproducibilidad entre medidas",
+      "Anchura del pico a media altura",
+      "Ausencia total de contaminantes en la muestra"
+    ],
+    "correcta": 1,
+    "explicacion": "No debe confundirse con exactitud."
+  },
+  {
+    "id": 31,
+    "enunciado": "La exactitud es:",
+    "opciones": [
+      "Repetibilidad entre inyecciones",
+      "Anchura del pico a media altura",
+      "Proximidad al valor real o teórico",
+      "Número de fragmentos asignados en MS/MS"
+    ],
+    "correcta": 2,
+    "explicacion": "Suele expresarse en ppm."
+  },
+  {
+    "id": 32,
+    "enunciado": "FWHM se relaciona con:",
+    "opciones": [
+      "Cantidad inicial de muestra inyectada",
+      "Número de cargas del precursor",
+      "Secuencia de aminoácidos deducida de novo",
+      "Resolución de un pico"
+    ],
+    "correcta": 3,
+    "explicacion": "Es el ancho del pico a media altura."
+  },
+  {
+    "id": 33,
+    "enunciado": "Un instrumento bien calibrado muestra errores:",
+    "opciones": [
+      "Centrados alrededor de 0 ppm",
+      "Desplazados siempre hacia +50 ppm",
+      "Separados en dos poblaciones por muestra",
+      "Iguales a la intensidad del pico"
+    ],
+    "correcta": 0,
+    "explicacion": "Un desplazamiento indica sesgo de calibración."
+  },
+  {
+    "id": 34,
+    "enunciado": "En MS/MS, Q2 de un triple cuadrupolo suele ser:",
+    "opciones": [
+      "Selector de precursores Q1",
+      "Cámara de colisión",
+      "Analizador de fragmentos Q3",
+      "Fuente de ionización ESI"
+    ],
+    "correcta": 1,
+    "explicacion": "Q1 selecciona precursor y Q3 analiza fragmentos."
+  },
+  {
+    "id": 35,
+    "enunciado": "Los iones b son:",
+    "opciones": [
+      "Fragmentos C-terminales",
+      "Iones precursores intactos",
+      "Fragmentos N-terminales",
+      "Pérdidas neutras sin extremo definido"
+    ],
+    "correcta": 2,
+    "explicacion": "Se generan por rotura del enlace peptídico."
+  },
+  {
+    "id": 36,
+    "enunciado": "Los iones y son:",
+    "opciones": [
+      "Fragmentos N-terminales",
+      "Iones moleculares sin fragmentar",
+      "Aductos de sodio del precursor",
+      "Fragmentos C-terminales"
+    ],
+    "correcta": 3,
+    "explicacion": "Son muy usados para interpretar espectros MS/MS."
+  },
+  {
+    "id": 37,
+    "enunciado": "La secuenciación de novo usa:",
+    "opciones": [
+      "Diferencias de masa entre fragmentos para inferir aminoácidos",
+      "Solo la intensidad total de un pico MS1",
+      "El tiempo de retención cromatográfico",
+      "La cobertura de un genoma de referencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Permite deducir secuencia sin búsqueda directa en base de datos."
+  }
+]

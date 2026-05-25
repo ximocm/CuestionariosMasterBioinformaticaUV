@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La genómica se define como el estudio de:",
+    "opciones": [
+      "El contenido, organización, función y evolución de genomas completos",
+      "Un único gen aislado y su patrón de herencia mendeliana",
+      "Sólo un segmento cromosómico aislado sin contexto genómico",
+      "Exclusivamente la expresión de un gen bajo una condición"
+    ],
+    "correcta": 0,
+    "explicacion": "La genómica aborda la información hereditaria como un conjunto completo."
+  },
+  {
+    "id": 2,
+    "enunciado": "La principal diferencia entre genética clásica y genómica es que la genómica:",
+    "opciones": [
+      "Se limita a cruzamientos y genealogías familiares",
+      "Estudia la información hereditaria de forma integral",
+      "Analiza sólo un locus responsable de un fenotipo",
+      "Ignora la organización global del material hereditario"
+    ],
+    "correcta": 1,
+    "explicacion": "La genética clásica tiende a aislar problemas; la genómica analiza sistemas completos."
+  },
+  {
+    "id": 3,
+    "enunciado": "En el tema Conceptos generales de Técnicas Ómicas, el término genómica se atribuye a:",
+    "opciones": [
+      "Watson y Crick al describir la doble hélice",
+      "Frederick Sanger al desarrollar su método de secuenciación",
+      "Thomas Roderick en 1986",
+      "Craig Venter durante el Proyecto Genoma Humano"
+    ],
+    "correcta": 2,
+    "explicacion": "El PDF lo vincula a la cartografía, secuenciación y análisis de genomas completos."
+  },
+  {
+    "id": 4,
+    "enunciado": "La genómica estructural se centra en:",
+    "opciones": [
+      "Medir cambios de expresión génica entre tejidos",
+      "Inferir rutas metabólicas a partir de proteínas expresadas",
+      "Estudiar sólo las interacciones entre proteínas",
+      "La estructura y organización de los genomas"
+    ],
+    "correcta": 3,
+    "explicacion": "Este bloque estudia mapas, secuencias, organización y arquitectura genómica."
+  },
+  {
+    "id": 5,
+    "enunciado": "La genómica funcional incluye especialmente:",
+    "opciones": [
+      "El análisis del transcriptoma y del proteoma",
+      "La elaboración exclusiva de mapas físicos del DNA",
+      "La medida del tamaño total del genoma sin estudiar expresión",
+      "La localización de cromosomas sin analizar productos génicos"
+    ],
+    "correcta": 0,
+    "explicacion": "La función del genoma se estudia mediante sus productos de expresión."
+  },
+  {
+    "id": 6,
+    "enunciado": "La proteómica se encarga de:",
+    "opciones": [
+      "Contar genes codificantes en un genoma completo",
+      "Determinar estructuras, abundancia y funciones de proteínas",
+      "Secuenciar directamente todo el DNA nuclear",
+      "Medir sólo los niveles de RNA mensajero"
+    ],
+    "correcta": 1,
+    "explicacion": "La proteómica estudia directamente el conjunto de proteínas presentes."
+  },
+  {
+    "id": 7,
+    "enunciado": "HUGO se creó principalmente para:",
+    "opciones": [
+      "Nombrar genes humanos sin coordinar proyectos de secuenciación",
+      "Sustituir los centros públicos por una única empresa privada",
+      "Coordinar esfuerzos internacionales y evitar duplicaciones",
+      "Secuenciar únicamente organismos modelo no humanos"
+    ],
+    "correcta": 2,
+    "explicacion": "HUGO organizó el trabajo global del Proyecto Genoma Humano."
+  },
+  {
+    "id": 8,
+    "enunciado": "El Proyecto Genoma Humano se lanzó en:",
+    "opciones": [
+      "1986",
+      "1996",
+      "2003",
+      "1990"
+    ],
+    "correcta": 3,
+    "explicacion": "El PDF indica que se lanzó en 1990 con un objetivo inicial de 15 años."
+  },
+  {
+    "id": 9,
+    "enunciado": "La primera etapa del Proyecto Genoma Humano buscaba:",
+    "opciones": [
+      "Elaborar mapas genéticos y físicos de suficiente resolución",
+      "Anotar manualmente todas las proteínas humanas antes de secuenciar",
+      "Secuenciar primero sólo los transcriptomas de tejidos adultos",
+      "Comparar exclusivamente genomas ya completos de otras especies"
+    ],
+    "correcta": 0,
+    "explicacion": "Antes de secuenciar completamente se necesitaban mapas y tecnología madura."
+  },
+  {
+    "id": 10,
+    "enunciado": "La estrategia shotgun global se basa en:",
+    "opciones": [
+      "Ordenar clones en mapas físicos antes de secuenciar cada región",
+      "Fragmentar masivamente el genoma y ensamblar computacionalmente",
+      "Secuenciar sólo genes previamente anotados en cromosomas concretos",
+      "Leer cromosomas completos de extremo a extremo sin fragmentarlos"
+    ],
+    "correcta": 1,
+    "explicacion": "Craig Venter impulsó esta aproximación para genomas completos."
+  },
+  {
+    "id": 11,
+    "enunciado": "Saccharomyces cerevisiae fue relevante porque:",
+    "opciones": [
+      "Fue el primer organismo con genoma procariota publicado",
+      "Permitió definir por primera vez el código genético universal",
+      "Fue el primer genoma eucariota completamente secuenciado",
+      "Representó el primer genoma humano de referencia terminado"
+    ],
+    "correcta": 2,
+    "explicacion": "El PDF lo sitúa como hito de 1996."
+  },
+  {
+    "id": 12,
+    "enunciado": "Una característica común de genomas eucariotas es:",
+    "opciones": [
+      "La ausencia casi total de regiones intergénicas",
+      "La organización de todos los genes en operones compactos",
+      "Un único cromosoma circular sin secuencias repetidas",
+      "La redundancia por duplicaciones, familias génicas y repeticiones"
+    ],
+    "correcta": 3,
+    "explicacion": "El PDF contrasta esta redundancia con genomas bacterianos más compactos."
+  },
+  {
+    "id": 13,
+    "enunciado": "Arabidopsis thaliana fue importante como:",
+    "opciones": [
+      "Modelo vegetal con utilidad para interpretar genes de cultivos",
+      "Primer vertebrado usado para comparar genomas animales",
+      "Bacteria modelo para estudiar genomas mínimos",
+      "Levadura industrial con genoma eucariota muy grande"
+    ],
+    "correcta": 0,
+    "explicacion": "La información funcional de Arabidopsis se trasladó a especies cultivadas."
+  },
+  {
+    "id": 14,
+    "enunciado": "La llegada de nuevas tecnologías de secuenciación produjo:",
+    "opciones": [
+      "Una dependencia mayor de clonación en BACs para cualquier genoma",
+      "Reducción de costes, espacio y necesidad de clonación previa",
+      "La imposibilidad de generar datos fuera de grandes consorcios",
+      "Lecturas más caras y menor rendimiento que la secuenciación manual"
+    ],
+    "correcta": 1,
+    "explicacion": "El PDF compara los centros iniciales tipo factoría con equipos más compactos."
+  },
+  {
+    "id": 15,
+    "enunciado": "La genómica comparada permite:",
+    "opciones": [
+      "Medir sólo la variación entre individuos de una misma población",
+      "Identificar únicamente errores de secuenciación en una muestra",
+      "Comparar genomas para inferir conservación, divergencia y función",
+      "Sustituir la anotación funcional por el tamaño del genoma"
+    ],
+    "correcta": 2,
+    "explicacion": "Comparar especies ayuda a interpretar genes y regiones conservadas."
+  },
+  {
+    "id": 16,
+    "enunciado": "La genómica de poblaciones estudia:",
+    "opciones": [
+      "La estructura tridimensional de cromosomas en una célula aislada",
+      "La expresión de un gen en un único tejido de referencia",
+      "La comparación entre proteínas de especies distantes",
+      "La variabilidad genética entre muchos individuos de una especie"
+    ],
+    "correcta": 3,
+    "explicacion": "Ya no se limita a un genoma representativo por especie."
+  },
+  {
+    "id": 17,
+    "enunciado": "Un haplotipo es:",
+    "opciones": [
+      "Una combinación de variantes que se heredan conjuntamente en una región",
+      "Una mutación nueva que aparece de forma aislada en cada generación",
+      "El conjunto de todos los genes codificantes de una especie",
+      "Una variante aislada analizada sin considerar su ligamiento"
+    ],
+    "correcta": 0,
+    "explicacion": "Los mapas de haplotipos ayudan a estudiar variación poblacional."
+  },
+  {
+    "id": 18,
+    "enunciado": "El transcriptoma es:",
+    "opciones": [
+      "La secuencia completa de DNA heredada por un organismo",
+      "El conjunto de RNAs transcritos en un momento y condición dados",
+      "El conjunto estable de variantes presentes en una población",
+      "La colección de proteínas traducidas en todas las especies"
+    ],
+    "correcta": 1,
+    "explicacion": "A diferencia del genoma, el transcriptoma cambia con el estado celular."
+  },
+  {
+    "id": 19,
+    "enunciado": "El proteoma es:",
+    "opciones": [
+      "El catálogo de genes predichos a partir de una secuencia genómica",
+      "El conjunto de RNAs mensajeros presentes en una condición",
+      "El conjunto de proteínas presentes en un momento y condición dados",
+      "La suma de metabolitos detectables en una muestra biológica"
+    ],
+    "correcta": 2,
+    "explicacion": "El proteoma depende de expresión, traducción, degradación y modificaciones."
+  },
+  {
+    "id": 20,
+    "enunciado": "El metaboloma corresponde a:",
+    "opciones": [
+      "La secuencia completa de nucleótidos de un organismo",
+      "El conjunto de transcritos producidos por una célula",
+      "La totalidad de proteínas codificadas por un genoma",
+      "El conjunto de metabolitos presentes en una célula o tejido bajo condiciones concretas"
+    ],
+    "correcta": 3,
+    "explicacion": "Es una capa ómica muy cercana al estado fisiológico."
+  },
+  {
+    "id": 21,
+    "enunciado": "Al avanzar de DNA a RNA, proteína y metabolito ocurre que:",
+    "opciones": [
+      "Aumenta la complejidad y disminuye la madurez tecnológica relativa",
+      "La información se vuelve más estática y menos dependiente del contexto celular",
+      "Disminuye el número de variables biológicas que pueden cambiar entre condiciones",
+      "Las medidas se alejan progresivamente del estado funcional de la célula"
+    ],
+    "correcta": 0,
+    "explicacion": "El PDF remarca que las capas más próximas al fenotipo son más complejas."
+  },
+  {
+    "id": 22,
+    "enunciado": "Una conclusión central de la era genómica es que requiere:",
+    "opciones": [
+      "Interpretar los genomas únicamente con biología descriptiva clásica",
+      "Integrar biología, estadística e informática",
+      "Reducir el análisis a la lectura manual de genes individuales",
+      "Separar la generación de datos del análisis computacional"
+    ],
+    "correcta": 1,
+    "explicacion": "La enorme cantidad de datos obliga a combinar disciplinas."
+  }
+]

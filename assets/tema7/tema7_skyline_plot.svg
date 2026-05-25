@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Skyline plot</title>
+  <desc id="desc">Grafica escalonada de tamano poblacional efectivo a lo largo del tiempo.</desc>
+  <rect width="720" height="360" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">Skyline plot</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">Representa cambios de Ne a partir de intervalos coalescentes.</text>
+  <g transform="translate(86 106)">
+    <rect x="0" y="0" width="520" height="190" rx="6" fill="#ffffff" stroke="#d9d3c8"/>
+    <line x1="54" y1="150" x2="486" y2="150" stroke="#202124" stroke-width="2"/>
+    <line x1="54" y1="24" x2="54" y2="150" stroke="#202124" stroke-width="2"/>
+    <path d="M54 118 H130 V92 H220 V70 H310 V104 H392 V48 H486" fill="none" stroke="#0e766e" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M54 136 H130 V108 H220 V86 H310 V120 H392 V64 H486" fill="none" stroke="#0e766e" opacity="0.25" stroke-width="18" stroke-linejoin="round"/>
+    <g font-family="Inter, Arial, sans-serif" font-size="14" fill="#656b73">
+      <text x="210" y="180">tiempo hacia el presente</text>
+      <text x="-16" y="50" transform="rotate(-90 -16 50)">Ne</text>
+    </g>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#202124">
+    <text x="116" y="326">Escalones altos: mayor tamano efectivo o diversidad genealogica.</text>
+  </g>
+</svg>

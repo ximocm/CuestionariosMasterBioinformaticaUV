@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "enunciado": "El dogma central describe:",
+    "opciones": [
+      "El flujo DNA -> RNA -> proteína",
+      "El flujo RNA -> DNA -> proteína como regla general",
+      "El paso directo de DNA a proteína sin RNA intermedio",
+      "El flujo proteína -> RNA -> DNA en expresión normal"
+    ],
+    "correcta": 0,
+    "explicacion": "Resume la transferencia de información genética en la célula."
+  },
+  {
+    "id": 2,
+    "enunciado": "La replicación del DNA sirve para:",
+    "opciones": [
+      "Producir RNA transcrito para traducción inmediata",
+      "Generar copias de la información hereditaria antes de la división",
+      "Eliminar intrones del pre-mRNA",
+      "Modificar histonas para regular expresión"
+    ],
+    "correcta": 1,
+    "explicacion": "Permite transmitir el genoma a células hijas."
+  },
+  {
+    "id": 3,
+    "enunciado": "La transcripción produce:",
+    "opciones": [
+      "Una proteína a partir de mRNA en el ribosoma",
+      "Una copia de DNA antes de la división celular",
+      "RNA a partir de una molécula de DNA molde",
+      "cDNA a partir de RNA por transcriptasa inversa"
+    ],
+    "correcta": 2,
+    "explicacion": "La RNA polimerasa sintetiza RNA."
+  },
+  {
+    "id": 4,
+    "enunciado": "La traducción ocurre en:",
+    "opciones": [
+      "El núcleo durante la replicación del DNA",
+      "El spliceosoma al eliminar intrones",
+      "El sitio activo de la RNA polimerasa",
+      "Ribosomas"
+    ],
+    "correcta": 3,
+    "explicacion": "Allí el mRNA se interpreta como secuencia de aminoácidos."
+  },
+  {
+    "id": 5,
+    "enunciado": "Los retrovirus son relevantes porque:",
+    "opciones": [
+      "Usan transcriptasa inversa para sintetizar DNA desde RNA",
+      "Traducen RNA directamente sin etapa de DNA",
+      "Replican DNA usando solo DNA polimerasa",
+      "Eliminan intrones del pre-mRNA del huésped"
+    ],
+    "correcta": 0,
+    "explicacion": "Rompen el flujo clásico simple RNA -> proteína."
+  },
+  {
+    "id": 6,
+    "enunciado": "El splicing elimina:",
+    "opciones": [
+      "Exones del transcrito primario",
+      "Intrones del pre-mRNA",
+      "La caperuza 5' del mRNA",
+      "La cola poliA del mRNA maduro"
+    ],
+    "correcta": 1,
+    "explicacion": "Los exones se unen para formar mRNA maduro."
+  },
+  {
+    "id": 7,
+    "enunciado": "El splicing alternativo genera:",
+    "opciones": [
+      "Copias de DNA antes de la división celular",
+      "Diferentes cromosomas a partir del mismo transcrito",
+      "Diferentes isoformas de mRNA a partir de un mismo gen",
+      "mRNAs idénticos a partir de genes no relacionados"
+    ],
+    "correcta": 2,
+    "explicacion": "Aumenta la diversidad funcional."
+  },
+  {
+    "id": 8,
+    "enunciado": "La diferencia entre número de genes y proteínas humanas se explica en parte por:",
+    "opciones": [
+      "Un gen produce siempre una sola proteína sin modificar",
+      "Todos los transcritos se traducen en la misma proteína",
+      "La diversidad proteica depende solo del tamaño del genoma",
+      "Splicing alternativo y modificaciones postraduccionales"
+    ],
+    "correcta": 3,
+    "explicacion": "Un gen puede contribuir a varias proteínas o isoformas."
+  },
+  {
+    "id": 9,
+    "enunciado": "La metilación del DNA regula:",
+    "opciones": [
+      "La expresión génica sin cambiar la secuencia",
+      "El orden de bases A, T, G y C de forma directa",
+      "El corte de intrones durante el splicing",
+      "La incorporación de aminoácidos a una proteína"
+    ],
+    "correcta": 0,
+    "explicacion": "Puede afectar promotores y accesibilidad."
+  },
+  {
+    "id": 10,
+    "enunciado": "La metilación de promotores suele:",
+    "opciones": [
+      "Activar siempre la transcripción del gen",
+      "Silenciar o reducir expresión génica",
+      "Acelerar la replicación del DNA",
+      "Crear nuevos exones en el transcrito"
+    ],
+    "correcta": 1,
+    "explicacion": "Dificulta la unión de maquinaria transcripcional."
+  },
+  {
+    "id": 11,
+    "enunciado": "Un factor de transcripción es:",
+    "opciones": [
+      "Un RNA que transporta aminoácidos",
+      "Una enzima que elimina DNA contaminante",
+      "Una proteína que se une a secuencias específicas de DNA para regular transcripción",
+      "Una subunidad ribosomal que traduce mRNA"
+    ],
+    "correcta": 2,
+    "explicacion": "Controla cuándo y cuánto se expresa un gen."
+  },
+  {
+    "id": 12,
+    "enunciado": "El RNA se degrada rápidamente, por eso conviene:",
+    "opciones": [
+      "Esperar a que la transcripción continúe tras el muestreo",
+      "Calentar la muestra para activar RNasas",
+      "Dejar que las células cambien expresión durante la manipulación",
+      "Fijar o estabilizar la muestra de inmediato"
+    ],
+    "correcta": 3,
+    "explicacion": "Evita cambios de expresión durante la manipulación."
+  },
+  {
+    "id": 13,
+    "enunciado": "Una muestra de RNA degradado suele verse como:",
+    "opciones": [
+      "Una estela o smear en gel",
+      "Dos bandas de rRNA nítidas y dominantes",
+      "Una única banda de alto peso molecular",
+      "Un patrón intacto sin fragmentos pequeños"
+    ],
+    "correcta": 0,
+    "explicacion": "La degradación rompe las moléculas en fragmentos."
+  },
+  {
+    "id": 14,
+    "enunciado": "La contaminación por DNA en RNA-Seq es problemática porque:",
+    "opciones": [
+      "Mejora las estimaciones de expresión",
+      "Puede confundirse con cDNA derivado de RNA",
+      "No comparte secuencias con los genes expresados",
+      "Se elimina automáticamente durante la retrotranscripción"
+    ],
+    "correcta": 1,
+    "explicacion": "Distorsiona la medida de expresión."
+  },
+  {
+    "id": 15,
+    "enunciado": "La DNasa se usa para:",
+    "opciones": [
+      "Degradar mRNA maduro",
+      "Añadir cola poliA al mRNA",
+      "Eliminar DNA contaminante de preparaciones de RNA",
+      "Sintetizar cDNA desde RNA"
+    ],
+    "correcta": 2,
+    "explicacion": "Reduce señal genómica no deseada."
+  },
+  {
+    "id": 16,
+    "enunciado": "El mRNA transporta:",
+    "opciones": [
+      "Aminoácidos hasta el péptido en crecimiento",
+      "El núcleo estructural del ribosoma",
+      "Señales pequeñas para reprimir traducción",
+      "Información desde DNA hasta ribosomas"
+    ],
+    "correcta": 3,
+    "explicacion": "Es el RNA codificante usado en traducción."
+  },
+  {
+    "id": 17,
+    "enunciado": "El rRNA forma parte de:",
+    "opciones": [
+      "La estructura de los ribosomas",
+      "Adaptadores que transportan aminoácidos",
+      "Transcritos codificantes maduros",
+      "Pequeños reguladores tipo miRNA"
+    ],
+    "correcta": 0,
+    "explicacion": "Es muy abundante en masa total de RNA."
+  },
+  {
+    "id": 18,
+    "enunciado": "El tRNA participa en:",
+    "opciones": [
+      "Formar el armazón estructural del ribosoma",
+      "Transportar aminoácidos durante la traducción",
+      "Servir como molde codificante traducido",
+      "Regular cromatina como RNA largo no codificante"
+    ],
+    "correcta": 1,
+    "explicacion": "Es muy abundante en número de moléculas."
+  },
+  {
+    "id": 19,
+    "enunciado": "El miRNA participa en:",
+    "opciones": [
+      "Transportar aminoácidos al ribosoma",
+      "Formar el núcleo catalítico del ribosoma",
+      "Regulación postranscripcional de mRNAs",
+      "Codificar directamente una proteína"
+    ],
+    "correcta": 2,
+    "explicacion": "Puede bloquear traducción o favorecer degradación."
+  },
+  {
+    "id": 20,
+    "enunciado": "El lncRNA se caracteriza por:",
+    "opciones": [
+      "Ser un RNA pequeño de 21-25 nucleótidos",
+      "Ser componente estructural del ribosoma",
+      "Codificar una proteína traducida por ribosomas",
+      "Ser RNA largo no codificante con funciones reguladoras"
+    ],
+    "correcta": 3,
+    "explicacion": "No se traduce directamente a proteína."
+  },
+  {
+    "id": 21,
+    "enunciado": "En masa, el RNA celular mayoritario suele ser:",
+    "opciones": [
+      "rRNA",
+      "mRNA",
+      "tRNA",
+      "miRNA"
+    ],
+    "correcta": 0,
+    "explicacion": "El PDF lo sitúa alrededor del 90 % del RNA total."
+  },
+  {
+    "id": 22,
+    "enunciado": "En número de moléculas, el RNA mayoritario suele ser:",
+    "opciones": [
+      "rRNA por número de moléculas",
+      "tRNA",
+      "mRNA por número de moléculas",
+      "lncRNA por número de moléculas"
+    ],
+    "correcta": 1,
+    "explicacion": "Su tamaño pequeño permite muchísimas copias."
+  }
+]

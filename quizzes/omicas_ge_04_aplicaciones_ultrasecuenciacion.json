@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La NGS impactó en genómica estructural porque:",
+    "opciones": [
+      "Permite secuenciación y ensamblaje de novo a gran escala",
+      "Elimina la necesidad de fragmentar DNA para cualquier plataforma",
+      "Sólo mide expresión génica sin generar secuencia genómica",
+      "Impide estudiar organismos sin genoma de referencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Su rendimiento y coste cambiaron la escala de los proyectos."
+  },
+  {
+    "id": 2,
+    "enunciado": "Una aplicación de NGS en variación genética es:",
+    "opciones": [
+      "Medición de variantes sin secuenciar ni comparar genomas",
+      "Detección de SNPs e indels germinales o somáticos",
+      "Detección exclusiva de expresión diferencial sin genotipos",
+      "Estimación de haplotipos sin analizar SNPs ni indels"
+    ],
+    "correcta": 1,
+    "explicacion": "NGS permite resecuenciar y comparar genomas."
+  },
+  {
+    "id": 3,
+    "enunciado": "RNA-Seq consiste en:",
+    "opciones": [
+      "Secuenciar DNA genómico sin convertir RNA en cDNA",
+      "Hibridar únicamente sondas predefinidas en un microarray",
+      "Secuenciar cDNA para estudiar el transcriptoma global",
+      "Cuantificar un único transcrito por PCR a tiempo real"
+    ],
+    "correcta": 2,
+    "explicacion": "Permite medir expresión y descubrir transcritos."
+  },
+  {
+    "id": 4,
+    "enunciado": "RNA-Seq permite estudiar:",
+    "opciones": [
+      "Sólo el tamaño de los cromosomas ensamblados",
+      "Exclusivamente variantes heredadas en regiones intergénicas",
+      "Únicamente dominios proteicos conservados",
+      "Expresión, transcritos nuevos, splicing, fusiones y expresión alélica"
+    ],
+    "correcta": 3,
+    "explicacion": "El PDF enumera estas aplicaciones transcriptómicas."
+  },
+  {
+    "id": 5,
+    "enunciado": "El enfoque alinear-y-ensamblar en RNA-Seq parte de:",
+    "opciones": [
+      "Mapear lecturas contra el genoma y reconstruir transcritos",
+      "Ensamblar transcritos de novo antes de alinearlos",
+      "Cuantificar lecturas sin reconstruir estructuras transcritas",
+      "Usar sólo sondas fijas para genes ya conocidos"
+    ],
+    "correcta": 0,
+    "explicacion": "Requiere considerar eventos de splicing."
+  },
+  {
+    "id": 6,
+    "enunciado": "El enfoque ensamblar-y-alinear en RNA-Seq parte de:",
+    "opciones": [
+      "Mapear primero las lecturas al genoma y luego ensamblar",
+      "Ensamblar transcritos de novo y alinearlos al genoma",
+      "Cuantificar sólo rRNA sin recuperar transcritos",
+      "Analizar sólo genes anotados sin buscar transcritos nuevos"
+    ],
+    "correcta": 1,
+    "explicacion": "Puede ser menos sensible para transcritos poco abundantes."
+  },
+  {
+    "id": 7,
+    "enunciado": "En procariotas, RNA-Seq tuvo dificultades iniciales porque:",
+    "opciones": [
+      "Los genomas procariotas tienen intrones largos en todos los genes",
+      "El mRNA bacteriano posee colas poliA estables como los eucariotas",
+      "La anotación genética era posible sin transcriptómica y el mRNA es poco abundante",
+      "Las bacterias no producen RNA mensajero"
+    ],
+    "correcta": 2,
+    "explicacion": "Además, el mRNA bacteriano no se enriquece con poliA natural."
+  },
+  {
+    "id": 8,
+    "enunciado": "En RNA-Seq procariota interesa reducir:",
+    "opciones": [
+      "La proporción de mRNA funcional en la muestra",
+      "La cobertura sobre genes expresados",
+      "La cantidad de lecturas informativas no ribosomales",
+      "rRNA y tRNA para enriquecer mRNA"
+    ],
+    "correcta": 3,
+    "explicacion": "El mRNA puede representar sólo una pequeña fracción del RNA total."
+  },
+  {
+    "id": 9,
+    "enunciado": "La captura de rRNA usa:",
+    "opciones": [
+      "Sondas contra regiones conservadas de rRNA unidas a bolas magnéticas",
+      "Anticuerpos contra proteínas ribosomales en una membrana",
+      "Terminadores fluorescentes específicos de transcritos codificantes",
+      "Polimerasas que degradan selectivamente cualquier mRNA"
+    ],
+    "correcta": 0,
+    "explicacion": "Permite retirar rRNA de la muestra."
+  },
+  {
+    "id": 10,
+    "enunciado": "La secuenciación directa de RNA busca evitar:",
+    "opciones": [
+      "La presencia natural de bases modificadas en RNA",
+      "Sesgos de la retrotranscripción a cDNA",
+      "La lectura de moléculas de RNA individuales",
+      "La detección de isoformas largas"
+    ],
+    "correcta": 1,
+    "explicacion": "La conversión a cDNA puede introducir artefactos."
+  },
+  {
+    "id": 11,
+    "enunciado": "HapMap tuvo como objetivo:",
+    "opciones": [
+      "Completar el genoma de referencia de un único individuo",
+      "Secuenciar sólo variantes raras de familias concretas",
+      "Cartografiar patrones de SNPs y haplotipos en poblaciones humanas",
+      "Detectar mutaciones somáticas en tumores mediante exoma"
+    ],
+    "correcta": 2,
+    "explicacion": "Ayuda a asociar variación genética con enfermedades y adaptación."
+  },
+  {
+    "id": 12,
+    "enunciado": "Los tagSNPs representan:",
+    "opciones": [
+      "Variantes que siempre causan directamente una enfermedad",
+      "SNPs aislados elegidos sin relación con haplotipos",
+      "Variantes raras que sustituyen a todos los marcadores comunes",
+      "Marcadores que identifican haplotipos comunes en una región"
+    ],
+    "correcta": 3,
+    "explicacion": "Permiten reducir el número de SNPs necesarios para genotipar."
+  },
+  {
+    "id": 13,
+    "enunciado": "El Proyecto 1000 Genomas buscó:",
+    "opciones": [
+      "Caracterizar variación genética humana con mayor detalle",
+      "Limitarse a tagSNPs comunes sin secuenciar variantes raras",
+      "Secuenciar sólo regiones codificantes de pacientes concretos",
+      "Detectar únicamente mutaciones somáticas en tumores"
+    ],
+    "correcta": 0,
+    "explicacion": "Se apoyó en recursos previos como HapMap."
+  },
+  {
+    "id": 14,
+    "enunciado": "La secuenciación de exomas se centra en:",
+    "opciones": [
+      "Regiones intergénicas sin genes codificantes",
+      "Regiones codificantes del genoma",
+      "Sólo secuencias repetidas satélite",
+      "El conjunto completo de RNAs expresados"
+    ],
+    "correcta": 1,
+    "explicacion": "Es útil para buscar variantes con efecto proteico."
+  },
+  {
+    "id": 15,
+    "enunciado": "GWAS significa:",
+    "opciones": [
+      "Secuenciación individual de un genoma completo",
+      "Análisis de variantes en una sola familia",
+      "Estudio de asociación a escala genómica",
+      "Estudio de expresión a escala genómica"
+    ],
+    "correcta": 2,
+    "explicacion": "Busca asociaciones entre variantes y rasgos o enfermedades."
+  },
+  {
+    "id": 16,
+    "enunciado": "Un resultado GWAS identifica directamente:",
+    "opciones": [
+      "Una mutación causal validada experimentalmente en todos los casos",
+      "La función molecular exacta del gen implicado",
+      "La proteína responsable del fenotipo sin análisis adicional",
+      "Una asociación estadística, no necesariamente causalidad"
+    ],
+    "correcta": 3,
+    "explicacion": "Hace falta validación funcional posterior."
+  },
+  {
+    "id": 17,
+    "enunciado": "ENCODE pretendía:",
+    "opciones": [
+      "Identificar elementos funcionales del genoma humano",
+      "Catalogar únicamente SNPs comunes en poblaciones humanas",
+      "Secuenciar exomas para encontrar variantes codificantes",
+      "Medir sólo la expresión de genes codificantes sin regiones reguladoras"
+    ],
+    "correcta": 0,
+    "explicacion": "Combinó aproximaciones de NGS y técnicas experimentales."
+  },
+  {
+    "id": 18,
+    "enunciado": "ChIP-Seq se usa para:",
+    "opciones": [
+      "Localizar variantes de secuencia heredadas en todo el genoma",
+      "Localizar regiones de DNA asociadas a proteínas o marcas de cromatina",
+      "Medir metilación de citosinas tras conversión con bisulfito",
+      "Reconstruir transcritos a partir de lecturas de RNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Sustituyó en muchos casos al ChIP-chip."
+  },
+  {
+    "id": 19,
+    "enunciado": "La secuenciación con bisulfito permite estudiar:",
+    "opciones": [
+      "La asociación estadística entre SNPs y rasgos complejos",
+      "La unión de factores de transcripción al DNA",
+      "Metilación del DNA en citosinas",
+      "La expresión diferencial de isoformas por RNA-Seq"
+    ],
+    "correcta": 2,
+    "explicacion": "Las C no metiladas se convierten y pueden distinguirse."
+  },
+  {
+    "id": 20,
+    "enunciado": "Mouse-ENCODE permitió:",
+    "opciones": [
+      "Comparar únicamente variantes codificantes entre pacientes",
+      "Eliminar la controversia sobre cualquier definición de función",
+      "Cartografiar sólo SNPs comunes en poblaciones humanas",
+      "Comparar elementos funcionales entre humano y ratón"
+    ],
+    "correcta": 3,
+    "explicacion": "La comparación ayuda a interpretar conservación funcional."
+  },
+  {
+    "id": 21,
+    "enunciado": "Una implicación biomédica de ENCODE es:",
+    "opciones": [
+      "Mejorar la interpretación de variantes no codificantes",
+      "Sustituir todos los estudios de asociación por cartografía física",
+      "Demostrar que sólo las variantes exónicas pueden ser relevantes",
+      "Evitar cualquier necesidad de datos funcionales en medicina"
+    ],
+    "correcta": 0,
+    "explicacion": "Muchos elementos reguladores no están en exones."
+  },
+  {
+    "id": 22,
+    "enunciado": "La controversia de ENCODE se relaciona con:",
+    "opciones": [
+      "La imposibilidad técnica de secuenciar DNA humano",
+      "La definición amplia de elemento funcional",
+      "La ausencia total de datos de unión a proteínas",
+      "La falta de interés biomédico de regiones no codificantes"
+    ],
+    "correcta": 1,
+    "explicacion": "No toda señal bioquímica implica función biológica esencial."
+  }
+]

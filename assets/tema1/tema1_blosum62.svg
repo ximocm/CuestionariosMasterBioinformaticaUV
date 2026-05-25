@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Matriz BLOSUM62</title>
+  <desc id="desc">Diagrama de una matriz de sustitucion de aminoacidos con puntuaciones para pares de residuos.</desc>
+  <rect width="720" height="360" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">BLOSUM62: matriz de sustitucion</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">Cada celda puntua la sustitucion observada entre dos aminoacidos.</text>
+  <g transform="translate(58 108)" font-family="Inter, Arial, sans-serif">
+    <rect x="0" y="0" width="264" height="200" rx="6" fill="#ffffff" stroke="#d9d3c8"/>
+    <g font-size="16" font-weight="700" fill="#0e766e">
+      <text x="72" y="34">A</text><text x="122" y="34">R</text><text x="172" y="34">N</text><text x="222" y="34">D</text>
+      <text x="24" y="76">A</text><text x="24" y="116">R</text><text x="24" y="156">N</text><text x="24" y="196">D</text>
+    </g>
+    <g stroke="#d9d3c8">
+      <line x1="54" y1="0" x2="54" y2="200"/><line x1="104" y1="0" x2="104" y2="200"/><line x1="154" y1="0" x2="154" y2="200"/><line x1="204" y1="0" x2="204" y2="200"/>
+      <line x1="0" y1="48" x2="264" y2="48"/><line x1="0" y1="88" x2="264" y2="88"/><line x1="0" y1="128" x2="264" y2="128"/><line x1="0" y1="168" x2="264" y2="168"/>
+    </g>
+    <g font-size="19" fill="#202124" text-anchor="middle">
+      <text x="79" y="76" font-weight="700">4</text><text x="129" y="76">-1</text><text x="179" y="76">-2</text><text x="229" y="76">-2</text>
+      <text x="79" y="116">-1</text><text x="129" y="116" font-weight="700">5</text><text x="179" y="116">0</text><text x="229" y="116">-2</text>
+      <text x="79" y="156">-2</text><text x="129" y="156">0</text><text x="179" y="156" font-weight="700">6</text><text x="229" y="156">1</text>
+      <text x="79" y="196">-2</text><text x="129" y="196">-2</text><text x="179" y="196">1</text><text x="229" y="196" font-weight="700">6</text>
+    </g>
+  </g>
+  <g transform="translate(374 118)" font-family="Inter, Arial, sans-serif">
+    <rect x="0" y="0" width="292" height="178" rx="8" fill="#eef8f6" stroke="#0e766e"/>
+    <text x="20" y="36" font-size="18" font-weight="700" fill="#0a5f59">Que representa</text>
+    <text x="20" y="70" font-size="15" fill="#202124">+ puntuacion alta: sustitucion frecuente</text>
+    <text x="20" y="102" font-size="15" fill="#202124">0 puntuacion neutra: cambio tolerado</text>
+    <text x="20" y="134" font-size="15" fill="#202124">- puntuacion baja: sustitucion rara</text>
+  </g>
+</svg>

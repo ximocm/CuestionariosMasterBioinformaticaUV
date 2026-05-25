@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Poda de Felsenstein</title>
+  <desc id="desc">Arbol con probabilidades condicionales que se calculan desde las puntas hacia la raiz.</desc>
+  <rect width="720" height="360" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">Algoritmo de poda de Felsenstein</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">Calcula la verosimilitud sumando estados posibles de abajo arriba.</text>
+  <g transform="translate(70 98)" fill="none" stroke="#202124" stroke-width="3" stroke-linecap="round">
+    <path d="M250 42 L170 110 L110 202"/>
+    <path d="M170 110 L225 202"/>
+    <path d="M250 42 L360 202"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif">
+    <g fill="#ffffff" stroke="#0e766e" stroke-width="2">
+      <rect x="155" y="286" width="86" height="36" rx="6"/><rect x="270" y="286" width="86" height="36" rx="6"/><rect x="414" y="286" width="86" height="36" rx="6"/>
+    </g>
+    <g font-size="16" font-weight="700" fill="#202124" text-anchor="middle">
+      <text x="198" y="309">A</text><text x="313" y="309">C</text><text x="457" y="309">G</text>
+    </g>
+    <g fill="#eef8f6" stroke="#0e766e" stroke-width="2">
+      <rect x="202" y="188" width="142" height="46" rx="6"/><rect x="254" y="102" width="166" height="46" rx="6"/>
+    </g>
+    <text x="273" y="216" font-size="14" fill="#0a5f59" text-anchor="middle">vector parcial</text>
+    <text x="337" y="130" font-size="14" fill="#0a5f59" text-anchor="middle">L(arbol | datos)</text>
+    <g stroke="#b42318" stroke-width="2" marker-end="url(#arrow)">
+      <line x1="198" y1="278" x2="250" y2="236"/><line x1="313" y1="278" x2="284" y2="236"/><line x1="457" y1="278" x2="354" y2="150"/><line x1="273" y1="186" x2="315" y2="150"/>
+    </g>
+    <text x="500" y="134" font-size="16" fill="#202124">1. Condicionales en puntas</text>
+    <text x="500" y="168" font-size="16" fill="#202124">2. Suma sobre ancestros</text>
+    <text x="500" y="202" font-size="16" fill="#202124">3. Verosimilitud en raiz</text>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#b42318"/>
+    </marker>
+  </defs>
+</svg>

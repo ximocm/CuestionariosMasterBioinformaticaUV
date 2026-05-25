@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "enunciado": "En un proyecto shotgun, el DNA genómico se:",
+    "opciones": [
+      "Rompe en muchos fragmentos solapantes que se secuencian",
+      "Secuencia siempre como cromosomas intactos de extremo a extremo",
+      "Amplifica sólo en regiones codificantes previamente conocidas",
+      "Ordena primero en contigs completos sin generar lecturas"
+    ],
+    "correcta": 0,
+    "explicacion": "El ensamblaje reconstruye la coherencia de esas lecturas."
+  },
+  {
+    "id": 2,
+    "enunciado": "Un contig es:",
+    "opciones": [
+      "Un conjunto de cromosomas ordenados con huecos desconocidos",
+      "Una secuencia consenso formada por lecturas solapantes",
+      "Una lectura individual sin solapamiento con ninguna otra",
+      "Una pareja de lecturas separadas por una distancia conocida"
+    ],
+    "correcta": 1,
+    "explicacion": "Representa una región continua reconstruida."
+  },
+  {
+    "id": 3,
+    "enunciado": "Un scaffold es:",
+    "opciones": [
+      "Una lectura larga usada sin ensamblar",
+      "Un conjunto de contigs sin orientación ni distancias estimadas",
+      "Una ordenación de contigs con orientación y huecos estimados",
+      "Un consenso continuo sin ningún hueco interno"
+    ],
+    "correcta": 2,
+    "explicacion": "Usa información de distancia como paired-end o mate-pair."
+  },
+  {
+    "id": 4,
+    "enunciado": "La calidad de un ensamblaje se evalúa por:",
+    "opciones": [
+      "Sólo por el número total de lecturas crudas generadas",
+      "Únicamente por la longitud media de las lecturas originales",
+      "Sólo por el porcentaje GC del genoma ensamblado",
+      "Número y tamaño de contigs y scaffolds, entre otros criterios"
+    ],
+    "correcta": 3,
+    "explicacion": "Un buen ensamblaje suele ser más continuo y completo."
+  },
+  {
+    "id": 5,
+    "enunciado": "La cobertura indica:",
+    "opciones": [
+      "Cuántas veces, en promedio, una región ha sido leída",
+      "Cuántos genes tiene anotados un cromosoma terminado",
+      "La distancia física entre dos contigs de un scaffold",
+      "El porcentaje de bases que son G o C en una secuencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Mayor cobertura ayuda a corregir errores y detectar variantes."
+  },
+  {
+    "id": 6,
+    "enunciado": "La cobertura insuficiente puede causar:",
+    "opciones": [
+      "Duplicación artificial de todos los contigs ensamblados",
+      "Huecos y contigs fragmentados",
+      "Lecturas demasiado largas para el ensamblador",
+      "Conversión de todos los SNPs en indels"
+    ],
+    "correcta": 1,
+    "explicacion": "Sin lecturas suficientes no se pueden unir regiones."
+  },
+  {
+    "id": 7,
+    "enunciado": "Las secuencias repetidas dificultan el ensamblaje porque:",
+    "opciones": [
+      "Siempre reducen la cobertura a cero en todo el genoma",
+      "Hacen que cada lectura tenga un valor de calidad idéntico",
+      "Lecturas cortas pueden mapear en múltiples posiciones",
+      "Impiden que el DNA se fragmente antes de secuenciar"
+    ],
+    "correcta": 2,
+    "explicacion": "El ensamblador puede no saber qué copia corresponde a cada lectura."
+  },
+  {
+    "id": 8,
+    "enunciado": "Paired-end ayuda en ensamblaje porque:",
+    "opciones": [
+      "Elimina todos los errores de secuenciación de cada lectura",
+      "Convierte lecturas cortas en una única lectura continua",
+      "Evita por completo la necesidad de contigs",
+      "Aporta orientación y distancia aproximada entre dos lecturas"
+    ],
+    "correcta": 3,
+    "explicacion": "Esta información permite unir contigs o resolver ambigüedades."
+  },
+  {
+    "id": 9,
+    "enunciado": "Mate-pair resulta útil especialmente para:",
+    "opciones": [
+      "Conectar regiones separadas por repeticiones largas",
+      "Cerrar automáticamente todos los huecos entre contigs",
+      "Corregir bases erróneas dentro de lecturas individuales",
+      "Reducir la distancia de inserto por debajo de paired-end"
+    ],
+    "correcta": 0,
+    "explicacion": "La distancia de inserto es mayor que en paired-end corto."
+  },
+  {
+    "id": 10,
+    "enunciado": "Un ensamblaje de novo se realiza cuando:",
+    "opciones": [
+      "Todas las lecturas se descartan por no tener calidad suficiente",
+      "No se usa un genoma de referencia como guía principal",
+      "Las lecturas se alinean sólo a una referencia cercana",
+      "Ya existe una secuencia terminada del mismo individuo"
+    ],
+    "correcta": 1,
+    "explicacion": "Las lecturas se ensamblan entre sí."
+  },
+  {
+    "id": 11,
+    "enunciado": "Mapear contra una referencia consiste en:",
+    "opciones": [
+      "Construir contigs sin utilizar ninguna secuencia previa",
+      "Ordenar clones físicos antes de generar lecturas",
+      "Alinear lecturas sobre una secuencia genómica conocida",
+      "Fragmentar el DNA para crear una genoteca shotgun"
+    ],
+    "correcta": 2,
+    "explicacion": "Se usa cuando existe una referencia suficientemente cercana."
+  },
+  {
+    "id": 12,
+    "enunciado": "SAM y BAM almacenan:",
+    "opciones": [
+      "Secuencias consenso de contigs sin información de mapeo",
+      "Sólo valores de calidad por base sin secuencia",
+      "Lecturas FASTQ sin coordenadas de alineamiento",
+      "Alineamientos de lecturas contra una referencia"
+    ],
+    "correcta": 3,
+    "explicacion": "BAM es la versión binaria/comprimida de SAM."
+  },
+  {
+    "id": 13,
+    "enunciado": "SAMtools se utiliza para:",
+    "opciones": [
+      "Manipular, ordenar, filtrar e inspeccionar archivos SAM/BAM",
+      "Ensamblar contigs de novo a partir de k-mers",
+      "Predecir exones e intrones en genomas eucariotas",
+      "Convertir lecturas sin alinear en adaptadores de secuenciación"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una herramienta estándar de análisis de alineamientos."
+  },
+  {
+    "id": 14,
+    "enunciado": "Un SNP se detecta al mapear cuando:",
+    "opciones": [
+      "La cobertura es exactamente cero en una región",
+      "Una posición difiere consistentemente de la referencia",
+      "Dos contigs quedan separados por un hueco estimado",
+      "Una lectura tiene adaptadores no recortados en ambos extremos"
+    ],
+    "correcta": 1,
+    "explicacion": "La evidencia debe superar errores de secuenciación y mapeo."
+  },
+  {
+    "id": 15,
+    "enunciado": "Una indel es:",
+    "opciones": [
+      "Un cambio de una base por otra sin variar longitud",
+      "Una región repetida que no puede atravesarse con lecturas cortas",
+      "Una inserción o deleción respecto a la referencia",
+      "Un archivo binario de alineamientos comprimidos"
+    ],
+    "correcta": 2,
+    "explicacion": "Las indels cambian la longitud alineada."
+  },
+  {
+    "id": 16,
+    "enunciado": "Los algoritmos overlap-layout-consensus se basan en:",
+    "opciones": [
+      "Dividir lecturas en k-mers y recorrer un grafo de Bruijn",
+      "Mapear primero todas las lecturas a un genoma humano terminado",
+      "Ordenar contigs con pares de lectura sin calcular solapamientos",
+      "Buscar solapamientos entre lecturas y construir una secuencia consenso"
+    ],
+    "correcta": 3,
+    "explicacion": "Fueron frecuentes con lecturas largas de Sanger."
+  },
+  {
+    "id": 17,
+    "enunciado": "Los grafos de Bruijn representan:",
+    "opciones": [
+      "K-mers y sus conexiones para ensamblar lecturas masivas",
+      "Solapamientos completos entre lecturas largas sin dividirlas en k-mers",
+      "Contigs ordenados con distancias estimadas de mate-pair",
+      "Alineamientos de lecturas contra una referencia terminada"
+    ],
+    "correcta": 0,
+    "explicacion": "Son habituales en ensamblajes de lecturas cortas."
+  },
+  {
+    "id": 18,
+    "enunciado": "Un k-mer es:",
+    "opciones": [
+      "Una lectura completa después de alinearse a la referencia",
+      "Una subsecuencia de longitud k",
+      "Un hueco estimado entre dos contigs orientados",
+      "Una variante de un solo nucleótido detectada por mapeo"
+    ],
+    "correcta": 1,
+    "explicacion": "Los ensambladores usan k-mers para construir grafos."
+  },
+  {
+    "id": 19,
+    "enunciado": "El valor de k en un ensamblaje afecta a:",
+    "opciones": [
+      "El tipo de organismo usado como fuente del DNA",
+      "Sólo el nombre asignado al archivo de salida",
+      "Sensibilidad, resolución de repeticiones y fragmentación del grafo",
+      "El número de cromosomas presentes en la especie"
+    ],
+    "correcta": 2,
+    "explicacion": "No hay un k perfecto para todos los datos."
+  },
+  {
+    "id": 20,
+    "enunciado": "El scaffolding intenta:",
+    "opciones": [
+      "Rellenar los huecos internos con bases confirmadas",
+      "Corregir errores base a base dentro de lecturas crudas",
+      "Calcular sólo el N50 sin cambiar el ensamblaje",
+      "Ordenar y orientar contigs usando información externa o de pares"
+    ],
+    "correcta": 3,
+    "explicacion": "No siempre cierra los huecos entre contigs."
+  },
+  {
+    "id": 21,
+    "enunciado": "El gap closing busca:",
+    "opciones": [
+      "Rellenar huecos entre contigs o scaffolds",
+      "Crear huecos nuevos para separar regiones repetidas",
+      "Eliminar contigs completos que ya están orientados",
+      "Reordenar contigs sin añadir secuencia a los huecos"
+    ],
+    "correcta": 0,
+    "explicacion": "Puede usar lecturas adicionales o información de pares."
+  },
+  {
+    "id": 22,
+    "enunciado": "Un ensamblaje puede quedar fragmentado por:",
+    "opciones": [
+      "Cobertura uniforme y lecturas más largas que todas las repeticiones",
+      "Sesgos de cobertura, repeticiones, errores y regiones difíciles",
+      "Ausencia de errores y genoma sin regiones repetidas",
+      "Contigs ya cerrados con información consistente de pares"
+    ],
+    "correcta": 1,
+    "explicacion": "El PDF remarca que no siempre se obtiene un cromosoma en un solo contig."
+  }
+]

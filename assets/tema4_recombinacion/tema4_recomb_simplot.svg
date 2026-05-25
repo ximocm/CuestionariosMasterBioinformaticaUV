@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">SimPlot por ventanas</title>
+  <desc id="desc">Grafica de similitud por ventanas a lo largo del genoma donde la secuencia query cambia de parental mas parecido.</desc>
+  <rect width="720" height="360" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">SimPlot: similitud por ventanas</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">La query se compara con parentales a lo largo del genoma.</text>
+  <g transform="translate(78 112)">
+    <rect x="0" y="0" width="500" height="178" rx="6" fill="#ffffff" stroke="#d9d3c8"/>
+    <line x1="42" y1="140" x2="470" y2="140" stroke="#202124" stroke-width="2"/>
+    <line x1="42" y1="22" x2="42" y2="140" stroke="#202124" stroke-width="2"/>
+    <g stroke="#d9d3c8" stroke-dasharray="4 5">
+      <line x1="150" y1="22" x2="150" y2="140"/><line x1="258" y1="22" x2="258" y2="140"/><line x1="366" y1="22" x2="366" y2="140"/>
+    </g>
+    <polyline points="42,48 120,46 200,62 280,92 360,118 470,126" fill="none" stroke="#0e766e" stroke-width="4"/>
+    <polyline points="42,124 120,120 200,104 280,70 360,48 470,42" fill="none" stroke="#b42318" stroke-width="4"/>
+    <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#656b73">
+      <text x="216" y="168">posicion en genoma</text>
+      <text x="-18" y="20" transform="rotate(-90 -18 20)">similitud</text>
+      <text x="144" y="-8">ventanas deslizantes</text>
+    </g>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#202124">
+    <rect x="602" y="144" width="18" height="6" fill="#0e766e"/><text x="628" y="151">parental A</text>
+    <rect x="602" y="176" width="18" height="6" fill="#b42318"/><text x="628" y="183">parental B</text>
+    <text x="92" y="326" fill="#842029" font-weight="700">Cambio de parental mas similar = senal de recombinacion</text>
+  </g>
+</svg>

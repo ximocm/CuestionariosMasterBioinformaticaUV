@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La epigenética estudia:",
+    "opciones": [
+      "Cambios de expresión no causados por cambios en la secuencia de DNA",
+      "Mutaciones puntuales que alteran codones",
+      "Duplicaciones cromosómicas que cambian la dosis génica",
+      "Errores de replicación que sustituyen bases"
+    ],
+    "correcta": 0,
+    "explicacion": "Pueden depender de ambiente, dieta, estrés o toxinas."
+  },
+  {
+    "id": 2,
+    "enunciado": "Una modificación epigenética puede ser:",
+    "opciones": [
+      "Una sustitución A>T en un exón codificante",
+      "Metilación del DNA",
+      "Una deleción que elimina un promotor",
+      "Una inversión cromosómica heredable"
+    ],
+    "correcta": 1,
+    "explicacion": "El PDF también menciona histonas e interferencia de RNA."
+  },
+  {
+    "id": 3,
+    "enunciado": "Las histonas participan en:",
+    "opciones": [
+      "Síntesis directa de mRNA a partir de aminoácidos",
+      "Conversión química de citosinas no metiladas",
+      "Compactación y accesibilidad del DNA",
+      "Amplificación de DNA que conserva metilación original"
+    ],
+    "correcta": 2,
+    "explicacion": "Su estado modifica la posibilidad de transcripción."
+  },
+  {
+    "id": 4,
+    "enunciado": "HDAC significa:",
+    "opciones": [
+      "Histona acetiltransferasa",
+      "DNA metiltransferasa",
+      "DNasa hipersensible de cromatina",
+      "Histona deacetilasa"
+    ],
+    "correcta": 3,
+    "explicacion": "Elimina grupos acetilo de histonas."
+  },
+  {
+    "id": 5,
+    "enunciado": "La actividad HDAC tiende a:",
+    "opciones": [
+      "Condensar cromatina y reducir accesibilidad",
+      "Añadir grupos acetilo y abrir cromatina",
+      "Aumentar accesibilidad de promotores de forma directa",
+      "Convertir citosinas no metiladas en uracilo"
+    ],
+    "correcta": 0,
+    "explicacion": "La desacetilación se asocia a menor transcripción."
+  },
+  {
+    "id": 6,
+    "enunciado": "HAT significa:",
+    "opciones": [
+      "Histona deacetilasa",
+      "Histona acetiltransferasa",
+      "DNA metiltransferasa",
+      "Micrococcal nuclease"
+    ],
+    "correcta": 1,
+    "explicacion": "Añade grupos acetilo a histonas."
+  },
+  {
+    "id": 7,
+    "enunciado": "La actividad HAT tiende a:",
+    "opciones": [
+      "Condensar cromatina al quitar acetilos",
+      "Bloquear siempre la transcripción por metilación CpG",
+      "Favorecer transcripción al abrir cromatina",
+      "Convertir citosinas no metiladas en uracilo"
+    ],
+    "correcta": 2,
+    "explicacion": "La acetilación aumenta accesibilidad."
+  },
+  {
+    "id": 8,
+    "enunciado": "ChIP-Seq permite:",
+    "opciones": [
+      "Secuenciar regiones accesibles sin anticuerpo",
+      "Convertir citosinas con bisulfito para medir metilación",
+      "Cortar cromatina abierta con Tn5",
+      "Secuenciar DNA asociado a una proteína o marca de cromatina"
+    ],
+    "correcta": 3,
+    "explicacion": "Combina inmunoprecipitación de cromatina y NGS."
+  },
+  {
+    "id": 9,
+    "enunciado": "DNase-Seq identifica:",
+    "opciones": [
+      "Regiones de cromatina accesibles sensibles a DNasa I",
+      "DNA unido a una histona concreta por inmunoprecipitación",
+      "Citosinas metiladas protegidas de bisulfito",
+      "Fragmentos protegidos por nucleosomas tras MNase"
+    ],
+    "correcta": 0,
+    "explicacion": "El DNA abierto se digiere con mayor facilidad."
+  },
+  {
+    "id": 10,
+    "enunciado": "ATAC-Seq usa:",
+    "opciones": [
+      "DNasa I para digerir regiones accesibles",
+      "Transposasa Tn5 para cortar regiones accesibles y añadir adaptadores",
+      "MNase para recortar hasta nucleosomas",
+      "Anticuerpos contra marcas de cromatina"
+    ],
+    "correcta": 1,
+    "explicacion": "Es similar conceptualmente a tagmentación Nextera."
+  },
+  {
+    "id": 11,
+    "enunciado": "MNase-Seq se basa en:",
+    "opciones": [
+      "Transposasa Tn5 que añade adaptadores",
+      "Anticuerpos contra histonas modificadas",
+      "Digerir DNA no protegido hasta encontrar nucleosomas",
+      "Conversión con bisulfito de citosinas no metiladas"
+    ],
+    "correcta": 2,
+    "explicacion": "Permite estudiar posicionamiento de nucleosomas."
+  },
+  {
+    "id": 12,
+    "enunciado": "FAIRE-Seq separa:",
+    "opciones": [
+      "DNA asociado a una marca tras inmunoprecipitación",
+      "Regiones cortadas por Tn5 en cromatina abierta",
+      "Citosinas convertidas tras tratamiento con bisulfito",
+      "DNA libre de nucleosomas tras extracción fenol-cloroformo"
+    ],
+    "correcta": 3,
+    "explicacion": "Enriquece regiones reguladoras abiertas."
+  },
+  {
+    "id": 13,
+    "enunciado": "ATAC-Seq de célula única en 10x Genomics etiqueta:",
+    "opciones": [
+      "Núcleos encapsulados con barcodes",
+      "mRNAs individuales con barcodes celulares",
+      "Proteínas de histona inmunoprecipitadas",
+      "Citosinas convertidas en uracilo por bisulfito"
+    ],
+    "correcta": 0,
+    "explicacion": "Adapta GEMs al estudio de accesibilidad."
+  },
+  {
+    "id": 14,
+    "enunciado": "La metilación del DNA suele afectar a:",
+    "opciones": [
+      "Lisinas acetiladas de histonas",
+      "Citosinas en contextos CpG",
+      "Colas poliA de mRNA",
+      "Intrones eliminados por splicing"
+    ],
+    "correcta": 1,
+    "explicacion": "También pueden existir otras metilaciones."
+  },
+  {
+    "id": 15,
+    "enunciado": "La metilación de DNA suele:",
+    "opciones": [
+      "Activar siempre la expresión génica",
+      "Cambiar la secuencia primaria del DNA",
+      "Bloquear o reducir expresión génica",
+      "Añadir grupos acetilo a histonas"
+    ],
+    "correcta": 2,
+    "explicacion": "La pérdida de metilo puede favorecer expresión."
+  },
+  {
+    "id": 16,
+    "enunciado": "El bisulfito convierte:",
+    "opciones": [
+      "Citosinas metiladas en uracilo",
+      "Adeninas en guaninas",
+      "Timinas en citosinas",
+      "Citosinas no metiladas en uracilo"
+    ],
+    "correcta": 3,
+    "explicacion": "Tras PCR se leen como T."
+  },
+  {
+    "id": 17,
+    "enunciado": "Una citosina metilada tras bisulfito se lee como:",
+    "opciones": [
+      "C",
+      "T",
+      "U",
+      "G"
+    ],
+    "correcta": 0,
+    "explicacion": "La metilación protege frente a la conversión."
+  },
+  {
+    "id": 18,
+    "enunciado": "Los chips Infinium de metilación usan:",
+    "opciones": [
+      "Transposasa Tn5 en regiones accesibles",
+      "Sondas para versiones metiladas y no metiladas tras bisulfito",
+      "Anticuerpos contra histonas modificadas",
+      "Lectura directa de corriente en Nanopore"
+    ],
+    "correcta": 1,
+    "explicacion": "Detectan C/T mediante hibridación y extensión."
+  },
+  {
+    "id": 19,
+    "enunciado": "Nanopore detecta metilación porque:",
+    "opciones": [
+      "El bisulfito convierte todas las bases antes de secuenciar",
+      "La polimerasa conserva la marca durante la amplificación",
+      "La modificación altera la señal al atravesar el poro",
+      "Las sondas Infinium distinguen proteína unida a DNA"
+    ],
+    "correcta": 2,
+    "explicacion": "No necesita convertir con bisulfito."
+  },
+  {
+    "id": 20,
+    "enunciado": "PacBio SMRT puede detectar modificaciones por:",
+    "opciones": [
+      "Cambios de corriente al atravesar un poro",
+      "Conversión con bisulfito antes de la PCR",
+      "Hibridación a sondas metiladas y no metiladas",
+      "Cambios en tiempos de incorporación y pulsos de fluorescencia"
+    ],
+    "correcta": 3,
+    "explicacion": "La cinética de la polimerasa cambia con bases modificadas."
+  },
+  {
+    "id": 21,
+    "enunciado": "La amplificación con Illumina no detecta directamente metilación original porque:",
+    "opciones": [
+      "Copia la molécula y pierde la modificación",
+      "Lee la metilación directamente como una base adicional",
+      "Mantiene las marcas epigenéticas en cada ciclo de PCR",
+      "Distingue metilación sin conversión ni enriquecimiento"
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso requiere conversión o enriquecimiento previo."
+  },
+  {
+    "id": 22,
+    "enunciado": "El fenoma es:",
+    "opciones": [
+      "El conjunto de secuencias de DNA de un organismo",
+      "El conjunto de rasgos medibles de individuos o poblaciones",
+      "El conjunto de transcritos expresados",
+      "El conjunto de marcas de metilación del DNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Integra efectos de genes, ambiente, microbioma y epigenética."
+  },
+  {
+    "id": 23,
+    "enunciado": "MIAPPE se relaciona con:",
+    "opciones": [
+      "Un catálogo de marcas de histonas humanas",
+      "Una herramienta para llamar metilación por Nanopore",
+      "Información mínima sobre fenotipado de plantas",
+      "Un protocolo de ChIP-Seq de célula única"
+    ],
+    "correcta": 2,
+    "explicacion": "Estandariza datos de fenómica vegetal."
+  },
+  {
+    "id": 24,
+    "enunciado": "La multiómica combina:",
+    "opciones": [
+      "Una única capa de expresión sin contexto genómico",
+      "Solo datos de metilación sin otros niveles",
+      "Solo fenotipos sin mediciones moleculares",
+      "Varias capas ómicas para entender sistemas biológicos"
+    ],
+    "correcta": 3,
+    "explicacion": "Integra genómica, transcriptómica, proteómica y otras."
+  },
+  {
+    "id": 25,
+    "enunciado": "En microbiología, una secuencia lógica multiómica es:",
+    "opciones": [
+      "Genómica para genes, transcriptómica para uso y proteómica para proteínas reales",
+      "Transcriptómica para genes posibles y genómica para proteínas activas",
+      "Proteómica para DNA, epigenética para mRNA y genómica para metabolitos",
+      "Fenómica primero para secuencia, después ChIP para proteínas totales"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada capa añade información funcional."
+  }
+]

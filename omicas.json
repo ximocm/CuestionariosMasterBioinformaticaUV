@@ -1,0 +1,832 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La ortogonalidad en un método de separación se refiere a:",
+    "opciones": [
+      "La compatibilidad de las dos etapas de separación de muestras",
+      "La combinación de etapas de separación basadas en criterios independientes",
+      "La combinación de etapas basadas en la separación por pI y las basadas en la masa molecular",
+      "La combinación de etapas de separación cromatográficas y electroforéticas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 2,
+    "enunciado": "En la preparación de muestras para su análisis por espectrometría de masas se suele incluir:",
+    "opciones": [
+      "Precipitación de proteínas para concentrar la muestra",
+      "Reducción y alquilación de cisteínas",
+      "Eliminación de contaminantes mediante procesos de desalado",
+      "Todo lo anterior"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 3,
+    "enunciado": "Con frecuencia, en la preparación de muestras es necesario cambiar el medio. Para ello, el método más utilizado es:",
+    "opciones": [
+      "Precipitación de proteínas",
+      "Microdiálisis",
+      "Sistemas de filtración en membrana",
+      "Microcolumnas"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 4,
+    "enunciado": "En el isoelectroenfoque que se realiza en una electroforesis bidimensional:",
+    "opciones": [
+      "Es importante preservar la estructura de las proteínas",
+      "Se suele emplear SDS para solubilizar la muestra",
+      "Se utiliza una concentración de sal elevada para mantener el gradiente de pH",
+      "Se suele añadir DDT para evitar la formación de puentes disulfuro"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 5,
+    "enunciado": "Una característica de los sistemas de nanoHPLC es:",
+    "opciones": [
+      "Su capacidad de funcionar a presiones más elevadas que los HPLC convencionales",
+      "Proporcionar flujos mucho más estables",
+      "Combinan dos sistemas de bombeo con distinto flujo",
+      "Todo lo anterior"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 6,
+    "enunciado": "En la ionización MALDI:",
+    "opciones": [
+      "La muestra es dispersada por nebulización",
+      "Se utilizan matrices que contienen cromóforos capaces de absorber la energía de un láser",
+      "La muestra debe estar disuelta en un tampón con alta fuerza iónica",
+      "Sólo funcionan con moléculas de bajo peso molecular"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 7,
+    "enunciado": "Un cuadrupolo es:",
+    "opciones": [
+      "Un analizador de masas",
+      "Un tipo de ionización",
+      "Un láser pulsante",
+      "Un tipo de análisis"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 8,
+    "enunciado": "Los picos que se observan en el espectro de la derecha:",
+    "opciones": [
+      "Pertenecen a distintos iones",
+      "Pertenecen al mismo ion pero con distintas cargas",
+      "Pertenecen al mismo ion pero con distintos isótopos",
+      "Pertenecen al mismo ion pero con distinto número de protones"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-01-image-1.png",
+    "imagenAlt": "Espectro de masas para las preguntas 8 y 9"
+  },
+  {
+    "id": 9,
+    "enunciado": "La masa del péptido correspondiente al ion del pico de la izquierda es: 334.34 y 9",
+    "opciones": [
+      "334.34 Da",
+      "668.60 Da",
+      "1003.02 Da",
+      "1000.02 Da"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-01-image-1.png",
+    "imagenAlt": "Espectro de masas para las preguntas 8 y 9"
+  },
+  {
+    "id": 10,
+    "enunciado": "Si la exactitud de masa de nuestro instrumento es 10 ppm. ¿Cuál será el error máximo de un péptido de m/z 1000?",
+    "opciones": [
+      "0,0001",
+      "0,001",
+      "0,01 10 x 10^-6 x 1000",
+      "0,1"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 11,
+    "enunciado": "Los experimentos de espectrometría de masas en tándem:",
+    "opciones": [
+      "Se basan en la cuantificación de proteínas marcadas con dos isótopos diferentes.",
+      "Consisten en la fragmentación de la proteína mediante la utilización de un gas noble.",
+      "Implica la secuenciación de péptidos mediante la tecnología de Edman.",
+      "Implica la fragmentación de un ión precursor para deducir su secuencia de aminoácidos."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 12,
+    "enunciado": "¿Qué son los iones de la serie y?",
+    "opciones": [
+      "La serie de fragmentos C-terminales producidos tras fragmentar un péptido.",
+      "La serie de fragmentos N-terminales producidos tras fragmentar un péptido.",
+      "La serie de fragmentos doblemente cargados producidos tras fragmentar un péptido.",
+      "La serie de fragmentos triplemente cargados producidos tras fragmentar un péptido."
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 13,
+    "enunciado": "En la secuenciación de novo:",
+    "opciones": [
+      "Se utiliza la información de un espectro de fragmentación para deducir la secuencia de un péptido.",
+      "Se utiliza la información de un espectro de fragmentación para buscar en bases de datos la secuencia de un péptido.",
+      "Se obtiene la secuencia de la proteína a partir de la masa de los péptidos.",
+      "Se obtiene la secuencia de la proteína completa a partir de un espectro de masas."
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 14,
+    "enunciado": "En los experimentos LC-MS/MS con adquisición dependiente de datos:",
+    "opciones": [
+      "Se obtiene información de la secuencia de todos los péptidos detectados.",
+      "Se obtiene información de la masa de todos los péptidos detectados.",
+      "Se obtiene información de la longitud de todos los péptidos.",
+      "Todas las opciones son correctas."
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 15,
+    "enunciado": "En un experimento de identificación por huella peptídica de una muestra humana no hemos obtenido ningún resultado positivo a pesar de tener un espectro de buena calidad. Probablemente se debe a que:",
+    "opciones": [
+      "Se trata de una mezcla de proteínas.",
+      "No hemos fijado la taxonomía al realizar la búsqueda.",
+      "La muestra no la hemos obtenido de una electroforesis 2D.",
+      "La proteína no está en la base de datos."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 16,
+    "enunciado": "Los resultados de un experimento de identificación de proteínas de un extracto celular no muestran ningún péptido con cisteínas. ¿Cuál es la causa mas probable de esta ausencia?",
+    "opciones": [
+      "No hay péptidos con cisteínas en la muestra.",
+      "Este tipo de péptidos nunca se observan en estos experimentos.",
+      "No hemos indicado modificación alguna en el motor de búsqueda.",
+      "Las cisteínas son muy reactivas y suelen producir artefactos que impiden su identificación."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": "17a",
+    "enunciado": "En un experimento de LC-MS/MS hemos identificado 4 péptidos que pueden asignarse a dos proteínas según el esquema de la derecha. Por tanto:",
+    "opciones": [
+      "Sólo se puede identificar con certeza la proteína A.",
+      "Sólo se puede identificar con certeza la proteína B.",
+      "Se pueden identificar con certeza las dos proteínas.",
+      "No se puede identificar con certeza ninguna de las proteínas."
+    ],
+    "correcta": 2,
+    "explicacion": "En esta variante hay péptidos exclusivos para ambas proteínas, por lo que ambas se pueden identificar con certeza.",
+    "imagen": "assets/pdf-page-03-image-1.png",
+    "imagenAlt": "Esquema de péptidos asignados a proteínas A y B"
+  },
+  {
+    "id": "17b",
+    "enunciado": "En un experimento de LC-MS/MS hemos identificado 4 péptidos que pueden asignarse a dos proteínas según el esquema de la derecha. Por tanto:",
+    "opciones": [
+      "Sólo se puede identificar con certeza la proteína A.",
+      "Sólo se puede identificar con certeza la proteína B.",
+      "Se pueden identificar con certeza las dos proteínas.",
+      "No se puede identificar con certeza ninguna de las proteínas."
+    ],
+    "correcta": 0,
+    "explicacion": "En esta variante sólo aparece un péptido exclusivo de la proteína A; los demás también son compatibles con B.",
+    "imagen": "assets/pdf-page-03-image-2.png",
+    "imagenAlt": "Esquema alternativo de péptidos asignados a proteínas A y B"
+  },
+  {
+    "id": 18,
+    "enunciado": "Los marcadores/etiquetas fluorescentes usados en estudios cuantitativos:",
+    "opciones": [
+      "Son fotoestables.",
+      "Son insensibles al pH.",
+      "Tienen una relación de carga y masa equilibrada.",
+      "Todas las anteriores son ciertas."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 19,
+    "enunciado": "Indica la frase FALSA sobre la cuantificación por SILAC:",
+    "opciones": [
+      "Es ideal para el análisis de biopsias por su gran reproducibilidad y exactitud",
+      "La cuantificación se realiza a partir de los espectros de masas",
+      "La cuantificación puede realizarse a partir de los picos cromatográficos de cada péptido",
+      "En principio, se podría utilizar cualquier aminoácido marcado isotópicamente"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 20,
+    "enunciado": "La cuantificación mediante iTRAQ:",
+    "opciones": [
+      "No implica el marcaje de la muestra",
+      "Cuantifica proteínas completas",
+      "Se realiza con la información de los espectros de MS",
+      "Se realiza con la información de los espectros de MS/MS (fragmentación)"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 21,
+    "enunciado": "En los métodos de cuantificación sin marcaje:",
+    "opciones": [
+      "La cuantificación se realiza antes de la identificación de proteínas",
+      "La cuantificación se realiza después de la identificación de proteínas",
+      "No es necesaria la identificación de proteínas",
+      "La identificación de proteínas es preferible pero no necesaria"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 22,
+    "enunciado": "En los métodos de cuantificación sin marcaje:",
+    "opciones": [
+      "Se cuantifican los péptidos de manera individual",
+      "Se cuantifica la proteína",
+      "Se cuantifican péptidos y proteínas",
+      "La cobertura de secuencias debe ser mayor del 50%"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 23,
+    "enunciado": "Queremos realizar un análisis de expresión diferencial de un cultivo celular. ¿Qué procedimiento cuantitativo NO podríamos utilizar?:",
+    "opciones": [
+      "SILAC",
+      "iTRAQ",
+      "DIGE",
+      "SRM/MRM"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 24,
+    "enunciado": "En un experimento de cuantificación por SRM/MRM:",
+    "opciones": [
+      "Se realiza con la información de los espectros de MS",
+      "Se realiza con la información de los espectros de MS/MS (fragmentación)",
+      "Se utiliza la intensidad de los iones reporteros",
+      "Se utiliza la intensidad de los fragmentos NO ESTÁ CLARO EN LA FOTO"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 25,
+    "enunciado": "Sobre los análisis de SRM/MRM y SWATH, ¿qué afirmación NO es cierta?",
+    "opciones": [
+      "En ambos se fragmentan péptidos",
+      "En ambos se registran espectros completos de fragmentación",
+      "En ambos se cuantifica a partir de perfiles cromatográficos",
+      "En ambas se utilizan espectrómetros de masas en tándem"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 26,
+    "enunciado": "En el laboratorio estamos interesados en establecer la estequiometría de un complejo multiproteico. Para ello, podríamos realizar:",
+    "opciones": [
+      "Un experimento de cuantificación SILAC",
+      "Un experimento de cuantificación iTRAQ",
+      "Un experimento de cuantificación sin marcaje basado en intensidad de señal",
+      "Ninguno de ellos proporciona la información necesaria"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 27,
+    "enunciado": "Al comparar los resultados de un experimento de cuantificación DIGE y otro de SILAC observamos una buena correlación entre ambos. Sin embargo, hay un grupo de proteínas que son diferenciales únicamente en el experimento DIGE. ¿Cuál es la explicación más probable?",
+    "opciones": [
+      "Se trata de un artefacto",
+      "No se trata de una diferencia en la abundancia sino de una modificación postraduccional",
+      "El DIGE es más sensible para detectar diferencias",
+      "Son métodos distintos y no tienen por qué coincidir"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 28,
+    "enunciado": "¿Qué combinación de métodos crees que es más ortogonal?",
+    "opciones": [
+      "Isoelectroenfoque e intercambio iónico",
+      "Isoelectroenfoque y filtración en gel se supone que es la respuesta",
+      "Fase reversa a pH básico y pH ácido",
+      "Todas por igual"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 29,
+    "enunciado": "En el procesamiento de una muestra hemos utilizado acrilamida en lugar de iodoacetamida para bloquear las cisteínas. ¿Podemos realizar una identificación de proteínas?",
+    "opciones": [
+      "No, sólo se puede utilizar iodoacetamida para modificar cisteínas",
+      "No, porque su masa es distinta",
+      "Sí, sólo tenemos que indicarlo en el motor de búsqueda",
+      "Sí, pero sólo si se trata de una huella peptídica"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 30,
+    "enunciado": "Para el análisis de una muestra por espectrometría de masas, hemos digerido un extracto celular. Por tanto, NO podemos utilizar:",
+    "opciones": [
+      "Electroforesis 2D e identificación por huella peptídica",
+      "Cromatografía bidimensional y SRM/MRM",
+      "Isoelectroenfoque y LC-MS/MS",
+      "Ninguno de ellos"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 31,
+    "enunciado": "Sobre los sistemas de nanoHPLC:",
+    "opciones": [
+      "Se denominan así por su pequeño tamaño",
+      "Sólo pueden usarse con moléculas pequeñas como péptidos",
+      "Sólo pueden inyectar nanolitros de muestra",
+      "Proporcionan flujos muy bajos"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 32,
+    "enunciado": "El término MALDI se refiere a:",
+    "opciones": [
+      "Un instrumento",
+      "Un tipo de ionización",
+      "Un analizador de masas",
+      "Un detector de masas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 33,
+    "enunciado": "Un tiempo de vuelo (TOF) es:",
+    "opciones": [
+      "Un analizador de masas",
+      "Un tipo de ionización",
+      "Un láser pulsante",
+      "Un tipo de análisis La figura muestra el espectro de masas ampliado de dos compuestos, A (superior) y B (inferior). Responde a las siguientes preguntas (34-36):"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 34,
+    "enunciado": "¿Por qué hay varios picos en los espectros?",
+    "opciones": [
+      "Porque los compuestos contienen impurezas",
+      "Porque los compuestos contienen modificaciones",
+      "Porque los elementos de los compuestos contienen distintos isótopos",
+      "Porque cada compuesto se ioniza con varias cargas"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-05-image-1.png",
+    "imagenAlt": "Espectros de masas de los compuestos A y B"
+  },
+  {
+    "id": 35,
+    "enunciado": "¿Por qué la separación entre picos es distinta en los dos espectros?",
+    "opciones": [
+      "Porque el compuesto A tiene más contaminantes",
+      "Porque la carga de los 2 compuestos es distinta",
+      "Porque la masa de los dos compuestos es distinta",
+      "Porque cada compuesto tiene un patrón de picos específico"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-05-image-1.png",
+    "imagenAlt": "Espectros de masas de los compuestos A y B"
+  },
+  {
+    "id": 36,
+    "enunciado": "Respecto a la masa de los compuestos A y B:",
+    "opciones": [
+      "La masa del compuesto A es aproximadamente el doble que la de B",
+      "La masa del compuesto A es aproximadamente la mitad que la de B",
+      "Los dos compuestos tienen la misma masa",
+      "Falta información para poder determinar la relación de masas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-05-image-1.png",
+    "imagenAlt": "Espectros de masas de los compuestos A y B"
+  },
+  {
+    "id": 37,
+    "enunciado": "La proteómica bottom-up que hemos visto en clase:",
+    "opciones": [
+      "Analiza las proteínas completas",
+      "Siempre digiere las proteínas en la etapa inicial, antes de cualquier fraccionamiento",
+      "La espectrometría de masas sólo se utiliza para analizar péptidos",
+      "La espectrometría de masas sólo se utiliza para analizar proteínas completas A B"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 38,
+    "enunciado": "Si queremos analizar una muestra por electrospray:",
+    "opciones": [
+      "Necesitamos mezclar la muestra con la matriz para facilitar la ionización",
+      "Necesitamos que la muestra sea volátil",
+      "Necesitamos tener la muestra esté en disolución",
+      "Necesitamos tener la muestra en un medio con elevada fuerza iónica, para facilitar la ionización."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 39,
+    "enunciado": "La precisión de un instrumento:",
+    "opciones": [
+      "La proximidad entre el valor medido y el valor real",
+      "La capacidad de discriminar entre 2 masas muy próximas",
+      "La capacidad de detectar compuestos a muy baja concentración",
+      "La reproducibilidad entre los valores de varias medidas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 40,
+    "enunciado": "El espectro de fragmentación de un péptido es:",
+    "opciones": [
+      "La fragmentación de un espectro de masas para analizarlo con más detalle",
+      "Un espectro de masas",
+      "El espectro de los fragmentos del péptido producidos en la cámara de colisión",
+      "El espectro de cada fragmento del péptido producido por tratamiento químico"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 41,
+    "enunciado": "Cuando hablamos de una identificación por huella peptídica nos referimos a:",
+    "opciones": [
+      "Una identificación basada en la secuencia de aminoácidos",
+      "Una identificación basada en los tiempos de elución de los péptidos",
+      "Una identificación basada en la masa de los péptidos",
+      "Una identificación basada en la fragmentación de los péptidos"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 42,
+    "enunciado": "Queremos realizar un experimento de expresión diferencial mediante DIGE. Para ello:",
+    "opciones": [
+      "Marcamos cada gel con un fluoróforo distinto",
+      "Marcamos cada muestra con un fluoróforo distinto",
+      "Juntamos las muestras y después las marcamos con tres fluoróforos",
+      "Tras la electroforesis marcamos cada muestra con un fluoróforo distinto"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 43,
+    "enunciado": "Para hacer un experimento de cuantificación label-free:",
+    "opciones": [
+      "Necesitamos disponer de un triple cuadrupolo",
+      "Debemos tener todos los péptidos marcados con isótopos estables",
+      "Tenemos que analizar cada muestra de manera independiente",
+      "Tenemos que juntar las muestras antes del análisis"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 44,
+    "enunciado": "Queremos identificar las proteínas inducidas por un anticancerígeno mediante un análisis de expresión diferencial con un cultivo celular: ¿Qué procedimiento cuantitativo NO podríamos utilizar?",
+    "opciones": [
+      "SILAC",
+      "iTRAQ",
+      "DIGE",
+      "SRM/MRM"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 45,
+    "enunciado": "En un proyecto de investigación, queremos analizar las diferencias en el proteoma de tumores de los pacientes que responden al tratamiento y los que no. Para ello, disponemos de muestras de biopsias de distintos pacientes. ¿Qué método cuantitativo NO podremos utilizar?",
+    "opciones": [
+      "iTRAQ",
+      "SILAC",
+      "DIGE",
+      "Label-free"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 46,
+    "enunciado": "En el laboratorio queremos analizar los cambios iniciales de un tratamiento. En estas condiciones no hay tiempo para que se produzcan cambios de expresión, y lo que esperamos son cambios en el patrón de modificaciones postraduccionales. Por tanto, pensamos que un análisis a nivel de proteína completa puede proporcionar más información. ¿Qué estrategia cuantitativa utilizarías?",
+    "opciones": [
+      "iTRAQ",
+      "SILAC",
+      "SRM/MRMM = mz - z",
+      "DIGE"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 47,
+    "enunciado": "Estamos realizando un estudio de biología de sistemas y tenemos que determinar la abundancia de las proteínas presentes en nuestra muestra. Para ello, podríamos realizar:",
+    "opciones": [
+      "Un experimento de cuantificación SILAC",
+      "Un experimento de cuantificación iTRAQ",
+      "Un experimento de cuantificación sin marcaje basado en intensidad de señal",
+      "Ninguno de ellos proporciona la información necesaria"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 48,
+    "enunciado": "Hemos realizado un experimento de cuantificación SILAC para determinar el efecto de un fármaco. Para ello, hemos añadido el fármaco a células crecidas en un medio con Arg (R) marcada con 13C y 15N (en negrita y con asterisco). Hemos detectado la presencia de un péptido específico de cada una de las dos isoformas (A y B) de una proteína, como se indica en el espectro. ¿Qué conclusión, a partir del espectro, es verdadera?",
+    "opciones": [
+      "El fármaco duplica la abundancia de la isoforma A",
+      "El fármaco duplica la abundancia de la isoforma B",
+      "No podemos saber si se produce un cambio en la abundancia de las isoformas, porque son péptidos distintos",
+      "Las dos isoformas cambian de manera similar"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-07-image-1.png",
+    "imagenAlt": "Espectro SILAC de dos isoformas"
+  },
+  {
+    "id": 49,
+    "enunciado": "Además, también podemos concluir que:",
+    "opciones": [
+      "La isoforma A es el doble de abundante que la isoforma B antes del tratamiento",
+      "La isoforma B es el doble de abundante que la isoforma A antes del tratamiento",
+      "Las dos isoformas son igual de abundantes antes del tratamiento",
+      "No podemos saber la abundancia relativa de las isoformas a partir del espectro"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-07-image-1.png",
+    "imagenAlt": "Espectro SILAC de dos isoformas"
+  },
+  {
+    "id": 50,
+    "enunciado": "¿Se pueden utilizar los arrays de proteínas de proteínas para determinar qué alérgenos están causando la alergia de un paciente?",
+    "opciones": [
+      "No, porque no podemos aislar todos los anticuerpos del paciente",
+      "No, porque necesitaríamos fijar los alérgenos a un soporte",
+      "Sí, fijando los anticuerpos del paciente en un array",
+      "Sí, fijando los alérgenos en un array"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 51,
+    "enunciado": "En los arrays de proteínas in situ:",
+    "opciones": [
+      "Las proteínas se añaden robóticamente en cada posición",
+      "Las proteínas se sintetizan directamente en cada posición",
+      "Las proteínas se unen a anticuerpos específicos presentes en cada posición",
+      "Las proteínas se unen a sus mRNA presentes en cada posición"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 52,
+    "enunciado": "En clase hemos realizado una identificación por huella peptídica (PMF). Para utilizado enviado a Mascot:",
+    "opciones": [
+      "Un espectro de MS",
+      "Una lista de picos de un espectro de MS",
+      "Un espectro de MS/MS",
+      "Una lista de picos de un espectro MS/MS"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 53,
+    "enunciado": "Una base de datos decoy es:",
+    "opciones": [
+      "Una base de datos de proteínas decodificada a partir de secuencias de DNA",
+      "Una base de datos en la que sólo hemos dejado proteínas de un organismo",
+      "Una base de datos a la que hemos añadido secuencias de posibles proteínas contaminantes",
+      "Una base de datos con secuencias de proteínas ficticias"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 54,
+    "enunciado": "Las ventajas de RMN frente a la espectrometría de masas para los estudios de metabolómica son:",
+    "opciones": [
+      "Más sensibilidad, más reproducibilidad y menor tasa de falsos positivos",
+      "Más reproducibilidad, menor preparación de muestra, y menor tasa de falsos positivos",
+      "Más cuantitativa, más reproducible y menor preparación de muestra",
+      "Más cuantitativa, más sensible, y menor preparación de muestra"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 55,
+    "enunciado": "En los experimentos LC-MS/MS con adquisición independiente de datos:",
+    "opciones": [
+      "Se fragmentan los péptidos de dos en dos no hay patrón específico",
+      "No se fragmentan péptidos no",
+      "Se fragmentan rangos de m/z que pueden contener un número variable de péptidos",
+      "Se fragmentan todos los péptidos de la muestra de forma individual no, es todo a la vez"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 56,
+    "enunciado": "Estamos estudiando un complejo multiproteico compuesto por diferentes proteínas. Queremos establecer la abundancia relativa de cada una de las proteínas. Para ello, podríamos realizar:",
+    "opciones": [
+      "Un experimento de cuantificación por SILAC",
+      "Un experimento de cuantificación iTRAQ",
+      "Un experimento de cuantificación sin marcaje basado en intensidad de señal",
+      "Ninguno de ellos proporciona la información necesaria"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 57,
+    "enunciado": "En un espectro de RMN, la señal además de depender de la concentración de la molécula generadora de la señal depende también de otras propiedades. Entre otros:",
+    "opciones": [
+      "Las señales anchas corresponden a moléculas estables y las estrechas a inestables",
+      "Las señales anchas corresponden a moléculas grandes y las estrechas a pequeñas",
+      "Las señales anchas corresponden a moléculas con oxígeno y las estrechas a moléculas …oxígeno",
+      "Las señales anchas corresponden a moléculas rápidas y las estrechas a moléculas…"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 58,
+    "enunciado": "En el laboratorio queremos determinar la vida media de las proteínas de una línea celular en unas condiciones de cultivo concretas. ¿Cuál sería la estrategia cuantitativa más apropiada?",
+    "opciones": [
+      "SILAC",
+      "iTRAQ",
+      "DIGE",
+      "SRM/MRM"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 59,
+    "enunciado": "En un experimento LC-MS/MS se puede obtener el perfil cromatográfico de un péptido concreto (XIC). Para ello:",
+    "opciones": [
+      "Debemos realizar un experimento para cada péptido",
+      "Debemos extraer la intensidad del rango de masa/carga correspondiente al péptido de cada espectro de MS obtenidos en el transcurso de la cromatografía",
+      "Debemos extraer la intensidad de rango de masa/carga correspondiente al péptido de cada espectro de MS/MS obtenidos en el transcurso de la cromatografía",
+      "Debemos especificar la masa/carga de los péptidos de interés"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 60,
+    "enunciado": "En clase hemos visto algún ejemplo de identificación de proteínas por espectros MS/MS. ¿Qué información hemos extraído y utilizado?",
+    "opciones": [
+      "La m/z, la carga de los iones precursores y la lista de picos de fragmentación",
+      "La m/z, la carga de los iones precursores y los espectros de fragmentación",
+      "Sólo la m/z y la carga de los iones precursores",
+      "Sólo los espectros de fragmentación"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 61,
+    "enunciado": "Si pretendemos utilizar ESI en nuestro análisis:",
+    "opciones": [
+      "La muestra debe estar depositada en un soporte sólido",
+      "La muestra debe estar en disolución",
+      "La muestra debe estar en fase gaseosa",
+      "El estado de la muestra es irrelevante"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  },
+  {
+    "id": 62,
+    "enunciado": "¿Cuál es el pico monoisotópico? Para péptidos es el de menor masa",
+    "opciones": [
+      "A",
+      "C",
+      "F",
+      "Ninguno de ellos"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 63,
+    "enunciado": "¿Qué pico corresponde con la masa promedio?",
+    "opciones": [
+      "A",
+      "B",
+      "C",
+      "Ninguno de ellos es un cálculo ponderado"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 64,
+    "enunciado": "¿Cuál es la carga del péptido?",
+    "opciones": [
+      "1 si la resta m/z fuera 1",
+      "2 si la resta m/z fuera 0,5",
+      "3 la resta m/z da 0,33",
+      "No puede determinarse"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 65,
+    "enunciado": "¿Cuál es la masa del péptido?",
+    "opciones": [
+      "1167.67",
+      "3500.01",
+      "3503.01",
+      "No puede determinarse"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión.",
+    "imagen": "assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 66,
+    "enunciado": "El objetivo de la secuenciación de novo es:",
+    "opciones": [
+      "Interpretar un espectro de fragmentación para deducir la secuencia de un péptido",
+      "Utilizar la espectrometría de masas para identificar el péptido en una base de datos",
+      "Combinar la espectrometría de masas con la secuenciación de Edman",
+      "Generar el espectro de fragmentación teórico a partir de la secuencia de un péptido"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta inferida automáticamente desde el recopilatorio; revisa esta clave si necesitas máxima precisión."
+  }
+]

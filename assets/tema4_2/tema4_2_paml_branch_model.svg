@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">Modelo de ramas en PAML</title>
+  <desc id="desc">Arbol filogenetico con una rama destacada para probar si omega difiere entre linajes.</desc>
+  <rect width="720" height="360" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">Modelo de ramas: omega por linaje</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">Pregunta si algunas ramas tienen una presion selectiva distinta.</text>
+  <g transform="translate(70 116)" fill="none" stroke-linecap="round">
+    <path d="M80 108 L190 108 L260 50" stroke="#0e766e" stroke-width="5"/>
+    <path d="M190 108 L266 152" stroke="#0e766e" stroke-width="5"/>
+    <path d="M80 108 L156 218" stroke="#b42318" stroke-width="7"/>
+    <path d="M156 218 L260 250" stroke="#b42318" stroke-width="7"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#202124">
+    <text x="346" y="172" fill="#0a5f59" font-weight="700">background: omega0</text>
+    <text x="294" y="260" fill="#842029" font-weight="700">foreground: omega1</text>
+    <text x="430" y="128">Hipotesis:</text>
+    <text x="430" y="160">omega1 = omega0</text>
+    <text x="430" y="192">frente a</text>
+    <text x="430" y="224">omega1 distinto de omega0</text>
+  </g>
+  <g transform="translate(430 248)" font-family="Inter, Arial, sans-serif">
+    <rect x="0" y="0" width="220" height="54" rx="8" fill="#eef8f6" stroke="#0e766e"/>
+    <text x="110" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#0a5f59">prueba por ramas</text>
+  </g>
+</svg>

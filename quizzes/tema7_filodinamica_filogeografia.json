@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La filodinamica estudia principalmente:",
+    "opciones": [
+      "Como procesos epidemiologicos, inmunologicos y evolutivos dan forma a filogenias",
+      "Solo el orden de ramificacion sin informacion temporal o demografica",
+      "Exclusivamente la distribucion geografica sin procesos epidemiologicos",
+      "La eleccion de matrices de sustitucion sin relacion con dinamica poblacional"
+    ],
+    "correcta": 0,
+    "explicacion": "La filodinamica conecta forma del arbol con transmision, demografia, inmunidad y evolucion."
+  },
+  {
+    "id": 2,
+    "enunciado": "La coalescencia mira la genealogia:",
+    "opciones": [
+      "Hacia atras en el tiempo desde las muestras actuales",
+      "Hacia delante simulando cada nacimiento desde la raiz",
+      "Sin permitir que dos linajes compartan ancestro",
+      "Como una topologia fija sin tiempos de coalescencia"
+    ],
+    "correcta": 0,
+    "explicacion": "En coalescencia los linajes muestreados se unen hacia atras hasta ancestros comunes."
+  },
+  {
+    "id": 3,
+    "enunciado": "En poblaciones grandes, dos linajes suelen tardar mas en coalescer porque:",
+    "opciones": [
+      "La probabilidad de compartir ancestro inmediato es menor",
+      "La probabilidad de coalescencia por generacion es mayor",
+      "El tamano efectivo no afecta al tiempo de coalescencia",
+      "Todos los linajes coalescen necesariamente en la generacion previa"
+    ],
+    "correcta": 0,
+    "explicacion": "El tiempo coalescente esperado aumenta con el tamano efectivo."
+  },
+  {
+    "id": 4,
+    "enunciado": "Un reloj molecular estricto asume:",
+    "opciones": [
+      "Una tasa de sustitucion constante en todas las ramas",
+      "Una tasa distinta e independiente para cada rama",
+      "Tasas de rama extraidas de una distribucion lognormal",
+      "Cambios de tasa asociados solo a los nodos calibrados"
+    ],
+    "correcta": 0,
+    "explicacion": "El reloj estricto permite convertir cambio genetico en tiempo si la tasa es comun."
+  },
+  {
+    "id": 5,
+    "enunciado": "Un reloj relajado no correlacionado lognormal en BEAST permite:",
+    "opciones": [
+      "Tasas de ramas independientes extraidas de una distribucion lognormal",
+      "Una unica tasa obligatoria en todo el arbol",
+      "Tasas de ramas vecinas obligatoriamente correlacionadas",
+      "Fechas de muestreo identicas para todas las puntas"
+    ],
+    "correcta": 0,
+    "explicacion": "Los relojes relajados no correlacionados permiten variacion de tasas entre ramas."
+  },
+  {
+    "id": 6,
+    "enunciado": "Tip dating requiere:",
+    "opciones": [
+      "Secuencias muestreadas en diferentes fechas y acumulacion observable de sustituciones",
+      "Secuencias contemporaneas sin fechas de muestreo",
+      "Un reloj imposible de contrastar por falta de senal temporal",
+      "Solo una calibracion interna aunque las puntas no tengan fecha"
+    ],
+    "correcta": 0,
+    "explicacion": "Las fechas de muestreo de las puntas calibran el arbol cuando hay señal temporal."
+  },
+  {
+    "id": 7,
+    "enunciado": "Un skyline plot representa:",
+    "opciones": [
+      "Cambios en tamano poblacional efectivo a lo largo del tiempo o cambio genetico",
+      "Una unica estimacion constante de Ne sin cambios temporales",
+      "La tasa de sustitucion de cada rama sin inferir demografia",
+      "La frecuencia de estados geograficos en las puntas sin tiempo"
+    ],
+    "correcta": 0,
+    "explicacion": "Los skyline plots infieren historia demografica a partir de intervalos coalescentes.",
+    "imagen": "../assets/tema7/tema7_skyline_plot.svg",
+    "imagenAlt": "Skyline plot escalonado que representa cambios de tamaño poblacional efectivo a lo largo del tiempo."
+  },
+  {
+    "id": 8,
+    "enunciado": "En infecciones cortas con inmunidad parcial, como influenza A, se espera:",
+    "opciones": [
+      "Recambio rapido de cepas y estructura temporal marcada",
+      "Persistencia prolongada de todos los linajes sin reemplazo",
+      "Estructura temporal debil por ausencia de acumulacion de cambios",
+      "Un arbol equilibrado donde ninguna cepa desplaza a otra"
+    ],
+    "correcta": 0,
+    "explicacion": "La inmunidad parcial genera diferencias de fitness entre cepas y reemplazo de linajes."
+  },
+  {
+    "id": 9,
+    "enunciado": "La filogeografia discreta trata las localizaciones como:",
+    "opciones": [
+      "Estados que pueden cambiar a lo largo del arbol",
+      "Coordenadas continuas obligatorias en cada nodo",
+      "Rasgos fijos que no pueden cambiar entre ramas",
+      "Etiquetas usadas solo para colorear puntas, no para inferir transiciones"
+    ],
+    "correcta": 0,
+    "explicacion": "Inferir localizaciones ancestrales es analogo a reconstruir estados discretos en un arbol temporal."
+  },
+  {
+    "id": 10,
+    "enunciado": "Un arbol de genes puede diferir del arbol de especies por:",
+    "opciones": [
+      "Coalescencia incompleta, recombinacion o transferencia horizontal",
+      "Ausencia de conflicto entre loci independientes",
+      "Coalescencia completa antes de cada especiacion en todos los genes",
+      "Herencia vertical perfecta sin sorting ancestral ni flujo genico"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada locus tiene su propia historia; el arbol de especies integra esa variacion."
+  }
+]

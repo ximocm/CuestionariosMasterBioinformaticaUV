@@ -1,0 +1,262 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f1ea;
+  --panel: #fffdf8;
+  --text: #202124;
+  --muted: #656b73;
+  --line: #d9d3c8;
+  --accent: #0e766e;
+  --accent-dark: #0a5f59;
+  --right: #157347;
+  --wrong: #b42318;
+  --focus: #f4b942;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+button,
+label,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.quiz-panel {
+  width: min(860px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: clamp(18px, 4vw, 34px);
+  box-shadow: 0 22px 70px rgb(32 33 36 / 0.12);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 18px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+h1,
+h2,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  line-height: 1.05;
+}
+
+.score {
+  min-width: 118px;
+  display: grid;
+  gap: 4px;
+  text-align: right;
+  color: var(--muted);
+}
+
+.score strong {
+  color: var(--text);
+}
+
+.loader-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 22px 0 6px;
+}
+
+.select-label {
+  color: var(--muted);
+  font-weight: 750;
+}
+
+select {
+  min-height: 44px;
+  min-width: min(340px, 100%);
+  flex: 1 1 420px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0 12px;
+  background: white;
+  color: var(--text);
+  font-weight: 650;
+}
+
+button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 6px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  font-weight: 750;
+}
+
+button:disabled {
+  opacity: 0.46;
+  cursor: not-allowed;
+}
+
+.ghost-button {
+  background: transparent;
+  color: var(--accent-dark);
+  border: 1px solid var(--line);
+}
+
+button:focus-visible,
+.option-button:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.question-area {
+  padding: 22px 0 12px;
+}
+
+.question-text {
+  min-height: 76px;
+  margin: 0 0 22px;
+  font-size: clamp(1.22rem, 3vw, 1.72rem);
+  line-height: 1.35;
+  font-weight: 760;
+}
+
+.question-image-wrap {
+  margin: 0 0 22px;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+}
+
+.question-image {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+}
+
+.option-button {
+  width: 100%;
+  min-height: 56px;
+  justify-content: flex-start;
+  text-align: left;
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--line);
+  font-weight: 650;
+}
+
+.option-button:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: #f1fbf9;
+}
+
+.option-button.correct {
+  border-color: var(--right);
+  background: #eaf6ee;
+  color: #0f5132;
+}
+
+.option-button.incorrect {
+  border-color: var(--wrong);
+  background: #fff0ef;
+  color: #842029;
+}
+
+.feedback {
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+
+.feedback h2 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+
+.feedback p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.feedback .explanation {
+  margin-top: 12px;
+  padding: 14px;
+  border-left: 4px solid var(--accent);
+  background: #eef8f6;
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+@media (max-width: 620px) {
+  .app-shell {
+    padding: 12px;
+    align-items: start;
+  }
+
+  .topbar {
+    display: grid;
+  }
+
+  .score {
+    text-align: left;
+  }
+
+  .loader-row,
+  .actions,
+  select,
+  button {
+    width: 100%;
+  }
+}

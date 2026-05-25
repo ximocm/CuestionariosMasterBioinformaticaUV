@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Una diferencia clave del mRNA procariota es:",
+    "opciones": [
+      "Ausencia habitual de cola poliA",
+      "Presencia de una cola poliA larga y estable en todos los mRNAs",
+      "Splicing alternativo extenso como en eucariotas",
+      "Abundancia de mRNA comparable al rRNA total"
+    ],
+    "correcta": 0,
+    "explicacion": "Complica capturarlo con oligo(dT)."
+  },
+  {
+    "id": 2,
+    "enunciado": "El bajo contenido de mRNA bacteriano obliga a:",
+    "opciones": [
+      "Usar siempre oligo(dT) sin pasos adicionales",
+      "Amplificar moléculas y optimizar captura",
+      "Evitar cualquier depleción de rRNA",
+      "Prescindir de retrotranscripción"
+    ],
+    "correcta": 1,
+    "explicacion": "Una célula bacteriana tiene poco RNA mensajero."
+  },
+  {
+    "id": 3,
+    "enunciado": "La vida media corta del mRNA bacteriano implica:",
+    "opciones": [
+      "Estados transcripcionales muy estables durante horas",
+      "Ausencia de necesidad de fijar o procesar rápido",
+      "Cambios rápidos de estado transcripcional",
+      "Imposibilidad de observar respuestas temporales"
+    ],
+    "correcta": 2,
+    "explicacion": "En E. coli puede ser de pocos minutos."
+  },
+  {
+    "id": 4,
+    "enunciado": "La pared celular bacteriana supone un reto porque:",
+    "opciones": [
+      "Facilita la entrada homogénea de enzimas en todas las especies",
+      "Aporta una cola poliA natural al mRNA",
+      "Elimina por sí sola el rRNA abundante",
+      "Dificulta lisis y entrada de enzimas/reactivos"
+    ],
+    "correcta": 3,
+    "explicacion": "Los protocolos requieren permeabilización adaptada."
+  },
+  {
+    "id": 5,
+    "enunciado": "scRNA-Seq procariota permite estudiar:",
+    "opciones": [
+      "Heterogeneidad de cultivos y comunidades naturales",
+      "Solo promedios de expresión de cultivos completos",
+      "Únicamente variantes genómicas entre cepas",
+      "Proteínas secretadas sin medir RNA celular"
+    ],
+    "correcta": 0,
+    "explicacion": "Incluye biopelículas y estados raros."
+  },
+  {
+    "id": 6,
+    "enunciado": "La micromanipulación es útil para:",
+    "opciones": [
+      "Células pequeñas que se clasifican masivamente por FACS",
+      "Células microbianas grandes o filamentosas",
+      "Eliminar rRNA de cualquier bacteria automáticamente",
+      "Generar barcodes combinatoriales sin aislar células"
+    ],
+    "correcta": 1,
+    "explicacion": "Algunas no se separan bien por citometría."
+  },
+  {
+    "id": 7,
+    "enunciado": "La citometría de flujo puede combinarse con:",
+    "opciones": [
+      "Reducción dimensional t-SNE",
+      "Degradación de rRNA con RNasa H",
+      "Clasificación activada por fluorescencia",
+      "Adición artificial de cola poliA"
+    ],
+    "correcta": 2,
+    "explicacion": "Permite seleccionar células con una función o señal de interés."
+  },
+  {
+    "id": 8,
+    "enunciado": "La encapsulación de células permite:",
+    "opciones": [
+      "Promediar todo el cultivo en una extracción bulk",
+      "Hacer barcoding split-and-pool sin compartimentar células",
+      "Seleccionar solo células grandes por micromanipulación",
+      "Estudiar células individuales o pequeñas combinaciones en microgotas"
+    ],
+    "correcta": 3,
+    "explicacion": "Puede analizar interacciones entre pocas células."
+  },
+  {
+    "id": 9,
+    "enunciado": "PETRI-seq se caracteriza por:",
+    "opciones": [
+      "Barcoding split-and-pool en procariotas",
+      "Encapsulación 10x basada en oligo(dT) eucariota",
+      "Captura dirigida con sondas de genomas conocidos",
+      "Depleción de rRNA mediante sondas y RNasa H"
+    ],
+    "correcta": 0,
+    "explicacion": "Fue uno de los primeros protocolos de scRNA-Seq bacteriano."
+  },
+  {
+    "id": 10,
+    "enunciado": "En PETRI-seq es crucial usar DNasa porque:",
+    "opciones": [
+      "Permite usar oligo(dT) como captura principal",
+      "El DNA contaminante se confundiría con cDNA",
+      "Sustituye la necesidad de depleción de rRNA",
+      "Aumenta la vida media del mRNA bacteriano"
+    ],
+    "correcta": 1,
+    "explicacion": "Debe eliminarse antes de la retrotranscripción."
+  },
+  {
+    "id": 11,
+    "enunciado": "PETRI-seq inicialmente no aplica:",
+    "opciones": [
+      "DNasa para eliminar DNA contaminante",
+      "Barcoding split-and-pool de células",
+      "Depleción de rRNA",
+      "Retrotranscripción de RNA bacteriano"
+    ],
+    "correcta": 2,
+    "explicacion": "El PDF lo destaca como rasgo del protocolo."
+  },
+  {
+    "id": 12,
+    "enunciado": "Los primers NSR son:",
+    "opciones": [
+      "Oligo(dT) universal para colas poliA naturales",
+      "Sondas gene-específicas para un genoma conocido",
+      "Primers que amplifican preferentemente rRNA",
+      "Hexámeros sesgados para favorecer mRNA frente a rRNA"
+    ],
+    "correcta": 3,
+    "explicacion": "Requieren conocimiento de secuencias a evitar o capturar."
+  },
+  {
+    "id": 13,
+    "enunciado": "La estrategia con sondas propias de rRNA busca:",
+    "opciones": [
+      "Hibridar y degradar rRNA con RNasa H",
+      "Añadir colas poliA artificiales al mRNA",
+      "Bloquear la retrotranscripción de todos los RNAs",
+      "Capturar mRNA con sondas de genes codificantes"
+    ],
+    "correcta": 0,
+    "explicacion": "Después se eliminan los oligos con DNasa."
+  },
+  {
+    "id": 14,
+    "enunciado": "La exonucleasa dependiente de 5' fosfato degrada preferentemente:",
+    "opciones": [
+      "RNAs intactos con caperuza 5'",
+      "RNAs procesados con 5' monofosfato",
+      "DNA genómico contaminante",
+      "mRNA recién poliadenilado artificialmente"
+    ],
+    "correcta": 1,
+    "explicacion": "Se usa para enriquecer mRNA bacteriano en algunos kits."
+  },
+  {
+    "id": 15,
+    "enunciado": "microSPLIT-seq adapta:",
+    "opciones": [
+      "10x Genomics GEMs eucariotas a bacterias sin cambios",
+      "PETRI-seq a captura por sondas dirigidas",
+      "SPLIT-seq de células humanas a bacterias",
+      "Seq-Well de nanopocillos a citometría de flujo"
+    ],
+    "correcta": 2,
+    "explicacion": "Usa split-and-pool con pasos bacterianos específicos."
+  },
+  {
+    "id": 16,
+    "enunciado": "La poli-A-polimerasa en bacterias se usa para:",
+    "opciones": [
+      "Degradar DNA contaminante antes de RT",
+      "Eliminar selectivamente rRNA con RNasa H",
+      "Unir barcodes celulares por split-and-pool",
+      "Añadir colas poliA artificiales y permitir oligo(dT)"
+    ],
+    "correcta": 3,
+    "explicacion": "Es una adaptación para capturar mRNA procariota."
+  },
+  {
+    "id": 17,
+    "enunciado": "EMBR-seq significa:",
+    "opciones": [
+      "Enrichment of mRNA by Blocked rRNA",
+      "Enzymatic Microbial Barcode RNA sequencing",
+      "Expanded Metagenomic Binning of Ribosomes",
+      "Eukaryotic mRNA Bead Recovery sequencing"
+    ],
+    "correcta": 0,
+    "explicacion": "Combina depleción/bloqueo para reducir rRNA."
+  },
+  {
+    "id": 18,
+    "enunciado": "Una dificultad de microSPLIT-seq es:",
+    "opciones": [
+      "La eficiencia idéntica en todas las especies bacterianas",
+      "La eficiencia distinta según especie bacteriana",
+      "La ausencia total de pared celular bacteriana",
+      "La captura exclusiva de mRNA con cola poliA natural"
+    ],
+    "correcta": 1,
+    "explicacion": "Permeabilización y depleción no funcionan igual en todas."
+  },
+  {
+    "id": 19,
+    "enunciado": "BacDrop comienza con:",
+    "opciones": [
+      "Barcoding combinatorial antes de permeabilizar",
+      "Selección por FACS como único paso inicial",
+      "Permeabilización celular y depleción de rRNA",
+      "Análisis dimensional t-SNE de células ya secuenciadas"
+    ],
+    "correcta": 2,
+    "explicacion": "Después se captura y etiqueta el RNA."
+  },
+  {
+    "id": 20,
+    "enunciado": "ProBac-seq usa:",
+    "opciones": [
+      "Cebadores aleatorios universales sin diseño previo",
+      "Poliadenilación artificial seguida de oligo(dT)",
+      "Depleción general de rRNA por RNasa H",
+      "Sondas diseñadas para capturar mRNA de genomas bacterianos concretos"
+    ],
+    "correcta": 3,
+    "explicacion": "Depende de conocer las especies objetivo."
+  },
+  {
+    "id": 21,
+    "enunciado": "smRandom-seq se orienta a:",
+    "opciones": [
+      "Captura de transcriptomas bacterianos con cebadores aleatorios optimizados",
+      "Captura por sondas específicas de un genoma conocido",
+      "Adición de colas poliA artificiales para oligo(dT)",
+      "Barcoding split-and-pool como rasgo principal"
+    ],
+    "correcta": 0,
+    "explicacion": "Busca superar la ausencia de poliA."
+  },
+  {
+    "id": 22,
+    "enunciado": "Un problema común de todos estos métodos es:",
+    "opciones": [
+      "Eliminar todo el rRNA sin perder ningún mRNA",
+      "Equilibrar eliminación de rRNA con conservación de mRNA",
+      "Capturar mRNA bacteriano exactamente como mRNA eucariota",
+      "Evitar cualquier sesgo por especie bacteriana"
+    ],
+    "correcta": 1,
+    "explicacion": "Demasiada depleción o mala captura puede sesgar el transcriptoma."
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Un cladograma muestra principalmente:",
+    "opciones": [
+      "El orden relativo de ramificacion",
+      "La cantidad exacta de sustituciones por rama",
+      "El tiempo absoluto de divergencia",
+      "El soporte estadistico de cada nodo como magnitud principal"
+    ],
+    "correcta": 0,
+    "explicacion": "Un cladograma representa relaciones de ramificacion sin interpretar longitudes como cambio o tiempo."
+  },
+  {
+    "id": 2,
+    "enunciado": "Un arbol ultrametrico se caracteriza porque:",
+    "opciones": [
+      "No tiene raiz",
+      "Todas las puntas estan a la misma distancia de la raiz",
+      "No puede tener longitudes de rama",
+      "Solo se obtiene por parsimonia"
+    ],
+    "correcta": 1,
+    "explicacion": "La ultrametricidad es esperada bajo reloj molecular con puntas contemporaneas."
+  },
+  {
+    "id": 3,
+    "enunciado": "El outgroup se usa para:",
+    "opciones": [
+      "Aumentar artificialmente el soporte de todos los clados internos",
+      "Enraizar el arbol y orientar cambios",
+      "Definir automaticamente las longitudes de rama del ingroup",
+      "Convertir un arbol no enraizado en una red reticulada"
+    ],
+    "correcta": 1,
+    "explicacion": "Un grupo externo cercano pero fuera del grupo de interes ayuda a ubicar la raiz."
+  },
+  {
+    "id": 4,
+    "enunciado": "El formato Newick representa arboles mediante:",
+    "opciones": [
+      "Una matriz cuadrada de distancias separadas por tabuladores",
+      "Parentesis, comas, etiquetas y longitudes opcionales",
+      "Una lista de clados con soporte sin parentesis",
+      "Coordenadas cartesianas de nodos en una figura"
+    ],
+    "correcta": 1,
+    "explicacion": "Newick es un formato textual compacto para topologias y longitudes de rama."
+  },
+  {
+    "id": 5,
+    "enunciado": "UPGMA es problematico si:",
+    "opciones": [
+      "Todos los linajes evolucionan al mismo ritmo",
+      "Las tasas evolutivas son desiguales entre linajes",
+      "El arbol es ultrametrico",
+      "Las distancias son exactamente aditivas"
+    ],
+    "correcta": 1,
+    "explicacion": "UPGMA asume reloj molecular estricto; tasas desiguales pueden dar topologias incorrectas."
+  },
+  {
+    "id": 6,
+    "enunciado": "Neighbor Joining se diferencia de UPGMA en que:",
+    "opciones": [
+      "No usa distancias",
+      "No impone ultrametricidad estricta",
+      "Exige que todas las distancias raiz-punta sean iguales",
+      "Requiere un outgroup para iniciar el algoritmo"
+    ],
+    "correcta": 1,
+    "explicacion": "NJ es un metodo de distancias que no requiere que todas las puntas esten a igual distancia de la raiz."
+  },
+  {
+    "id": 7,
+    "enunciado": "La maxima parsimonia elige el arbol que:",
+    "opciones": [
+      "Maximiza la verosimilitud bajo un modelo explicito",
+      "Requiere el menor numero de cambios",
+      "Tiene siempre ramas iguales",
+      "Requiere el mayor numero de cambios informativos"
+    ],
+    "correcta": 1,
+    "explicacion": "Parsimonia minimiza cambios, pero puede fallar con homoplasia y atraccion de ramas largas."
+  },
+  {
+    "id": 8,
+    "enunciado": "El algoritmo de poda de Felsenstein sirve para:",
+    "opciones": [
+      "Calcular eficientemente la verosimilitud de un arbol",
+      "Eliminar ramas terminales para simplificar la topologia antes del analisis",
+      "Contar pasos minimos sin usar probabilidades de sustitucion",
+      "Remuestrear columnas para obtener valores bootstrap"
+    ],
+    "correcta": 0,
+    "explicacion": "Calcula probabilidades condicionales desde las puntas hacia la raiz sumando estados ancestrales posibles.",
+    "imagen": "../assets/tema3/tema3_felsenstein_pruning.svg",
+    "imagenAlt": "Árbol donde las probabilidades condicionales se calculan desde las puntas hacia la raíz."
+  },
+  {
+    "id": 9,
+    "enunciado": "El bootstrap filogenetico evalua:",
+    "opciones": [
+      "La estabilidad de clados ante remuestreo de sitios",
+      "La probabilidad posterior exacta de un clado",
+      "La longitud absoluta de cada rama en anios",
+      "La robustez de cada sitio individual como caracter fijo"
+    ],
+    "correcta": 0,
+    "explicacion": "Se remuestrean columnas del alineamiento y se observa cuantas veces aparece cada clado."
+  },
+  {
+    "id": 10,
+    "enunciado": "Particionar un alineamiento puede ser util porque:",
+    "opciones": [
+      "Todos los genes evolucionan necesariamente igual",
+      "Diferentes genes o posiciones de codon pueden requerir modelos distintos",
+      "Obliga a todos los bloques a compartir la misma matriz Q",
+      "Hace que todas las posiciones de codon tengan la misma tasa"
+    ],
+    "correcta": 1,
+    "explicacion": "Las particiones permiten modelar heterogeneidad entre genes, codones o regiones."
+  }
+]

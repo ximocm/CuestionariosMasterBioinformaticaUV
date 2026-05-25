@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La p-distance mide:",
+    "opciones": [
+      "El numero esperado de sustituciones corregidas por sitio",
+      "La proporcion observada de sitios diferentes entre dos secuencias",
+      "La proporcion de sitios identicos entre dos secuencias",
+      "La longitud de la ruta entre dos puntas en un arbol"
+    ],
+    "correcta": 1,
+    "explicacion": "La p-distance es una distancia observada sin corregir por sustituciones multiples."
+  },
+  {
+    "id": 2,
+    "enunciado": "Cuando la divergencia aumenta, la p-distance suele:",
+    "opciones": [
+      "Sobreestimar fuertemente las sustituciones reales",
+      "Subestimar las sustituciones reales por saturacion",
+      "Mantenerse lineal aunque haya cambios multiples por sitio",
+      "Separar automaticamente transiciones y transversiones por tasa"
+    ],
+    "correcta": 1,
+    "explicacion": "Cambios multiples, convergencias y reversiones ocultan sustituciones reales."
+  },
+  {
+    "id": 3,
+    "enunciado": "El modelo JC69 asume que:",
+    "opciones": [
+      "Las bases tienen frecuencias iguales y todos los cambios comparten tasa",
+      "Las transiciones son siempre imposibles",
+      "Las bases pueden tener frecuencias desiguales con seis tasas relativas",
+      "Las transiciones tienen una tasa distinta a las transversiones"
+    ],
+    "correcta": 0,
+    "explicacion": "Jukes-Cantor es el modelo de nucleotidos mas simple: frecuencias iguales y una tasa comun."
+  },
+  {
+    "id": 4,
+    "enunciado": "Kimura 2 parametros mejora JC69 porque distingue:",
+    "opciones": [
+      "Sustituciones en sitios invariantes y variables",
+      "Transiciones y transversiones",
+      "Frecuencias A, C, G y T distintas",
+      "Seis tasas reversibles diferentes como GTR"
+    ],
+    "correcta": 1,
+    "explicacion": "K2P permite tasas distintas para transiciones y transversiones."
+  },
+  {
+    "id": 5,
+    "enunciado": "GTR se caracteriza por:",
+    "opciones": [
+      "Usar una unica tasa para todos los cambios",
+      "Ser un modelo general reversible con seis tasas relativas y frecuencias base",
+      "No permitir frecuencias de bases desiguales",
+      "Agrupar todas las transversiones en una sola tasa como K2P"
+    ],
+    "correcta": 1,
+    "explicacion": "GTR es el modelo reversible general habitual para nucleotidos."
+  },
+  {
+    "id": 6,
+    "enunciado": "En una cadena de Markov de sustitucion, la matriz Q representa:",
+    "opciones": [
+      "Las tasas instantaneas de cambio entre estados",
+      "Las probabilidades de cambio acumuladas tras un tiempo fijo",
+      "Las frecuencias observadas de patrones en el alineamiento",
+      "Una matriz de puntuaciones para alinear aminoacidos"
+    ],
+    "correcta": 0,
+    "explicacion": "Q contiene las tasas instantaneas; P(t) se obtiene a partir de Q para un tiempo o rama."
+  },
+  {
+    "id": 7,
+    "enunciado": "El AIC se calcula conceptualmente como:",
+    "opciones": [
+      "lnL menos una penalizacion por parametros",
+      "-2 lnL sin penalizacion por complejidad",
+      "-2 lnL mas una penalizacion por parametros",
+      "La diferencia entre dos lnL dividida por el numero de sitios"
+    ],
+    "correcta": 2,
+    "explicacion": "AIC = -2 lnL + 2k; busca equilibrio entre ajuste y complejidad."
+  },
+  {
+    "id": 8,
+    "enunciado": "Un alfa pequeno en una distribucion gamma de tasas entre sitios indica:",
+    "opciones": [
+      "Tasas muy parecidas entre todos los sitios",
+      "Mucha heterogeneidad entre sitios",
+      "Ausencia completa de sustituciones",
+      "Que las tasas de sitios siguen una distribucion uniforme"
+    ],
+    "correcta": 1,
+    "explicacion": "Alfa pequeno implica muchos sitios lentos y pocos sitios muy rapidos."
+  },
+  {
+    "id": 9,
+    "enunciado": "Una diferencia importante entre PAM y BLOSUM es que:",
+    "opciones": [
+      "PAM se interpreta como serie evolutiva y BLOSUM se deriva de bloques conservados",
+      "PAM se deriva de bloques conservados y BLOSUM de mutaciones aceptadas",
+      "BLOSUM se construye proyectando PAM a mayores distancias",
+      "PAM y BLOSUM usan solo identidades perfectas sin sustituciones"
+    ],
+    "correcta": 0,
+    "explicacion": "PAM modela cambios aceptados acumulativos; BLOSUM se basa en bloques conservados agrupados por identidad."
+  },
+  {
+    "id": 10,
+    "enunciado": "La coevolucion entre sitios viola sobre todo el supuesto de:",
+    "opciones": [
+      "Independencia entre posiciones del alineamiento",
+      "Homogeneidad de frecuencias base entre taxones",
+      "Reversibilidad del proceso de sustitucion",
+      "Una misma topologia de arbol para todos los sitios"
+    ],
+    "correcta": 0,
+    "explicacion": "Muchos modelos simples tratan los sitios como independientes, pero estructura y funcion pueden acoplarlos."
+  }
+]

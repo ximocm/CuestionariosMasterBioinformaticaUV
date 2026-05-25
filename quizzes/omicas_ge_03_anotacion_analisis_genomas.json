@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "enunciado": "La anotación estructural busca:",
+    "opciones": [
+      "Localizar genes y otros elementos en la secuencia",
+      "Asignar funciones a genes ya localizados",
+      "Estimar si una proteína participa en una ruta metabólica",
+      "Comparar términos funcionales entre familias génicas"
+    ],
+    "correcta": 0,
+    "explicacion": "Define coordenadas de regiones codificantes, RNAs y elementos funcionales."
+  },
+  {
+    "id": 2,
+    "enunciado": "La anotación funcional busca:",
+    "opciones": [
+      "Delimitar intrones y exones sin interpretar productos",
+      "Asignar posibles funciones a genes o proteínas",
+      "Asignar sólo coordenadas genómicas sin proponer función",
+      "Contar genes predichos sin inferir sus productos"
+    ],
+    "correcta": 1,
+    "explicacion": "Usa homología, dominios, motivos y bases de datos."
+  },
+  {
+    "id": 3,
+    "enunciado": "Una ORF es:",
+    "opciones": [
+      "Una región reguladora que siempre se transcribe pero no se traduce",
+      "Un dominio proteico conservado de función experimental conocida",
+      "Un marco abierto de lectura con potencial codificante",
+      "Un vocabulario controlado para describir funciones génicas"
+    ],
+    "correcta": 2,
+    "explicacion": "Es una pista básica para detectar genes codificantes."
+  },
+  {
+    "id": 4,
+    "enunciado": "En procariotas, la predicción de genes suele ser más sencilla porque:",
+    "opciones": [
+      "Los genes tienen muchos exones pequeños separados por intrones largos",
+      "La mayoría de genes se expresan sólo tras splicing alternativo",
+      "Los cromosomas procariotas carecen de regiones codificantes",
+      "Los genes son compactos y apenas tienen intrones"
+    ],
+    "correcta": 3,
+    "explicacion": "La organización procariota facilita localizar regiones codificantes."
+  },
+  {
+    "id": 5,
+    "enunciado": "En eucariotas la anotación estructural es difícil porque:",
+    "opciones": [
+      "Los genes están fragmentados en exones e intrones",
+      "Todos los genes eucariotas son continuos y sin regiones reguladoras",
+      "No existen señales de splicing que puedan confundirse",
+      "Los genomas eucariotas carecen de DNA repetitivo"
+    ],
+    "correcta": 0,
+    "explicacion": "Los exones pueden ser cortos y las regiones intergénicas extensas."
+  },
+  {
+    "id": 6,
+    "enunciado": "La predicción de genes de RNA busca:",
+    "opciones": [
+      "Traducir todos los ORFs a proteínas hipotéticas",
+      "Identificar genes que producen RNAs no traducidos",
+      "Detectar sólo dominios en proteínas ya anotadas",
+      "Buscar únicamente genes codificantes de proteínas"
+    ],
+    "correcta": 1,
+    "explicacion": "Incluye tRNA, rRNA y otros RNAs funcionales."
+  },
+  {
+    "id": 7,
+    "enunciado": "La composición de bases puede ayudar porque:",
+    "opciones": [
+      "Toda región codificante tiene exactamente el mismo porcentaje GC",
+      "Los errores de secuenciación eliminan cualquier señal composicional",
+      "Genes y regiones funcionales pueden tener patrones composicionales característicos",
+      "Los intrones siempre contienen sólo una de las cuatro bases"
+    ],
+    "correcta": 2,
+    "explicacion": "Es una pista estadística usada por predictores."
+  },
+  {
+    "id": 8,
+    "enunciado": "La homología ayuda a anotar porque:",
+    "opciones": [
+      "Dos secuencias parecidas siempre pertenecen al mismo individuo",
+      "Elimina la necesidad de revisar manualmente cualquier predicción",
+      "Sólo se aplica a regiones sin genes ni proteínas",
+      "Genes similares pueden conservar función entre organismos"
+    ],
+    "correcta": 3,
+    "explicacion": "La similitud de secuencia permite transferir hipótesis funcionales."
+  },
+  {
+    "id": 9,
+    "enunciado": "Un dominio proteico conservado indica:",
+    "opciones": [
+      "Una región con estructura o función potencialmente conservada",
+      "Un intrón largo que nunca se traduce",
+      "Una región sin similitud detectable con otras proteínas",
+      "Una señal que sólo marca coordenadas sin información funcional"
+    ],
+    "correcta": 0,
+    "explicacion": "Bases de datos de dominios ayudan a refinar anotaciones."
+  },
+  {
+    "id": 10,
+    "enunciado": "La anotación automática debe revisarse porque:",
+    "opciones": [
+      "Nunca produce predicciones iniciales de genes",
+      "Puede propagar errores o asignaciones demasiado generales",
+      "Siempre identifica experimentalmente la función exacta",
+      "Sólo se aplica a genomas humanos ya terminados"
+    ],
+    "correcta": 1,
+    "explicacion": "El PDF menciona la necesidad de control manual y refinamiento."
+  },
+  {
+    "id": 11,
+    "enunciado": "El refinamiento de anotación funcional implica:",
+    "opciones": [
+      "Eliminar genes sin homólogos aunque tengan evidencia de expresión",
+      "Usar únicamente la longitud del cromosoma para asignar función",
+      "Mejorar asignaciones con nueva evidencia y herramientas complementarias",
+      "Sustituir nombres de genes por coordenadas sin interpretación"
+    ],
+    "correcta": 2,
+    "explicacion": "La primera anotación no suele ser definitiva."
+  },
+  {
+    "id": 12,
+    "enunciado": "GO se utiliza para:",
+    "opciones": [
+      "Delimitar exones e intrones en la secuencia genómica",
+      "Agrupar genes sólo por similitud de longitud",
+      "Nombrar genes sin usar categorías funcionales controladas",
+      "Describir funciones moleculares, procesos biológicos y componentes celulares"
+    ],
+    "correcta": 3,
+    "explicacion": "Gene Ontology permite vocabulario controlado."
+  },
+  {
+    "id": 13,
+    "enunciado": "KEGG se asocia principalmente con:",
+    "opciones": [
+      "Rutas metabólicas y redes funcionales",
+      "Sólo coordenadas de intrones y exones",
+      "Únicamente nombres de genes sin contexto de rutas",
+      "Sólo dominios aislados sin relación con procesos celulares"
+    ],
+    "correcta": 0,
+    "explicacion": "Ayuda a interpretar genes en contexto de procesos."
+  },
+  {
+    "id": 14,
+    "enunciado": "El depósito de secuencias en bases de datos permite:",
+    "opciones": [
+      "Impedir que otros grupos reutilicen los datos",
+      "Compartir datos y facilitar reutilización por la comunidad",
+      "Eliminar la necesidad de describir métodos de secuenciación",
+      "Convertir automáticamente cualquier secuencia en función validada"
+    ],
+    "correcta": 1,
+    "explicacion": "Las bases públicas son centrales en genómica."
+  },
+  {
+    "id": 15,
+    "enunciado": "La cartografía genómica clásica se apoyaba en:",
+    "opciones": [
+      "Lectura directa de cromosomas completos sin fragmentación",
+      "Listas de genes anotados sin posición física",
+      "Mapas genéticos y físicos antes de la secuenciación completa",
+      "Mapas de variantes sin ordenar clones ni regiones"
+    ],
+    "correcta": 2,
+    "explicacion": "Servía para ordenar clones y regiones."
+  },
+  {
+    "id": 16,
+    "enunciado": "Los BACs son útiles porque:",
+    "opciones": [
+      "Sólo almacenan fragmentos de pocos nucleótidos",
+      "Transportan únicamente RNA expresado en una condición",
+      "Sirven sólo para asignar funciones, no para clonar DNA",
+      "Pueden portar fragmentos grandes de DNA"
+    ],
+    "correcta": 3,
+    "explicacion": "Se usaron en estrategias jerárquicas de secuenciación."
+  },
+  {
+    "id": 17,
+    "enunciado": "Los YACs se emplearon para:",
+    "opciones": [
+      "Clonar fragmentos muy grandes en levadura",
+      "Secuenciar directamente moléculas individuales sin clonarlas",
+      "Transportar sólo insertos pequeños como plásmidos bacterianos",
+      "Generar mapas físicos sin usar fragmentos clonados"
+    ],
+    "correcta": 0,
+    "explicacion": "Formaban parte de mapas físicos clásicos."
+  },
+  {
+    "id": 18,
+    "enunciado": "Las STCs son:",
+    "opciones": [
+      "Secuencias internas aleatorias de un clon completo",
+      "Secuencias de extremos de clones que actúan como conectores etiquetados",
+      "Clones completos sin información de extremos",
+      "Marcadores de posición sin relación con clones"
+    ],
+    "correcta": 1,
+    "explicacion": "Ayudan a ubicar y relacionar clones."
+  },
+  {
+    "id": 19,
+    "enunciado": "Un proyecto genoma se considera más acabado cuando:",
+    "opciones": [
+      "Tiene muchas lecturas crudas aunque no estén ensambladas",
+      "Presenta numerosos huecos sin estimar entre contigs",
+      "Presenta alta continuidad, baja tasa de error y anotación fiable",
+      "Carece de cualquier revisión de sus genes predichos"
+    ],
+    "correcta": 2,
+    "explicacion": "No basta con tener muchas lecturas sin ensamblar."
+  },
+  {
+    "id": 20,
+    "enunciado": "La cobertura de anotación funcional puede ser limitada porque:",
+    "opciones": [
+      "Todos los genes tienen función experimental conocida",
+      "La homología siempre distingue funciones específicas sin error",
+      "GO y KEGG cubren automáticamente cualquier proteína nueva",
+      "Muchos genes predichos no tienen homólogos caracterizados"
+    ],
+    "correcta": 3,
+    "explicacion": "La función experimental conocida no cubre todas las proteínas."
+  },
+  {
+    "id": 21,
+    "enunciado": "La comparación con transcriptómica mejora anotación eucariota porque:",
+    "opciones": [
+      "Ayuda a confirmar exones, transcritos y sitios de splicing",
+      "Sustituye por completo la necesidad de secuencia genómica",
+      "Convierte intrones en proteínas con función conocida",
+      "Elimina todas las regiones repetidas del genoma"
+    ],
+    "correcta": 0,
+    "explicacion": "El RNA-Seq aporta evidencia directa de expresión."
+  },
+  {
+    "id": 22,
+    "enunciado": "Una anotación mal hecha puede afectar a:",
+    "opciones": [
+      "Sólo a la etiqueta del gen sin cambiar análisis posteriores",
+      "Identificación de genes, interpretación funcional y análisis comparativos",
+      "Sólo a genes no codificantes, nunca a proteínas",
+      "Únicamente al almacenamiento del archivo, no a conclusiones"
+    ],
+    "correcta": 1,
+    "explicacion": "Los errores iniciales se trasladan a estudios posteriores."
+  }
+]
