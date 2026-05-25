@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
+  <title id="title">Genoteca stranded</title>
+  <desc id="desc">Comparacion entre una genoteca stranded, que conserva la orientacion de la transcripcion, y una unstranded, que mezcla lecturas de ambas hebras.</desc>
+  <rect width="760" height="390" fill="#fffdf8"/>
+  <text x="36" y="44" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#202124">Genoteca stranded</text>
+  <text x="36" y="76" font-family="Inter, Arial, sans-serif" font-size="15" fill="#656b73">La informacion de hebra permite distinguir transcritos solapados en sentidos opuestos.</text>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="68" y="126" font-size="18" font-weight="700" fill="#0a5f59">stranded</text>
+    <text x="448" y="126" font-size="18" font-weight="700" fill="#842029">unstranded</text>
+
+    <g transform="translate(60 150)">
+      <rect x="0" y="0" width="300" height="168" rx="8" fill="#ffffff" stroke="#d9d3c8"/>
+      <line x1="28" y1="66" x2="268" y2="66" stroke="#202124" stroke-width="2"/>
+      <path d="M64 48 H196" stroke="#0e766e" stroke-width="14" stroke-linecap="round"/>
+      <path d="M196 48 L226 48" stroke="#0e766e" stroke-width="4" marker-end="url(#arrow-green)"/>
+      <path d="M238 94 H106" stroke="#b42318" stroke-width="14" stroke-linecap="round"/>
+      <path d="M106 94 L76 94" stroke="#b42318" stroke-width="4" marker-end="url(#arrow-red)"/>
+      <text x="64" y="34" font-size="14" fill="#0a5f59">gen A +</text>
+      <text x="208" y="116" font-size="14" fill="#842029">gen B -</text>
+      <rect x="54" y="132" width="86" height="18" fill="#eaf6ee" stroke="#0e766e"/>
+      <rect x="160" y="132" width="86" height="18" fill="#fff0ef" stroke="#b42318"/>
+      <text x="148" y="156" text-anchor="middle" font-size="13" fill="#202124">lecturas con sentido</text>
+    </g>
+
+    <g transform="translate(440 150)">
+      <rect x="0" y="0" width="260" height="168" rx="8" fill="#ffffff" stroke="#d9d3c8"/>
+      <line x1="24" y1="66" x2="236" y2="66" stroke="#202124" stroke-width="2"/>
+      <path d="M54 48 H186" stroke="#0e766e" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+      <path d="M206 94 H74" stroke="#b42318" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+      <rect x="54" y="132" width="154" height="18" fill="#f4f1ea" stroke="#656b73"/>
+      <text x="131" y="156" text-anchor="middle" font-size="13" fill="#202124">senal mezclada</text>
+      <text x="58" y="34" font-size="14" fill="#656b73">no se sabe la hebra</text>
+    </g>
+
+    <g transform="translate(84 342)" fill="#202124" font-size="15">
+      <text x="0" y="0">Correcta: conserva la orientacion de la transcripcion.</text>
+    </g>
+  </g>
+
+  <defs>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#0e766e"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#b42318"/>
+    </marker>
+  </defs>
+</svg>

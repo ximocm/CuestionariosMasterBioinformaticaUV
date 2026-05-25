@@ -286,5 +286,33 @@
     ],
     "correcta": 3,
     "explicacion": "Permite búsquedas más informativas que sólo masas."
+  },
+  {
+    "id": 25,
+    "enunciado": "En un experimento de LC-MS/MS hemos identificado 4 péptidos que pueden asignarse a dos proteínas según el esquema de la derecha. Por tanto:",
+    "opciones": [
+      "Sólo se puede identificar con certeza la proteína A.",
+      "Sólo se puede identificar con certeza la proteína B.",
+      "Se pueden identificar con certeza las dos proteínas.",
+      "No se puede identificar con certeza ninguna de las proteínas."
+    ],
+    "correcta": 2,
+    "explicacion": "En esta variante hay péptidos exclusivos para ambas proteínas, por lo que ambas se pueden identificar con certeza.",
+    "imagen": "../assets/pdf-page-03-image-1.png",
+    "imagenAlt": "Esquema de péptidos asignados a proteínas A y B"
+  },
+  {
+    "id": 26,
+    "enunciado": "En el segundo esquema de péptidos asignados a proteínas A y B, por tanto:",
+    "opciones": [
+      "Sólo se puede identificar con certeza la proteína A.",
+      "Sólo se puede identificar con certeza la proteína B.",
+      "Se pueden identificar con certeza las dos proteínas.",
+      "No se puede identificar con certeza ninguna de las proteínas."
+    ],
+    "correcta": 0,
+    "explicacion": "En esta variante sólo aparece un péptido exclusivo de la proteína A; los demás también son compatibles con B.",
+    "imagen": "../assets/pdf-page-03-image-2.png",
+    "imagenAlt": "Esquema alternativo de péptidos asignados a proteínas A y B"
   }
 ]

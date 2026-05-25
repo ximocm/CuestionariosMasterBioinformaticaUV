@@ -129,7 +129,9 @@
       "La posición de inicio de todos los promotores"
     ],
     "correcta": 2,
-    "explicacion": "Ayuda a resolver genes solapantes en hebras opuestas."
+    "explicacion": "Ayuda a resolver genes solapantes en hebras opuestas.",
+    "imagen": "../assets/omicas_tr_04/genoteca_stranded.svg",
+    "imagenAlt": "Comparación entre genoteca stranded, que conserva la orientación de la transcripción, y unstranded, que mezcla lecturas de ambas hebras."
   },
   {
     "id": 12,

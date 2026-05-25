@@ -430,5 +430,33 @@
     ],
     "correcta": 3,
     "explicacion": "Estos pasos permiten estadística e interpretación biológica."
+  },
+  {
+    "id": 37,
+    "enunciado": "Hemos realizado un experimento de cuantificación SILAC para determinar el efecto de un fármaco. Para ello, hemos añadido el fármaco a células crecidas en un medio con Arg (R) marcada con 13C y 15N (en negrita y con asterisco). Hemos detectado la presencia de un péptido específico de cada una de las dos isoformas (A y B) de una proteína, como se indica en el espectro. ¿Qué conclusión, a partir del espectro, es verdadera?",
+    "opciones": [
+      "El fármaco duplica la abundancia de la isoforma A",
+      "El fármaco duplica la abundancia de la isoforma B",
+      "No podemos saber si se produce un cambio en la abundancia de las isoformas, porque son péptidos distintos",
+      "Las dos isoformas cambian de manera similar"
+    ],
+    "correcta": 0,
+    "explicacion": "En SILAC se comparan intensidades de pares ligero/pesado del mismo peptido; en el espectro, el cambio observado corresponde a la isoforma A.",
+    "imagen": "../assets/pdf-page-07-image-1.png",
+    "imagenAlt": "Espectro SILAC de dos isoformas"
+  },
+  {
+    "id": 38,
+    "enunciado": "Además, también podemos concluir que:",
+    "opciones": [
+      "La isoforma A es el doble de abundante que la isoforma B antes del tratamiento",
+      "La isoforma B es el doble de abundante que la isoforma A antes del tratamiento",
+      "Las dos isoformas son igual de abundantes antes del tratamiento",
+      "No podemos saber la abundancia relativa de las isoformas a partir del espectro"
+    ],
+    "correcta": 3,
+    "explicacion": "Como los peptidos de A y B son distintos, el espectro no permite comparar directamente la abundancia basal relativa de ambas isoformas.",
+    "imagen": "../assets/pdf-page-07-image-1.png",
+    "imagenAlt": "Espectro SILAC de dos isoformas"
   }
 ]

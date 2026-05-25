@@ -442,5 +442,131 @@
     ],
     "correcta": 0,
     "explicacion": "Permite deducir secuencia sin búsqueda directa en base de datos."
+  },
+  {
+    "id": 38,
+    "enunciado": "Los picos que se observan en el espectro de la derecha:",
+    "opciones": [
+      "Pertenecen a distintos iones",
+      "Pertenecen al mismo ion pero con distintas cargas",
+      "Pertenecen al mismo ion pero con distintos isótopos",
+      "Pertenecen al mismo ion pero con distinto número de protones"
+    ],
+    "correcta": 2,
+    "explicacion": "Los picos pertenecen al mismo ion y forman una envolvente isotopica por la presencia natural de isotopos.",
+    "imagen": "../assets/pdf-page-01-image-1.png",
+    "imagenAlt": "Espectro de masas para las preguntas 8 y 9"
+  },
+  {
+    "id": 39,
+    "enunciado": "La masa del peptido correspondiente al ion del pico de la izquierda, con m/z 334,34 y carga 3+, es:",
+    "opciones": [
+      "334.34 Da",
+      "668.60 Da",
+      "1003.02 Da",
+      "1000.02 Da"
+    ],
+    "correcta": 3,
+    "explicacion": "La masa neutra se estima a partir de m/z y carga; para una carga 3+ corresponde aproximadamente a 1000 Da.",
+    "imagen": "../assets/pdf-page-01-image-1.png",
+    "imagenAlt": "Espectro de masas para las preguntas 8 y 9"
+  },
+  {
+    "id": 40,
+    "enunciado": "¿Por qué hay varios picos en los espectros?",
+    "opciones": [
+      "Porque los compuestos contienen impurezas",
+      "Porque los compuestos contienen modificaciones",
+      "Porque los elementos de los compuestos contienen distintos isótopos",
+      "Porque cada compuesto se ioniza con varias cargas"
+    ],
+    "correcta": 2,
+    "explicacion": "Los elementos tienen isotopos naturales y generan varios picos para una misma molecula.",
+    "imagen": "../assets/pdf-page-05-image-1.png",
+    "imagenAlt": "Espectros de masas de los compuestos A y B"
+  },
+  {
+    "id": 41,
+    "enunciado": "¿Por qué la separación entre picos es distinta en los dos espectros?",
+    "opciones": [
+      "Porque el compuesto A tiene más contaminantes",
+      "Porque la carga de los 2 compuestos es distinta",
+      "Porque la masa de los dos compuestos es distinta",
+      "Porque cada compuesto tiene un patrón de picos específico"
+    ],
+    "correcta": 1,
+    "explicacion": "La separacion entre picos isotopicos en m/z depende de la carga: a mayor carga, menor separacion.",
+    "imagen": "../assets/pdf-page-05-image-1.png",
+    "imagenAlt": "Espectros de masas de los compuestos A y B"
+  },
+  {
+    "id": 42,
+    "enunciado": "Respecto a la masa de los compuestos A y B:",
+    "opciones": [
+      "La masa del compuesto A es aproximadamente el doble que la de B",
+      "La masa del compuesto A es aproximadamente la mitad que la de B",
+      "Los dos compuestos tienen la misma masa",
+      "Falta información para poder determinar la relación de masas"
+    ],
+    "correcta": 0,
+    "explicacion": "Al combinar la posicion y la carga de los picos se deduce que el compuesto A tiene aproximadamente el doble de masa que B.",
+    "imagen": "../assets/pdf-page-05-image-1.png",
+    "imagenAlt": "Espectros de masas de los compuestos A y B"
+  },
+  {
+    "id": 43,
+    "enunciado": "¿Cuál es el pico monoisotópico? Para péptidos es el de menor masa",
+    "opciones": [
+      "A",
+      "C",
+      "F",
+      "Ninguno de ellos"
+    ],
+    "correcta": 0,
+    "explicacion": "En peptidos, el pico monoisotopico corresponde al isotopologo de menor masa observable.",
+    "imagen": "../assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 44,
+    "enunciado": "¿Qué pico corresponde con la masa promedio?",
+    "opciones": [
+      "A",
+      "B",
+      "C",
+      "Ninguno de ellos es un cálculo ponderado"
+    ],
+    "correcta": 3,
+    "explicacion": "La masa promedio es un calculo ponderado por abundancias isotopicas, no necesariamente coincide con un pico concreto.",
+    "imagen": "../assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 45,
+    "enunciado": "¿Cuál es la carga del péptido?",
+    "opciones": [
+      "1 si la resta m/z fuera 1",
+      "2 si la resta m/z fuera 0,5",
+      "3 la resta m/z da 0,33",
+      "No puede determinarse"
+    ],
+    "correcta": 2,
+    "explicacion": "La separacion isotopica de aproximadamente 0,33 m/z indica una carga 3+.",
+    "imagen": "../assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 46,
+    "enunciado": "¿Cuál es la masa del péptido?",
+    "opciones": [
+      "1167.67",
+      "3500.01",
+      "3503.01",
+      "No puede determinarse"
+    ],
+    "correcta": 1,
+    "explicacion": "Con carga 3+, la masa del peptido se obtiene multiplicando el m/z corregido por la carga, dando aproximadamente 3500 Da.",
+    "imagen": "../assets/pdf-page-09-image-1.png",
+    "imagenAlt": "Distribución isotópica de un péptido"
   }
 ]
