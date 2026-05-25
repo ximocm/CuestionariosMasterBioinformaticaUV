@@ -93,7 +93,7 @@ async function discoverQuizzes() {
 
 async function discoverQuizzesFromManifest() {
   const manifestUrl = new URL("manifest.json", new URL(quizzesDirectory, window.location.href));
-  const response = await fetch(manifestUrl.pathname, { cache: "no-store" });
+  const response = await fetch(manifestUrl.href, { cache: "no-store" });
 
   if (!response.ok) {
     return null;
@@ -125,7 +125,7 @@ async function discoverQuizzesFromManifest() {
         subject: display.subject,
         subjectOrder: display.subjectOrder,
         sortKey: display.sortKey,
-        path: new URL(href, new URL(quizzesDirectory, window.location.href)).pathname,
+        path: new URL(href, new URL(quizzesDirectory, window.location.href)).href,
       };
     })
     .filter(Boolean)
@@ -153,7 +153,7 @@ async function discoverQuizzesFromDirectory() {
         subject: display.subject,
         subjectOrder: display.subjectOrder,
         sortKey: display.sortKey,
-        path: new URL(href, new URL(quizzesDirectory, window.location.href)).pathname,
+        path: new URL(href, new URL(quizzesDirectory, window.location.href)).href,
       };
     });
 
@@ -353,7 +353,7 @@ function resolveQuizAsset(path, sourcePath) {
     return path;
   }
 
-  return new URL(path, new URL(sourcePath, window.location.href)).pathname;
+  return new URL(path, new URL(sourcePath, window.location.href)).href;
 }
 
 function renderQuestion() {
