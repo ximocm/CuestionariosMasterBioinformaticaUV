@@ -120,5 +120,29 @@
     ],
     "correcta": 0,
     "explicacion": "HKA detecta loci cuyo cociente polimorfismo/divergencia se desvía de lo esperado bajo neutralidad."
+  },
+  {
+    "id": 11,
+    "enunciado": "La seleccion negativa se llama asi porque:",
+    "opciones": [
+      "Actua contra una variante genetica y reduce su frecuencia",
+      "Siempre perjudica a la especie completa",
+      "Favorece mutaciones beneficiosas hasta fijarlas",
+      "Impide que aparezcan mutaciones nuevas"
+    ],
+    "correcta": 0,
+    "explicacion": "Negativa no significa mala para la especie; significa que la seleccion actua en contra de una variante, normalmente deleterea."
+  },
+  {
+    "id": 12,
+    "enunciado": "La diferencia clave entre seleccion positiva y purificadora es que:",
+    "opciones": [
+      "La positiva favorece variantes beneficiosas y la purificadora elimina variantes perjudiciales",
+      "La positiva elimina variantes perjudiciales y la purificadora favorece variantes beneficiosas",
+      "Ambas aumentan siempre la frecuencia de mutaciones deletereas",
+      "Ambas actuan solo sobre variantes completamente neutras"
+    ],
+    "correcta": 0,
+    "explicacion": "La seleccion positiva premia variantes que aumentan fitness; la purificadora purga cambios que reducen funcion o aptitud."
   }
 ]

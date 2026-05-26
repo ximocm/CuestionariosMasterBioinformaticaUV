@@ -9,19 +9,19 @@
       "Exclusivamente la expresión de un gen bajo una condición"
     ],
     "correcta": 0,
-    "explicacion": "La genómica aborda la información hereditaria como un conjunto completo."
+    "explicacion": "La genómica estudia genomas completos: su contenido, organización, función y evolución."
   },
   {
     "id": 2,
     "enunciado": "La principal diferencia entre genética clásica y genómica es que la genómica:",
     "opciones": [
       "Se limita a cruzamientos y genealogías familiares",
-      "Estudia la información hereditaria de forma integral",
+      "Estudia la composición, estructura y función del genoma de forma integral",
       "Analiza sólo un locus responsable de un fenotipo",
       "Ignora la organización global del material hereditario"
     ],
     "correcta": 1,
-    "explicacion": "La genética clásica tiende a aislar problemas; la genómica analiza sistemas completos."
+    "explicacion": "La genética clásica suele centrarse en genes o rasgos concretos; la genómica analiza genomas completos, incluyendo composición, estructura y función."
   },
   {
     "id": 3,
