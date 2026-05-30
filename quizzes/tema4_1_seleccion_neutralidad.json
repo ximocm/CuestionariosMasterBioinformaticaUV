@@ -4,9 +4,9 @@
     "enunciado": "La seleccion positiva actua cuando:",
     "opciones": [
       "Una variante ventajosa aumenta de frecuencia",
-      "Una variante beneficiosa disminuye por tener mayor fitness",
-      "Una variante desventajosa aumenta solo por deriva sin ventaja",
-      "Todas las variantes tienen exactamente la misma aptitud"
+      "Una variante beneficiosa queda sistematicamente por debajo de neutralidad",
+      "Una variante desventajosa aumenta sin estar ligada a otra ventajosa",
+      "Las variantes muestran aptitudes equivalentes en el ambiente"
     ],
     "correcta": 0,
     "explicacion": "La seleccion positiva favorece variantes que aumentan la aptitud."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "La seleccion purificadora tiende a:",
     "opciones": [
-      "Mantener variantes deletereas a frecuencia intermedia",
+      "Mantener variantes deletereas cuando ya son frecuentes",
       "Eliminar variantes perjudiciales",
-      "Aumentar obligatoriamente dN/dS por encima de 1",
-      "Impedir toda mutacion"
+      "Elevar dN/dS al favorecer cambios aminoacidicos",
+      "Reducir la aparicion de mutaciones nuevas en la poblacion"
     ],
     "correcta": 1,
     "explicacion": "La seleccion purificadora conserva funcion eliminando cambios deletereos."
@@ -28,9 +28,9 @@
     "enunciado": "La diversidad nucleotidica pi representa:",
     "opciones": [
       "La probabilidad de que dos secuencias al azar difieran en una posicion",
-      "El numero total de sitios segregantes sin considerar frecuencias",
+      "El numero de sitios segregantes normalizado por tamano muestral",
       "La divergencia corregida entre especies bajo JC69",
-      "La frecuencia del alelo mayor en una posicion"
+      "La frecuencia media del alelo mayor por sitio variable"
     ],
     "correcta": 0,
     "explicacion": "pi es el promedio de diferencias por sitio entre pares de secuencias."
@@ -41,7 +41,7 @@
     "opciones": [
       "El numero de sitios segregantes",
       "El promedio de diferencias pareadas entre secuencias",
-      "La frecuencia de cada alelo derivado en todos los sitios",
+      "La media de diferencias pareadas ponderada por frecuencias alelicas",
       "La proporcion de haplotipos identicos en la muestra"
     ],
     "correcta": 0,
@@ -66,8 +66,8 @@
     "enunciado": "Un Tajima D negativo suele indicar:",
     "opciones": [
       "Exceso de variantes raras",
-      "Exceso de variantes intermedias",
-      "Ausencia total de polimorfismo",
+      "Exceso de variantes a frecuencia intermedia",
+      "Perdida de sitios segregantes en toda la muestra",
       "Un valor de pi mayor que theta_W"
     ],
     "correcta": 0,
@@ -103,8 +103,8 @@
     "opciones": [
       "Reduccion de diversidad y aumento de desequilibrio de ligamiento",
       "Aumento uniforme de diversidad en todo el genoma",
-      "Eliminacion de todos los haplotipos largos",
-      "Solo variantes a frecuencia exactamente 0.5"
+      "Fragmentacion inmediata de los haplotipos ligados",
+      "Enriquecimiento de variantes exactamente intermedias"
     ],
     "correcta": 0,
     "explicacion": "La mutacion beneficiosa arrastra variantes ligadas, reduciendo variacion local."
@@ -126,9 +126,9 @@
     "enunciado": "La seleccion negativa se llama asi porque:",
     "opciones": [
       "Actua contra una variante genetica y reduce su frecuencia",
-      "Siempre perjudica a la especie completa",
+      "Describe un efecto negativo sobre la aptitud media de la especie",
       "Favorece mutaciones beneficiosas hasta fijarlas",
-      "Impide que aparezcan mutaciones nuevas"
+      "Reduce la tasa mutacional antes de que aparezcan variantes"
     ],
     "correcta": 0,
     "explicacion": "Negativa no significa mala para la especie; significa que la seleccion actua en contra de una variante, normalmente deleterea."
@@ -139,8 +139,8 @@
     "opciones": [
       "La positiva favorece variantes beneficiosas y la purificadora elimina variantes perjudiciales",
       "La positiva elimina variantes perjudiciales y la purificadora favorece variantes beneficiosas",
-      "Ambas aumentan siempre la frecuencia de mutaciones deletereas",
-      "Ambas actuan solo sobre variantes completamente neutras"
+      "Ambas aumentan la frecuencia de mutaciones deletereas bajo deriva",
+      "Ambas actuan principalmente sobre variantes neutrales"
     ],
     "correcta": 0,
     "explicacion": "La seleccion positiva premia variantes que aumentan fitness; la purificadora purga cambios que reducen funcion o aptitud."

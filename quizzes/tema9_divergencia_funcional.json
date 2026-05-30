@@ -4,9 +4,9 @@
     "enunciado": "La divergencia funcional describe:",
     "opciones": [
       "La adquisicion de diferencias funcionales entre genes o proteinas homologas",
-      "La conservacion estricta de la misma funcion en todos los homologos",
-      "La acumulacion de diferencias neutrales sin impacto funcional",
-      "La separacion de genes no homologos por ausencia de ancestro comun"
+      "Mantenimiento de la funcion ancestral como rasgo dominante entre homologos",
+      "Diferencias neutrales acumuladas sin cambio de expresion ni interaccion",
+      "Comparacion de genes no homologos que carecen de ancestro comun"
     ],
     "correcta": 0,
     "explicacion": "Genes homologos pueden cambiar funcion, expresion, interacciones o tasas evolutivas."
@@ -16,9 +16,9 @@
     "enunciado": "Una familia genica esta formada por:",
     "opciones": [
       "Genes homologos derivados de un ancestro comun",
-      "Genes sin relacion evolutiva",
-      "Solo genes transferidos horizontalmente",
-      "Exclusivamente pseudogenes"
+      "Genes agrupados por compartir anotacion funcional sin homologia",
+      "Genes adquiridos horizontalmente aunque no compartan ancestro comun",
+      "Pseudogenes derivados de procesos independientes"
     ],
     "correcta": 0,
     "explicacion": "Las familias genicas reflejan descendencia con modificacion a nivel molecular."
@@ -28,9 +28,9 @@
     "enunciado": "La WGD es:",
     "opciones": [
       "Duplicacion completa del genoma",
-      "Duplicacion de un unico gen por retrotransposicion",
-      "Duplicacion de un segmento cromosomico pequeno",
-      "Perdida completa de una copia tras una duplicacion local"
+      "Duplicacion de un gen por retrotransposicion",
+      "Duplicacion local de un pequeno segmento cromosomico",
+      "Perdida de una copia tras una duplicacion puntual"
     ],
     "correcta": 0,
     "explicacion": "Whole Genome Duplication duplica simultaneamente todos los genes y redes."
@@ -40,9 +40,9 @@
     "enunciado": "La hipotesis del balance de dosis indica que:",
     "opciones": [
       "Duplicar solo una parte de un complejo puede alterar proporciones y ser deletereo",
-      "Toda duplicacion es siempre ventajosa",
-      "Los genes sin interacciones son imposibles de duplicar",
-      "La dosis no afecta al fitness"
+      "Cada duplicacion aumenta fitness al duplicar producto",
+      "Genes sin interacciones son los unicos sensibles a dosis",
+      "La dosis relativa importa poco frente a la presencia del gen"
     ],
     "correcta": 0,
     "explicacion": "Complejos y redes requieren proporciones adecuadas entre componentes.",
@@ -54,9 +54,9 @@
     "enunciado": "La neofuncionalizacion consiste en:",
     "opciones": [
       "Adquisicion de una nueva funcion por una copia duplicada",
-      "Reparto de funciones ancestrales entre las dos copias",
-      "Conservacion de la funcion ancestral por ambas copias sin cambios",
-      "Pseudogenizacion inmediata de la copia nueva"
+      "Reparto complementario de subfunciones ancestrales",
+      "Mantenimiento redundante de la funcion ancestral en ambas copias",
+      "Perdida rapida de la copia nueva antes de acumular cambios"
     ],
     "correcta": 0,
     "explicacion": "Una copia mantiene la funcion ancestral y otra puede adquirir una funcion nueva."
@@ -66,9 +66,9 @@
     "enunciado": "La subfuncionalizacion ocurre cuando:",
     "opciones": [
       "Copias duplicadas reparten funciones ancestrales",
-      "Una copia adquiere necesariamente una funcion completamente nueva",
-      "No hay duplicacion previa",
-      "Ambas copias conservan todas las funciones ancestrales sin especializacion"
+      "Una copia gana una funcion no presente en el ancestro",
+      "La especializacion aparece sin duplicacion previa",
+      "Ambas copias retienen todas las subfunciones con la misma expresion"
     ],
     "correcta": 0,
     "explicacion": "Cada copia pierde parte de las subfunciones originales, pero juntas conservan el conjunto."
@@ -78,9 +78,9 @@
     "enunciado": "La conversion genica entre paralogos tiende a:",
     "opciones": [
       "Homogeneizar copias y retrasar su divergencia",
-      "Aumentar siempre la diferencia funcional",
-      "Eliminar la posibilidad de recombinacion",
-      "Convertir paralogos en ortologos"
+      "Acelerar la diferenciacion funcional entre copias",
+      "Bloquear recombinacion entre duplicados cercanos",
+      "Reclasificar paralogos como ortologos por similitud alta"
     ],
     "correcta": 0,
     "explicacion": "La conversion genica puede mantener copias parecidas pese a su origen por duplicacion."
@@ -90,9 +90,9 @@
     "enunciado": "La divergencia regulatoria implica cambios en:",
     "opciones": [
       "Cuando, donde o cuanto se expresa un gen",
-      "Solo la secuencia codificante sin afectar niveles de expresion",
-      "Cambios en el numero de copias sin variar patrones de expresion",
-      "Sustituciones sinonimas sin efecto sobre elementos reguladores"
+      "Cambios codificantes sin alterar contexto de expresion",
+      "Variacion de numero de copias sin modificar patrones espaciotemporales",
+      "Sustituciones sinonimas desconectadas de elementos reguladores"
     ],
     "correcta": 0,
     "explicacion": "Cambios de expresion pueden generar diferencias funcionales sin grandes cambios proteicos."
@@ -102,9 +102,9 @@
     "enunciado": "La coevolucion molecular puede detectarse buscando:",
     "opciones": [
       "Cambios correlacionados entre posiciones o moleculas que interactuan",
-      "Independencia completa entre todos los sitios del alineamiento",
-      "Patrones de sustitucion no correlacionados entre residuos en contacto",
-      "Conservacion absoluta de una posicion sin cambios compensatorios"
+      "Independencia estadistica completa entre columnas del alineamiento",
+      "Sustituciones no correlacionadas en residuos que contactan",
+      "Conservacion absoluta sin cambios compensatorios en posiciones acopladas"
     ],
     "correcta": 0,
     "explicacion": "Posiciones en contacto pueden mostrar cambios compensatorios o informacion mutua."
@@ -114,9 +114,9 @@
     "enunciado": "Las categorias funcionales mas propensas a divergencia suelen estar relacionadas con:",
     "opciones": [
       "Interaccion con el ambiente, defensa, metabolismo o superficie celular",
-      "Procesamiento informacional altamente conservado exclusivamente",
-      "Genes ribosomales universales siempre invariantes",
-      "Ausencia de seleccion natural"
+      "Procesamiento informacional muy conservado como unica categoria dinamica",
+      "Genes ribosomales universales con alta variacion adaptativa",
+      "Categorias poco expuestas a presiones ambientales o defensa"
     ],
     "correcta": 0,
     "explicacion": "Funciones ligadas al ambiente y defensa cambian mas por adaptacion a nichos y presiones externas."

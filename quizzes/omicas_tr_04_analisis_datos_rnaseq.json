@@ -4,9 +4,9 @@
     "enunciado": "Si existe un genoma anotado, una estrategia de análisis es:",
     "opciones": [
       "Mapear lecturas contra el genoma de referencia",
-      "Ensamblar de novo sin usar la referencia anotada",
-      "Clasificar contigs metagenómicos en bins",
-      "Buscar proteínas por espectros de masas"
+      "Reconstruir transcritos de novo ignorando anotaciones existentes",
+      "Agrupar contigs ambientales antes de cuantificar expresión",
+      "Identificar productos proteicos mediante espectros MS/MS"
     ],
     "correcta": 0,
     "explicacion": "Se usan mapeadores que respetan huecos para splicing."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "TopHat, HISAT y STAR son ejemplos de:",
     "opciones": [
-      "Herramientas de expresión diferencial",
+      "Modelos estadísticos para comparar conteos por condición",
       "Mapeadores gapped para RNA-Seq",
-      "Programas de ensamblado de genomas metagenómicos",
-      "Filtros de calidad para archivos FASTQ"
+      "Ensambladores de transcriptomas sin referencia",
+      "Filtros de calidad y adaptadores de archivos FASTQ"
     ],
     "correcta": 1,
     "explicacion": "Permiten alinear reads que atraviesan intrones."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "El mapeo contra transcriptoma se usa cuando:",
     "opciones": [
-      "Se quiere descubrir intrones y transcritos nuevos",
-      "No existe ninguna anotación de transcritos",
+      "La prioridad es inferir nuevos sitios de splicing",
+      "No hay catálogo de isoformas que pueda usarse como referencia",
       "No se necesita descubrir transcritos nuevos",
-      "La muestra es metagenómica y requiere binning"
+      "La muestra contiene contigs comunitarios pendientes de binning"
     ],
     "correcta": 2,
     "explicacion": "Puede usarse un alineador ungapped como Bowtie."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "El ensamblado libre de referencia se usa cuando:",
     "opciones": [
-      "Ya existe un genoma anotado de alta calidad",
-      "Solo se quiere calcular ΔCt por qPCR",
-      "La pregunta principal es la orientación de la librería",
+      "La referencia anotada es completa y cercana a la muestra",
+      "El análisis se limita a validar genes por ΔCt",
+      "El objetivo principal es comprobar la orientación stranded",
       "No hay genoma de referencia disponible"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "En un análisis libre de referencia, tras ensamblar se suele:",
     "opciones": [
       "Remapear las lecturas al transcriptoma ensamblado para cuantificar",
-      "Descartar las lecturas usadas para el ensamblado",
-      "Pasar directamente a PCA sin cuantificar",
-      "Anotar proteínas sin estimar cobertura"
+      "Conservar los contigs y omitir la evidencia de lectura",
+      "Aplicar PCA sobre contigs antes de obtener abundancias",
+      "Anotar ORFs sin medir cobertura ni soporte por muestra"
     ],
     "correcta": 0,
     "explicacion": "Así se obtiene cobertura y conteos."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "El splicing alternativo exige mapeadores gapped porque:",
     "opciones": [
-      "Una read queda siempre dentro de un solo exón",
+      "Las lecturas informativas quedan confinadas a exones individuales",
       "Una read puede cubrir dos exones separados por un intrón",
-      "Los intrones se secuencian completos en el mRNA maduro",
-      "El gapped mapping se usa solo para detectar SNPs"
+      "Los intrones permanecen en el mRNA maduro y deben alinearse completos",
+      "El mapeo con gaps se reserva para llamar variantes genómicas"
     ],
     "correcta": 1,
     "explicacion": "Un ungapped mapper fallaría con muchas reads de unión exon-exon."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "Si el 80 % de reads no mapea en RNA-Seq eucariota, una sospecha es:",
     "opciones": [
-      "Se usó un mapeador gapped adecuado",
-      "La librería stranded impide cualquier alineamiento",
+      "El alineador reconoce uniones exon-exon pero la anotación es pobre",
+      "La orientación stranded se interpretó al revés de forma sistemática",
       "Se usó un algoritmo ungapped inadecuado",
-      "Las lecturas son demasiado cortas para contener bases"
+      "Las lecturas se recortaron hasta longitudes incompatibles con mapeo"
     ],
     "correcta": 2,
     "explicacion": "Las reads con splicing no encajan de forma continua en el genoma."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "HISAT trabaja en dos fases para:",
     "opciones": [
-      "Normalizar conteos y calcular p-valores",
-      "Eliminar adaptadores de las lecturas crudas",
-      "Agrupar contigs metagenómicos por cobertura",
+      "Estimar dispersión de conteos y contrastes estadísticos",
+      "Recortar adaptadores y bases de baja calidad en FASTQ",
+      "Separar contigs de MAGs por composición y cobertura",
       "Detectar sitios de splicing y remapear lecturas difíciles"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "SQANTI3 sirve para:",
     "opciones": [
       "Evaluar calidad de modelos de transcritos e isoformas",
-      "Alinear lecturas cortas contra un genoma",
-      "Eliminar rRNA antes de secuenciar",
-      "Calcular conteos diferenciales por gen"
+      "Alinear lecturas cortas con gaps frente a un genoma",
+      "Eliminar rRNA durante la preparación de la biblioteca",
+      "Modelar expresión diferencial a partir de una matriz de conteos"
     ],
     "correcta": 0,
     "explicacion": "Detecta posibles artefactos y clasifica isoformas."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "Una isoforma de transcrito puede:",
     "opciones": [
-      "Contener siempre todos los exones del gen",
+      "Conservar de forma obligada el conjunto completo de exones anotados",
       "Carecer de exones o tener exones incompletos respecto al transcrito de referencia",
-      "No diferir nunca en UTRs o sitios de splicing",
-      "Ser necesariamente un gen distinto"
+      "Diferir en abundancia, pero no en estructura de UTRs o empalme",
+      "Representar necesariamente otro gen con locus independiente"
     ],
     "correcta": 1,
     "explicacion": "El splicing alternativo genera diversidad de isoformas."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Una genoteca stranded conserva:",
     "opciones": [
-      "La longitud exacta de cada intrón del transcrito",
-      "La cobertura total sin distinguir la hebra de origen",
+      "La longitud de intrones eliminados durante el splicing",
+      "La cobertura total agregada de ambas hebras",
       "Información sobre la orientación de la transcripción",
-      "La posición de inicio de todos los promotores"
+      "La posición exacta de inicio de cada promotor activo"
     ],
     "correcta": 2,
     "explicacion": "Ayuda a resolver genes solapantes en hebras opuestas.",
@@ -137,9 +137,9 @@
     "id": 12,
     "enunciado": "Una genoteca unstranded puede confundir:",
     "opciones": [
-      "Lecturas de genes no solapantes en la misma hebra",
-      "Secuencias de adaptadores al final de lecturas",
-      "Diferencias de cobertura entre muestras",
+      "Lecturas de genes separados que comparten orientación",
+      "Extremos de adaptador que quedan tras el trimming",
+      "Cambios de cobertura causados por profundidad distinta",
       "Cobertura de genes solapantes en hebras opuestas"
     ],
     "correcta": 3,
@@ -150,9 +150,9 @@
     "enunciado": "El análisis de expresión diferencial busca:",
     "opciones": [
       "Genes con cambios significativos de transcripción entre condiciones",
-      "Sitios de splicing usados por un mapeador",
-      "Contigs agrupados en bins metagenómicos",
-      "Calidad de cada base en un archivo FASTQ"
+      "Uniones de splicing priorizadas por el alineador",
+      "Contigs asignados a genomas por cobertura y composición",
+      "Distribuciones de calidad base a base en lecturas crudas"
     ],
     "correcta": 0,
     "explicacion": "Usa conteos y modelos estadísticos."
@@ -161,10 +161,10 @@
     "id": 14,
     "enunciado": "edgeR, DEGSeq y baySeq son:",
     "opciones": [
-      "Mapeadores gapped para RNA-Seq",
+      "Alineadores que resuelven uniones exon-exon",
       "Herramientas para expresión diferencial",
-      "Ensambladores de transcriptomas de novo",
-      "Programas de trimming de adaptadores"
+      "Ensambladores de transcritos sin genoma guía",
+      "Programas de recorte de adaptadores en FASTQ"
     ],
     "correcta": 1,
     "explicacion": "El PDF las menciona entre métodos estadísticos."
@@ -173,10 +173,10 @@
     "id": 15,
     "enunciado": "Si no hay genoma de referencia en una muestra ambiental, puede ser necesario:",
     "opciones": [
-      "Mapear directamente contra un genoma humano anotado",
-      "Omitir el ensamblado y calcular ΔCt",
+      "Mapear contra una referencia de un organismo modelo distante",
+      "Pasar a validación qPCR sin reconstruir secuencias",
       "Ensamblar genomas o transcriptomas a partir de las reads",
-      "Usar solo sondas prediseñadas de microarray"
+      "Usar sondas de microarray diseñadas para taxones conocidos"
     ],
     "correcta": 2,
     "explicacion": "Las bases genéricas pueden fallar con especies desconocidas."
@@ -185,9 +185,9 @@
     "id": 16,
     "enunciado": "Un MAG es:",
     "opciones": [
-      "Un transcrito ensamblado a partir de RNA-Seq",
-      "Un índice de referencia para Bowtie2",
-      "Una tabla de cobertura por posición",
+      "Un transcriptoma reconstruido a partir de lecturas expresadas",
+      "Un índice FM construido para mapear lecturas con Bowtie2",
+      "Una matriz de profundidad por posición y muestra",
       "Un genoma ensamblado a partir de datos metagenómicos"
     ],
     "correcta": 3,
@@ -198,9 +198,9 @@
     "enunciado": "El binning agrupa contigs usando criterios como:",
     "opciones": [
       "K-mers, cobertura y contenido GC",
-      "Valores Ct y genes housekeeping",
-      "Canales Cy3 y Cy5 de hibridación",
-      "Fragmentos b/y de péptidos"
+      "Ct normalizados frente a genes housekeeping",
+      "Ratios Cy3/Cy5 de señales de microarray",
+      "Series b/y obtenidas por fragmentación peptídica"
     ],
     "correcta": 0,
     "explicacion": "Estos rasgos actúan como firmas genómicas."
@@ -209,10 +209,10 @@
     "id": 18,
     "enunciado": "MetaBAT se usa para:",
     "opciones": [
-      "Anotar genes en genomas procariotas",
+      "Asignar funciones a ORFs en genomas procariotas",
       "Organizar contigs metagenómicos en bins",
-      "Evaluar completitud de bins",
-      "Generar índices de referencia para mapeo"
+      "Evaluar completitud y contaminación mediante marcadores",
+      "Construir índices de referencia para alinear lecturas"
     ],
     "correcta": 1,
     "explicacion": "Forma parte de pipelines como KBase."
@@ -221,10 +221,10 @@
     "id": 19,
     "enunciado": "CheckM evalúa:",
     "opciones": [
-      "Calidad por base de archivos FASTQ",
-      "Número de genes diferencialmente expresados",
+      "Distribuciones de calidad de lecturas crudas",
+      "Genes con cambios significativos entre condiciones",
       "Completitud y contaminación de bins microbianos",
-      "Orientación de lecturas en librerías stranded"
+      "Orientación de lecturas en bibliotecas stranded"
     ],
     "correcta": 2,
     "explicacion": "Usa genes marcadores esperados."
@@ -233,9 +233,9 @@
     "id": 20,
     "enunciado": "PROKKA se utiliza para:",
     "opciones": [
-      "Mapear lecturas RNA-Seq con intrones",
-      "Agrupar contigs en bins por cobertura",
-      "Clasificar MAGs en una taxonomía de genomas",
+      "Alinear lecturas RNA-Seq eucariotas con intrones",
+      "Agrupar contigs por cobertura y composición",
+      "Clasificar MAGs usando una taxonomía genómica",
       "Anotar genomas procariotas"
     ],
     "correcta": 3,
@@ -246,9 +246,9 @@
     "enunciado": "GTDB sirve para:",
     "opciones": [
       "Clasificación taxonómica basada en genomas",
-      "Alineamiento gapped de lecturas eucariotas",
-      "Trimming de adaptadores en FASTQ",
-      "Normalización de conteos de genes"
+      "Alineamiento gapped de lecturas de RNA eucariotas",
+      "Recorte de adaptadores y bases de baja calidad",
+      "Normalización estadística de matrices de conteos"
     ],
     "correcta": 0,
     "explicacion": "Ayuda a ubicar genomas ensamblados."
@@ -257,10 +257,10 @@
     "id": 22,
     "enunciado": "Un archivo FASTQ tiene cuatro líneas por read:",
     "opciones": [
-      "Referencia, posición, CIGAR y MAPQ",
+      "Referencia, posición, CIGAR y calidad de mapeo",
       "Cabecera, secuencia, + y calidades",
-      "Gen, muestra, conteo y p-valor",
-      "Contig, cobertura, GC y taxonomía"
+      "Gen, muestra, conteo normalizado y p-valor",
+      "Contig, cobertura media, GC y asignación taxonómica"
     ],
     "correcta": 1,
     "explicacion": "Es la estructura estándar descrita en el PDF."
@@ -269,10 +269,10 @@
     "id": 23,
     "enunciado": "El filtrado por calidad elimina:",
     "opciones": [
-      "Reads con alta calidad en todos sus ciclos",
-      "Genes con cambio significativo entre condiciones",
+      "Lecturas con perfiles Phred consistentes a lo largo de ciclos",
+      "Genes con diferencias significativas tras normalización",
       "Reads con calidad insuficiente",
-      "Contigs con alta completitud en un MAG"
+      "Contigs con alta completitud y baja contaminación"
     ],
     "correcta": 2,
     "explicacion": "Reduce errores antes de mapear o ensamblar."
@@ -281,9 +281,9 @@
     "id": 24,
     "enunciado": "El trimming de adaptadores elimina:",
     "opciones": [
-      "Bases biológicas del inserto de RNA",
-      "Regiones exónicas expresadas del transcrito",
-      "Contigs ensamblados a partir de lecturas",
+      "Extremos del inserto que contienen secuencia transcrita",
+      "Exones detectados por cobertura de lecturas",
+      "Contigs generados durante ensamblaje de novo",
       "Secuencias técnicas añadidas en la preparación de librerías"
     ],
     "correcta": 3,
@@ -294,9 +294,9 @@
     "enunciado": "Bowtie2-build sirve para:",
     "opciones": [
       "Preparar un índice de referencia para mapeo",
-      "Calcular conteos diferenciales por gen",
-      "Eliminar adaptadores de lecturas crudas",
-      "Agrupar contigs en bins metagenómicos"
+      "Modelar conteos diferenciales con dispersión por gen",
+      "Recortar adaptadores y filtrar lecturas crudas",
+      "Agrupar contigs en bins usando cobertura y composición"
     ],
     "correcta": 0,
     "explicacion": "El ejemplo del PDF indexa assembly.fasta."
@@ -305,10 +305,10 @@
     "id": 26,
     "enunciado": "samtools depth genera:",
     "opciones": [
-      "Una tabla de expresión diferencial por gen",
+      "Una tabla de cambios de expresión y significación por gen",
       "Una tabla de cobertura por posición",
-      "Un índice de referencia para mapeo",
-      "Una lista de isoformas clasificadas"
+      "Un índice de referencia listo para alinear lecturas",
+      "Una lista de isoformas clasificadas por calidad estructural"
     ],
     "correcta": 1,
     "explicacion": "Permite comparar cobertura entre contigs o muestras."

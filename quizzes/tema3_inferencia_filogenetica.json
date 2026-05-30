@@ -4,8 +4,8 @@
     "enunciado": "Un cladograma muestra principalmente:",
     "opciones": [
       "El orden relativo de ramificacion",
-      "La cantidad exacta de sustituciones por rama",
-      "El tiempo absoluto de divergencia",
+      "Longitudes de rama proporcionales a sustituciones",
+      "Escala temporal absoluta calibrada en cada nodo",
       "El soporte estadistico de cada nodo como magnitud principal"
     ],
     "correcta": 0,
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "Un arbol ultrametrico se caracteriza porque:",
     "opciones": [
-      "No tiene raiz",
+      "Se interpreta sin raiz aunque tenga longitudes de rama",
       "Todas las puntas estan a la misma distancia de la raiz",
-      "No puede tener longitudes de rama",
-      "Solo se obtiene por parsimonia"
+      "Tiene longitudes no comparables entre puntas",
+      "Se obtiene principalmente por parsimonia sin reloj"
     ],
     "correcta": 1,
     "explicacion": "La ultrametricidad es esperada bajo reloj molecular con puntas contemporaneas."
@@ -27,9 +27,9 @@
     "id": 3,
     "enunciado": "El outgroup se usa para:",
     "opciones": [
-      "Aumentar artificialmente el soporte de todos los clados internos",
+      "Incrementar soporte al separar artificialmente ramas largas",
       "Enraizar el arbol y orientar cambios",
-      "Definir automaticamente las longitudes de rama del ingroup",
+      "Estimar automaticamente longitudes de rama del ingroup",
       "Convertir un arbol no enraizado en una red reticulada"
     ],
     "correcta": 1,
@@ -41,7 +41,7 @@
     "opciones": [
       "Una matriz cuadrada de distancias separadas por tabuladores",
       "Parentesis, comas, etiquetas y longitudes opcionales",
-      "Una lista de clados con soporte sin parentesis",
+      "Una lista plana de clados y soportes sin anidamiento",
       "Coordenadas cartesianas de nodos en una figura"
     ],
     "correcta": 1,
@@ -51,9 +51,9 @@
     "id": 5,
     "enunciado": "UPGMA es problematico si:",
     "opciones": [
-      "Todos los linajes evolucionan al mismo ritmo",
+      "La distancia raiz-punta es compatible con un reloj estricto",
       "Las tasas evolutivas son desiguales entre linajes",
-      "El arbol es ultrametrico",
+      "Las distancias observadas son aproximadamente ultrametricas",
       "Las distancias son exactamente aditivas"
     ],
     "correcta": 1,
@@ -63,9 +63,9 @@
     "id": 6,
     "enunciado": "Neighbor Joining se diferencia de UPGMA en que:",
     "opciones": [
-      "No usa distancias",
+      "Usa caracteres discretos en lugar de distancias",
       "No impone ultrametricidad estricta",
-      "Exige que todas las distancias raiz-punta sean iguales",
+      "Impone igualdad de distancias desde la raiz a las puntas",
       "Requiere un outgroup para iniciar el algoritmo"
     ],
     "correcta": 1,
@@ -77,7 +77,7 @@
     "opciones": [
       "Maximiza la verosimilitud bajo un modelo explicito",
       "Requiere el menor numero de cambios",
-      "Tiene siempre ramas iguales",
+      "Favorece ramas iguales aunque haya tasas variables",
       "Requiere el mayor numero de cambios informativos"
     ],
     "correcta": 1,
@@ -88,7 +88,7 @@
     "enunciado": "El algoritmo de poda de Felsenstein sirve para:",
     "opciones": [
       "Calcular eficientemente la verosimilitud de un arbol",
-      "Eliminar ramas terminales para simplificar la topologia antes del analisis",
+      "Podar ramas terminales para reducir el arbol antes de inferirlo",
       "Contar pasos minimos sin usar probabilidades de sustitucion",
       "Remuestrear columnas para obtener valores bootstrap"
     ],
@@ -102,7 +102,7 @@
     "enunciado": "El bootstrap filogenetico evalua:",
     "opciones": [
       "La estabilidad de clados ante remuestreo de sitios",
-      "La probabilidad posterior exacta de un clado",
+      "La probabilidad posterior bayesiana de cada clado",
       "La longitud absoluta de cada rama en anios",
       "La robustez de cada sitio individual como caracter fijo"
     ],
@@ -113,10 +113,10 @@
     "id": 10,
     "enunciado": "Particionar un alineamiento puede ser util porque:",
     "opciones": [
-      "Todos los genes evolucionan necesariamente igual",
+      "Todos los genes se ajustan al mismo proceso evolutivo",
       "Diferentes genes o posiciones de codon pueden requerir modelos distintos",
       "Obliga a todos los bloques a compartir la misma matriz Q",
-      "Hace que todas las posiciones de codon tengan la misma tasa"
+      "Fuerza las posiciones de codon a compartir tasa y matriz"
     ],
     "correcta": 1,
     "explicacion": "Las particiones permiten modelar heterogeneidad entre genes, codones o regiones."

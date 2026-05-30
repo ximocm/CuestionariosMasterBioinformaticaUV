@@ -3,10 +3,10 @@
     "id": 1,
     "enunciado": "Una proteína o región intrínsecamente desordenada es:",
     "opciones": [
-      "Una región siempre plegada en una estructura única",
-      "Una proteína inactiva por no poder adoptar conformaciones",
+      "Una región que necesita plegarse en un único mínimo para funcionar",
+      "Una proteína funcionalmente inactiva por fluctuar entre conformaciones",
       "Una proteína o región funcional sin estructura 3D fija en su estado nativo",
-      "Un segmento desnaturalizado sólo por condiciones experimentales"
+      "Un segmento desplegado por condiciones experimentales no nativas"
     ],
     "correcta": 2,
     "explicacion": "Existe como conjunto de conformaciones móviles e interconvertibles."
@@ -51,10 +51,10 @@
     "id": 5,
     "enunciado": "Las IDPs rompen el paradigma clásico porque:",
     "opciones": [
-      "Toda IDP necesita cristalizar para ser funcional",
-      "La función exige siempre un fold globular único",
+      "Las proteínas funcionales deberían tener coordenadas cristalográficas completas",
+      "La función se explicaría por un fold globular estable como requisito",
       "La función no siempre requiere una estructura 3D rígida única",
-      "El desorden implica ausencia completa de actividad biológica"
+      "El desorden equivaldría a falta de actividad reguladora"
     ],
     "correcta": 2,
     "explicacion": "Pueden ser funcionales como ensembles dinámicos."
@@ -99,7 +99,7 @@
     "id": 9,
     "enunciado": "El contenido de desorden correlaciona con:",
     "opciones": [
-      "Tamaño exacto del genoma sin relación funcional",
+      "Tamaño del genoma si se corrige por número de cristales disponibles",
       "Número de cristales disponibles por organismo",
       "Complejidad organismal",
       "Temperatura de fusión de cada proteína aislada"
@@ -124,9 +124,9 @@
     "enunciado": "En humanos, se predice que muchas proteínas contienen:",
     "opciones": [
       "Una o más regiones desordenadas de al menos 30 residuos",
-      "Sólo dominios globulares sin segmentos flexibles",
+      "Dominios globulares completos sin segmentos flexibles relevantes",
       "Regiones desordenadas de exactamente un residuo",
-      "Exclusivamente proteínas completamente desordenadas"
+      "Proteínas completamente desordenadas sin regiones plegadas"
     ],
     "correcta": 0,
     "explicacion": "La diapositiva indica ~70 % con una o más IUR >=30 residuos."
@@ -135,10 +135,10 @@
     "id": 12,
     "enunciado": "Las IDPs participan con frecuencia en:",
     "opciones": [
-      "Sólo en almacenamiento estructural pasivo",
+      "Principalmente en funciones estructurales pasivas de soporte",
       "Señalización, reparación de DNA, ciclo celular y comunicación celular",
-      "Exclusivamente en catálisis de membrana rígida",
-      "Únicamente en proteínas extracelulares cristalinas"
+      "En catálisis de membrana que requiere dominios rígidos",
+      "En proteínas extracelulares con redes cristalinas estables"
     ],
     "correcta": 1,
     "explicacion": "Las diapositivas enumeran procesos centrales."
@@ -147,8 +147,8 @@
     "id": 13,
     "enunciado": "En interacciones proteína-proteína, una IDR puede:",
     "opciones": [
-      "Permanecer siempre sin ningún contacto con el partner",
-      "Impedir cualquier interacción proteína-proteína",
+      "Mantenerse como ensemble libre sin formar contactos específicos",
+      "Reducir la unión al impedir reconocimiento molecular",
       "Estructurarse al unirse a un partner",
       "Mantener obligatoriamente la misma conformación libre"
     ],
@@ -159,9 +159,9 @@
     "id": 14,
     "enunciado": "Una misma IDR puede adoptar:",
     "opciones": [
-      "Una única estructura fija independiente del partner",
-      "Sólo conformaciones incompatibles con la unión",
-      "La misma hélice rígida en todos los contextos",
+      "Un único estado estructural que no depende del partner",
+      "Conformaciones libres que no pueden estabilizarse por unión",
+      "La misma hélice estable en contextos de unión distintos",
       "Estructuras diferentes según el partner"
     ],
     "correcta": 3,
@@ -172,9 +172,9 @@
     "enunciado": "La transición desorden-orden puede favorecer:",
     "opciones": [
       "Interacciones transitorias con múltiples partners",
-      "Interacciones permanentes con un único partner obligatorio",
-      "Pérdida de especificidad por cualquier partner",
-      "Ausencia total de cambio conformacional al unirse"
+      "Complejos permanentes con un partner obligado y único",
+      "Unión inespecífica al perder reconocimiento del partner",
+      "Reconocimiento sin cambio conformacional apreciable"
     ],
     "correcta": 0,
     "explicacion": "Es útil en señalización y regulación."
@@ -183,10 +183,10 @@
     "id": 16,
     "enunciado": "Las IDPs están implicadas en separación de fases porque:",
     "opciones": [
-      "Son siempre insolubles y forman cristales rígidos",
+      "Tienden a cristalizar como redes insolubles ordenadas",
       "Pueden formar condensados membraneless que concentran moléculas",
-      "No presentan regiones multivalentes de interacción",
-      "Sólo funcionan dentro de membranas lipídicas cerradas"
+      "Carecen de multivalencia para organizar interacciones débiles",
+      "Requieren membranas lipídicas cerradas para concentrar moléculas"
     ],
     "correcta": 1,
     "explicacion": "Las diapositivas relacionan IDPs con pseudo-orgánulos sin membrana."
@@ -195,8 +195,8 @@
     "id": 17,
     "enunciado": "Las propiedades estructurales de IDPs dependen mucho de:",
     "opciones": [
-      "Sólo de una conformación cristalina fija",
-      "Exclusivamente de la longitud de la cadena",
+      "De una conformación cristalina fija usada como referencia",
+      "De la longitud total de cadena como variable dominante",
       "El contexto celular y molecular",
       "Independientemente de sales, partners o modificaciones"
     ],
@@ -207,9 +207,9 @@
     "id": 18,
     "enunciado": "Las regiones desordenadas suelen estar enriquecidas en:",
     "opciones": [
-      "Cisteínas y residuos hidrofóbicos voluminosos",
-      "Residuos aromáticos apolares exclusivamente",
-      "Motivos transmembrana fuertemente hidrofóbicos",
+      "Cisteínas y aromáticos que favorecen núcleos compactos",
+      "Residuos apolares voluminosos que estabilizan dominios",
+      "Motivos transmembrana con alta hidrofobicidad continua",
       "Prolina y residuos polares"
     ],
     "correcta": 3,
@@ -220,9 +220,9 @@
     "enunciado": "Las regiones desordenadas suelen tener baja proporción de:",
     "opciones": [
       "Residuos hidrofóbicos y cisteínas",
-      "Residuos polares y cargados",
-      "Prolina y glicina",
-      "Aminoácidos promotores de desorden"
+      "Residuos polares y cargados que favorecen solubilidad",
+      "Prolina y glicina en regiones flexibles",
+      "Aminoácidos que desestabilizan núcleos hidrofóbicos"
     ],
     "correcta": 0,
     "explicacion": "Su composición favorece falta de núcleo hidrofóbico estable."
@@ -231,10 +231,10 @@
     "id": 20,
     "enunciado": "Las IDRs suelen mostrar:",
     "opciones": [
-      "Conservación global alta en cada posición",
+      "Conservación posicional alta a lo largo de toda la región",
       "Baja conservación evolutiva global",
-      "Identidad completa entre todos los homólogos",
-      "Ausencia total de motivos conservados locales"
+      "Identidad de secuencia completa entre homólogos",
+      "Pérdida de todos los motivos locales conservados"
     ],
     "correcta": 1,
     "explicacion": "Aunque pueden conservar motivos cortos."
@@ -243,8 +243,8 @@
     "id": 21,
     "enunciado": "Los SLiMs o motivos lineales cortos suelen tener:",
     "opciones": [
-      "Cientos de residuos formando dominios globulares",
-      "Sólo residuos catalíticos profundamente enterrados",
+      "Cientos de residuos organizados en dominios globulares",
+      "Residuos catalíticos enterrados en un núcleo estructural",
       "3-10 aminoácidos y papel en especificidad/afinidad de interacción",
       "Motivos largos que requieren estructura terciaria completa"
     ],
@@ -256,8 +256,8 @@
     "enunciado": "Predecir desorden puede ayudar a:",
     "opciones": [
       "Añadir regiones flexibles al constructo de cristalización",
-      "Garantizar que toda proteína cristalizará sin cambios",
-      "Sustituir por completo la difracción experimental",
+      "Asegurar cristalización si se conserva la secuencia completa",
+      "Reemplazar la validación estructural experimental",
       "Eliminar regiones problemáticas para cristalización"
     ],
     "correcta": 3,
@@ -268,9 +268,9 @@
     "enunciado": "Predecir desorden también ayuda a:",
     "opciones": [
       "Mapear regiones de interacción transitoria o separación de fases",
-      "Descartar todas las regiones flexibles como no funcionales",
-      "Identificar sólo dominios globulares catalíticos",
-      "Eliminar la necesidad de estudiar partners"
+      "Descartar regiones flexibles antes de buscar funciones",
+      "Limitar el análisis a dominios catalíticos plegados",
+      "Inferir partners sin comprobar motivos ni contexto"
     ],
     "correcta": 0,
     "explicacion": "Las IDRs apuntan a funciones regulatorias."
@@ -294,7 +294,7 @@
       "Servidores de docking rígido proteína-proteína",
       "Bases de datos de estructuras cristalinas",
       "Predictores específicos de desorden proteico",
-      "Métodos para asignar CATH a dominios plegados"
+      "Clasificadores de dominios plegados tipo CATH"
     ],
     "correcta": 2,
     "explicacion": "Son herramientas citadas en las diapositivas."
@@ -303,9 +303,9 @@
     "id": 26,
     "enunciado": "ANCHOR predice:",
     "opciones": [
-      "Todas las regiones con baja confianza sean interfaces",
+      "Regiones de baja confianza local interpretadas como interfaces obligadas",
       "Dominios globulares rígidos sin desorden",
-      "Sitios de corte de proteasas exclusivamente",
+      "Sitios de corte proteolítico en regiones estructuradas",
       "Regiones desordenadas implicadas en unión"
     ],
     "correcta": 3,
@@ -318,7 +318,7 @@
       "Desorden o baja confianza local",
       "Estructura local muy confiable",
       "Dominio cristalino rígido confirmado",
-      "Interfaz obligatoria de unión a cualquier partner"
+      "Interfaz de unión obligada para cualquier partner"
     ],
     "correcta": 0,
     "explicacion": "Las diapositivas mencionan usar baja confianza como pista de desorden."

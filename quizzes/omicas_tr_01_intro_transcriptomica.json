@@ -4,9 +4,9 @@
     "enunciado": "El dogma central describe:",
     "opciones": [
       "El flujo DNA -> RNA -> proteína",
-      "El flujo RNA -> DNA -> proteína como regla general",
-      "El paso directo de DNA a proteína sin RNA intermedio",
-      "El flujo proteína -> RNA -> DNA en expresión normal"
+      "El flujo RNA -> DNA -> RNA como vía predominante de expresión",
+      "La traducción directa de información génica sin transcrito intermedio",
+      "La transferencia de información desde proteínas reguladoras al genoma"
     ],
     "correcta": 0,
     "explicacion": "Resume la transferencia de información genética en la célula."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "La replicación del DNA sirve para:",
     "opciones": [
-      "Producir RNA transcrito para traducción inmediata",
+      "Generar copias transitorias que serán traducidas en ribosomas",
       "Generar copias de la información hereditaria antes de la división",
-      "Eliminar intrones del pre-mRNA",
-      "Modificar histonas para regular expresión"
+      "Procesar transcritos primarios antes de su exportación al citoplasma",
+      "Cambiar la accesibilidad de promotores mediante marcas cromatínicas"
     ],
     "correcta": 1,
     "explicacion": "Permite transmitir el genoma a células hijas."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "La transcripción produce:",
     "opciones": [
-      "Una proteína a partir de mRNA en el ribosoma",
-      "Una copia de DNA antes de la división celular",
+      "Una cadena polipeptídica siguiendo codones de mRNA",
+      "Una copia completa de DNA para conservar el genoma",
       "RNA a partir de una molécula de DNA molde",
-      "cDNA a partir de RNA por transcriptasa inversa"
+      "cDNA a partir de RNA mediante transcriptasa inversa"
     ],
     "correcta": 2,
     "explicacion": "La RNA polimerasa sintetiza RNA."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "La traducción ocurre en:",
     "opciones": [
-      "El núcleo durante la replicación del DNA",
-      "El spliceosoma al eliminar intrones",
-      "El sitio activo de la RNA polimerasa",
+      "El núcleo al copiar el DNA molde antes de la división",
+      "El spliceosoma durante la maduración del pre-mRNA",
+      "El complejo de RNA polimerasa durante elongación",
       "Ribosomas"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "Los retrovirus son relevantes porque:",
     "opciones": [
       "Usan transcriptasa inversa para sintetizar DNA desde RNA",
-      "Traducen RNA directamente sin etapa de DNA",
-      "Replican DNA usando solo DNA polimerasa",
-      "Eliminan intrones del pre-mRNA del huésped"
+      "Usan RNA genómico como mRNA sin integrarse en el huésped",
+      "Replican su genoma mediante DNA polimerasa celular convencional",
+      "Modifican el splicing del huésped para generar DNA viral"
     ],
     "correcta": 0,
     "explicacion": "Rompen el flujo clásico simple RNA -> proteína."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "El splicing elimina:",
     "opciones": [
-      "Exones del transcrito primario",
+      "Exones alternativos para impedir la traducción del transcrito",
       "Intrones del pre-mRNA",
-      "La caperuza 5' del mRNA",
-      "La cola poliA del mRNA maduro"
+      "La caperuza 5' antes de exportar el mRNA",
+      "La cola poliA durante la maduración nuclear"
     ],
     "correcta": 1,
     "explicacion": "Los exones se unen para formar mRNA maduro."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "El splicing alternativo genera:",
     "opciones": [
-      "Copias de DNA antes de la división celular",
-      "Diferentes cromosomas a partir del mismo transcrito",
+      "Copias de cDNA usadas para estimar expresión génica",
+      "Variantes cromosómicas derivadas de un mismo locus",
       "Diferentes isoformas de mRNA a partir de un mismo gen",
-      "mRNAs idénticos a partir de genes no relacionados"
+      "Transcritos equivalentes a partir de genes parálogos"
     ],
     "correcta": 2,
     "explicacion": "Aumenta la diversidad funcional."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "La diferencia entre número de genes y proteínas humanas se explica en parte por:",
     "opciones": [
-      "Un gen produce siempre una sola proteína sin modificar",
-      "Todos los transcritos se traducen en la misma proteína",
-      "La diversidad proteica depende solo del tamaño del genoma",
+      "Cada locus codificante genera una proteína final independiente del contexto",
+      "Los transcritos alternativos convergen en un mismo producto proteico",
+      "El tamaño del genoma determina directamente el número de proteoformas",
       "Splicing alternativo y modificaciones postraduccionales"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "La metilación del DNA regula:",
     "opciones": [
       "La expresión génica sin cambiar la secuencia",
-      "El orden de bases A, T, G y C de forma directa",
-      "El corte de intrones durante el splicing",
-      "La incorporación de aminoácidos a una proteína"
+      "La identidad de bases mediante sustituciones químicas heredables",
+      "La selección de sitios de splicing en el pre-mRNA",
+      "La incorporación de aminoácidos durante elongación ribosomal"
     ],
     "correcta": 0,
     "explicacion": "Puede afectar promotores y accesibilidad."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "La metilación de promotores suele:",
     "opciones": [
-      "Activar siempre la transcripción del gen",
+      "Favorecer el reclutamiento estable de maquinaria transcripcional",
       "Silenciar o reducir expresión génica",
-      "Acelerar la replicación del DNA",
-      "Crear nuevos exones en el transcrito"
+      "Aumentar la velocidad local de replicación del DNA",
+      "Definir nuevos exones al modificar señales de empalme"
     ],
     "correcta": 1,
     "explicacion": "Dificulta la unión de maquinaria transcripcional."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Un factor de transcripción es:",
     "opciones": [
-      "Un RNA que transporta aminoácidos",
-      "Una enzima que elimina DNA contaminante",
+      "Un RNA adaptador que reconoce codones durante traducción",
+      "Una nucleasa usada para retirar DNA de preparaciones de RNA",
       "Una proteína que se une a secuencias específicas de DNA para regular transcripción",
-      "Una subunidad ribosomal que traduce mRNA"
+      "Una proteína ribosomal que cataliza la elongación peptídica"
     ],
     "correcta": 2,
     "explicacion": "Controla cuándo y cuánto se expresa un gen."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "El RNA se degrada rápidamente, por eso conviene:",
     "opciones": [
-      "Esperar a que la transcripción continúe tras el muestreo",
-      "Calentar la muestra para activar RNasas",
-      "Dejar que las células cambien expresión durante la manipulación",
+      "Mantener las células vivas para completar transcritos iniciados",
+      "Incubar la muestra para equilibrar actividad de RNasas",
+      "Procesar lentamente para conservar respuestas al manejo",
       "Fijar o estabilizar la muestra de inmediato"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "Una muestra de RNA degradado suele verse como:",
     "opciones": [
       "Una estela o smear en gel",
-      "Dos bandas de rRNA nítidas y dominantes",
-      "Una única banda de alto peso molecular",
-      "Un patrón intacto sin fragmentos pequeños"
+      "Bandas de rRNA definidas y relación esperada entre ellas",
+      "Una banda compacta de alto peso molecular sin material bajo",
+      "Un perfil con picos de rRNA conservados y poco fondo"
     ],
     "correcta": 0,
     "explicacion": "La degradación rompe las moléculas en fragmentos."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "La contaminación por DNA en RNA-Seq es problemática porque:",
     "opciones": [
-      "Mejora las estimaciones de expresión",
+      "Sirve como control interno estable para normalizar bibliotecas",
       "Puede confundirse con cDNA derivado de RNA",
-      "No comparte secuencias con los genes expresados",
-      "Se elimina automáticamente durante la retrotranscripción"
+      "Aporta regiones intrónicas útiles para normalizar bibliotecas",
+      "Se convierte en cDNA principalmente cuando contiene cola poliA"
     ],
     "correcta": 1,
     "explicacion": "Distorsiona la medida de expresión."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "La DNasa se usa para:",
     "opciones": [
-      "Degradar mRNA maduro",
-      "Añadir cola poliA al mRNA",
+      "Fragmentar transcritos maduros antes de preparar bibliotecas",
+      "Poliadenilar mRNAs para mejorar captura por oligo-dT",
       "Eliminar DNA contaminante de preparaciones de RNA",
-      "Sintetizar cDNA desde RNA"
+      "Sintetizar cDNA usando RNA como molde"
     ],
     "correcta": 2,
     "explicacion": "Reduce señal genómica no deseada."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "El mRNA transporta:",
     "opciones": [
-      "Aminoácidos hasta el péptido en crecimiento",
-      "El núcleo estructural del ribosoma",
-      "Señales pequeñas para reprimir traducción",
+      "Aminoácidos activados hacia el sitio A ribosomal",
+      "El componente catalítico y estructural principal del ribosoma",
+      "Guías cortas que dirigen represión postranscripcional",
       "Información desde DNA hasta ribosomas"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "El rRNA forma parte de:",
     "opciones": [
       "La estructura de los ribosomas",
-      "Adaptadores que transportan aminoácidos",
-      "Transcritos codificantes maduros",
-      "Pequeños reguladores tipo miRNA"
+      "Adaptadores que emparejan codones y aminoácidos",
+      "Transcritos codificantes traducidos en proteínas",
+      "Pequeños RNAs reguladores de mRNAs"
     ],
     "correcta": 0,
     "explicacion": "Es muy abundante en masa total de RNA."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "El tRNA participa en:",
     "opciones": [
-      "Formar el armazón estructural del ribosoma",
+      "Constituir el armazón ribosomal junto a proteínas",
       "Transportar aminoácidos durante la traducción",
-      "Servir como molde codificante traducido",
-      "Regular cromatina como RNA largo no codificante"
+      "Servir como molde codificante para sintetizar proteínas",
+      "Regular cromatina mediante dominios largos no codificantes"
     ],
     "correcta": 1,
     "explicacion": "Es muy abundante en número de moléculas."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "El miRNA participa en:",
     "opciones": [
-      "Transportar aminoácidos al ribosoma",
-      "Formar el núcleo catalítico del ribosoma",
+      "Llevar aminoácidos activados al ribosoma",
+      "Formar el núcleo catalítico de la subunidad ribosomal",
       "Regulación postranscripcional de mRNAs",
-      "Codificar directamente una proteína"
+      "Codificar péptidos cortos traducidos de forma canónica"
     ],
     "correcta": 2,
     "explicacion": "Puede bloquear traducción o favorecer degradación."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "El lncRNA se caracteriza por:",
     "opciones": [
-      "Ser un RNA pequeño de 21-25 nucleótidos",
-      "Ser componente estructural del ribosoma",
-      "Codificar una proteína traducida por ribosomas",
+      "Tener tamaño de miRNA y unirse a mRNAs por complementariedad",
+      "Formar parte estable de la subunidad ribosomal",
+      "Contener una ORF principal traducida de manera canónica",
       "Ser RNA largo no codificante con funciones reguladoras"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "En masa, el RNA celular mayoritario suele ser:",
     "opciones": [
       "rRNA",
-      "mRNA",
-      "tRNA",
-      "miRNA"
+      "mRNA poliadenilado",
+      "tRNA maduro",
+      "miRNA regulador"
     ],
     "correcta": 0,
     "explicacion": "El PDF lo sitúa alrededor del 90 % del RNA total."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "En número de moléculas, el RNA mayoritario suele ser:",
     "opciones": [
-      "rRNA por número de moléculas",
+      "rRNA si se cuenta por copias de ribosoma",
       "tRNA",
-      "mRNA por número de moléculas",
-      "lncRNA por número de moléculas"
+      "mRNA si se agrupan isoformas expresadas",
+      "lncRNA si se suman loci reguladores"
     ],
     "correcta": 1,
     "explicacion": "Su tamaño pequeño permite muchísimas copias."

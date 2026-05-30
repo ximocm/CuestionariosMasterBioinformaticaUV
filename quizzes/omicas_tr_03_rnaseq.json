@@ -4,9 +4,9 @@
     "enunciado": "Un diseño con cultivos paralelos compara:",
     "opciones": [
       "Condiciones distintas en cultivos independientes",
-      "Alícuotas sucesivas del mismo cultivo como única réplica",
-      "La misma extracción de RNA dividida en tubos técnicos",
-      "Una condición única muestreada sin contraste experimental"
+      "Alícuotas temporales de un cultivo tratadas como réplicas independientes",
+      "Una extracción de RNA repartida en varias bibliotecas técnicas",
+      "Una condición de referencia muestreada varias veces sin tratamiento"
     ],
     "correcta": 0,
     "explicacion": "Debe controlar variaciones entre cultivos."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "Las réplicas biológicas en RNA-Seq sirven para:",
     "opciones": [
-      "Sustituir por completo el control de calidad de lecturas",
+      "Compensar falta de filtrado de lecturas mediante más muestras",
       "Evaluar variación real entre muestras y dar soporte estadístico",
-      "Aumentar artificialmente la profundidad de secuenciación",
-      "Convertir una muestra técnica en varias condiciones biológicas"
+      "Sumar lecturas para aumentar cobertura antes de modelar dispersión",
+      "Dividir una misma muestra para simular variabilidad entre individuos"
     ],
     "correcta": 1,
     "explicacion": "Son clave para expresión diferencial."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "Un diseño longitudinal toma:",
     "opciones": [
-      "Cultivos independientes solo al punto final",
-      "Lecturas repetidas de una misma genoteca",
+      "Cultivos independientes medidos en el punto final del experimento",
+      "Relecturas técnicas de una genoteca en distintos carriles",
       "Alícuotas de un cultivo a lo largo del tiempo",
-      "Distintas especies mezcladas en un único tiempo"
+      "Muestras de especies distintas reunidas en el mismo punto temporal"
     ],
     "correcta": 2,
     "explicacion": "Permite estudiar dinámica temporal."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "Una limitación de diseños longitudinales por alícuotas es:",
     "opciones": [
-      "El cultivo mantiene exactamente la misma densidad siempre",
-      "No permite detectar cambios temporales de expresión",
-      "El RNA deja de necesitar estabilización",
+      "La densidad celular queda constante aunque se retiren muestras",
+      "El diseño confunde la secuencia temporal con réplicas biológicas",
+      "La estabilización de RNA se vuelve innecesaria tras el primer punto",
       "El volumen del cultivo cambia durante el muestreo"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "En qPCR, Ct significa:",
     "opciones": [
       "Ciclo en el que la fluorescencia supera el umbral",
-      "Fluorescencia final acumulada tras todos los ciclos",
-      "Número total de lecturas de un gen en RNA-Seq",
-      "Concentración absoluta de RNA sin curva estándar"
+      "Fluorescencia acumulada en la meseta final de amplificación",
+      "Conteo normalizado de lecturas asignadas a un gen",
+      "Concentración absoluta inferida sin curva ni estándar"
     ],
     "correcta": 0,
     "explicacion": "Se correlaciona inversamente con la cantidad inicial de molde."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "Un Ct bajo indica:",
     "opciones": [
-      "Menor cantidad inicial de secuencia diana",
+      "Amplificación tardía por baja cantidad inicial de molde",
       "Mayor cantidad inicial de secuencia diana",
-      "Fallo seguro del cebador de qPCR",
-      "Expresión igual a cero del gen diana"
+      "Alta eficiencia de cebador aunque el molde sea escaso",
+      "Ausencia de expresión detectable del gen diana"
     ],
     "correcta": 1,
     "explicacion": "La señal aparece antes porque había más molde."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "Los genes housekeeping se usan como:",
     "opciones": [
-      "Genes diana cuya expresión se espera variable",
-      "Marcadores de lote que cambian entre muestras",
+      "Genes diana seleccionados por respuesta al tratamiento",
+      "Marcadores sensibles a lote para detectar sesgos técnicos",
       "Referencia de expresión relativamente estable",
-      "Controles negativos sin amplificación"
+      "Controles sin molde para estimar contaminación"
     ],
     "correcta": 2,
     "explicacion": "Permiten normalizar cambios de expresión."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "ΔCt representa:",
     "opciones": [
-      "Diferencia de Ct entre dos condiciones",
-      "Fold change calculado como 2^-ΔΔCt",
-      "Ciclo exacto en que empieza la fluorescencia basal",
+      "Diferencia de Ct de una condición frente al calibrador",
+      "Cambio relativo final expresado como 2^-ΔΔCt",
+      "Ciclo en que la fluorescencia abandona la línea basal",
       "Diferencia entre Ct del gen de interés y genes de referencia"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "ΔΔCt compara:",
     "opciones": [
       "Diferencias de ΔCt entre condiciones o tiempos",
-      "Diferencias de Ct crudo sin normalizar",
-      "El valor Ct de un solo gen de referencia",
-      "La pendiente de la curva de fluorescencia en un ciclo"
+      "Diferencias de Ct crudo antes de restar genes de referencia",
+      "El Ct medio de genes housekeeping en una muestra",
+      "La pendiente de la curva de amplificación en fase exponencial"
     ],
     "correcta": 0,
     "explicacion": "Sirve para estimar cambios relativos."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "Elegir el momento de muestreo es crítico porque:",
     "opciones": [
-      "La expresión permanece fija después del estímulo",
+      "El efecto del estímulo se integra igual en cualquier punto temporal",
       "La expresión puede cambiar con el tiempo y perderse el efecto de interés",
-      "Todos los genes responden siempre en el mismo minuto",
-      "El muestreo tardío conserva todos los cambios tempranos"
+      "Los genes de respuesta temprana y tardía alcanzan el pico juntos",
+      "Los cambios tempranos quedan representados por RNA maduro tardío"
     ],
     "correcta": 1,
     "explicacion": "El PDF lo subraya en el ejemplo de IPTG."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Los metadatos de donantes humanos deben incluir:",
     "opciones": [
-      "Solo el identificador interno del tubo",
-      "Únicamente la química de secuenciación usada",
+      "Identificador de tubo y lote como sustitutos de covariables clínicas",
+      "Química de secuenciación y versión del kit como únicos metadatos",
       "Sexo, edad, etnia y relaciones familiares relevantes",
-      "Solo la concentración final de la librería"
+      "Concentración final de librería y número de ciclos de PCR"
     ],
     "correcta": 2,
     "explicacion": "Permiten interpretar y reutilizar datos."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "Para detectar cambios de expresión de dos veces suelen bastar aproximadamente:",
     "opciones": [
-      "Una sola muestra por condición",
-      "10-12 réplicas por condición como mínimo siempre",
-      "Solo réplicas técnicas del mismo RNA",
+      "Una muestra por condición si la profundidad de lectura es alta",
+      "10-12 réplicas por condición como requisito para cualquier cambio",
+      "Réplicas técnicas de una extracción bien cuantificada",
       "3 réplicas por condición"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "Para genes de baja expresión se recomiendan:",
     "opciones": [
       "10-12 réplicas por condición",
-      "3 réplicas por condición aunque el gen sea raro",
-      "Una réplica con mayor profundidad siempre basta",
-      "Solo duplicados técnicos de una misma muestra"
+      "3 réplicas por condición con la misma potencia que genes abundantes",
+      "Una réplica muy profunda para sustituir la variabilidad biológica",
+      "Duplicados técnicos de una misma muestra como estimador principal"
     ],
     "correcta": 0,
     "explicacion": "Se necesita más potencia estadística."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "La potencia estadística aumenta con:",
     "opciones": [
-      "Menor número de réplicas y mayor variabilidad",
+      "Menos réplicas si se compensa con mayor dispersión entre muestras",
       "Mayor número de réplicas y mayor tamaño de efecto",
-      "Menor tamaño de efecto y más ruido experimental",
-      "Eliminar metadatos biológicos relevantes"
+      "Efectos pequeños combinados con más ruido experimental",
+      "Retirar covariables biológicas para simplificar el modelo"
     ],
     "correcta": 1,
     "explicacion": "También depende de la variabilidad dentro de grupo."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "La cantidad de RNA necesaria depende de:",
     "opciones": [
-      "Un valor universal válido para cualquier RNA-Seq",
-      "Solo la marca del secuenciador",
+      "Una cantidad fija independiente del tipo de biblioteca",
+      "La marca del secuenciador como criterio principal",
       "Protocolo, organismo, calidad y profundidad requerida",
-      "Solo el número de genes esperados"
+      "El número de genes esperados sin considerar calidad"
     ],
     "correcta": 2,
     "explicacion": "No hay una cantidad universal."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "La selección de protocolo depende de:",
     "opciones": [
-      "Solo el color del fluoróforo usado",
-      "Solo el formato final FASTQ",
-      "El número de ciclos de qPCR del control",
+      "El fluoróforo elegido para una validación posterior",
+      "El formato FASTQ final independientemente de la molécula inicial",
+      "El Ct de un gen control como único parámetro de diseño",
       "Tipo de RNA, organismo, objetivo y plataforma"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "TruSeq es un flujo de trabajo de:",
     "opciones": [
       "Preparación de genotecas de RNA para Illumina",
-      "Alineamiento estadístico de lecturas a genes",
-      "Normalización por genes housekeeping en qPCR",
-      "Secuenciación directa de RNA con Nanopore"
+      "Alineamiento y cuantificación estadística de lecturas RNA-Seq",
+      "Normalización qPCR basada en genes de referencia",
+      "Lectura directa de RNA nativo en nanoporos"
     ],
     "correcta": 0,
     "explicacion": "Incluye selección/depleción, fragmentación, cDNA y adaptadores."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "Una variante de preparación de genoteca es:",
     "opciones": [
-      "Elegir entre Cy3 y Cy5 para un microarray",
+      "Escoger fluoróforos competitivos para hibridación en microarray",
       "Seleccionar mRNA por poliA o eliminar rRNA",
-      "Agrupar genes por PCA antes de secuenciar",
-      "Mapear lecturas contra el genoma"
+      "Agrupar genes por PCA antes de decidir la profundidad",
+      "Alinear lecturas al genoma como primer paso experimental"
     ],
     "correcta": 1,
     "explicacion": "La elección cambia qué moléculas se secuencian."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "La metatranscriptómica estudia:",
     "opciones": [
-      "DNA genómico de comunidades microbianas",
-      "mRNA de una única línea celular aislada",
+      "DNA comunitario para inferir potencial genético",
+      "mRNA de una línea celular cultivada en monocapa",
       "RNA expresado por comunidades microbianas",
-      "Amplicones virales de un genoma conocido"
+      "Amplicones de marcadores virales en una muestra ambiental"
     ],
     "correcta": 2,
     "explicacion": "Analiza actividad funcional de comunidades."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "En metatranscriptómica suele eliminarse:",
     "opciones": [
-      "mRNA microbiano para perder señal funcional",
-      "Adaptadores de secuenciación después del mapeo",
-      "Genes de baja expresión de interés",
+      "mRNA microbiano para reducir complejidad funcional",
+      "Adaptadores de secuenciación después de cuantificar genes",
+      "Transcritos de baja expresión antes de preparar la biblioteca",
       "rRNA"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "SMARTer puede enriquecer:",
     "opciones": [
       "cDNA de longitud completa",
-      "Fragmentos cortos enriquecidos por tamaño",
-      "Solo lecturas de rRNA abundante",
-      "Amplicones de una región viral concreta"
+      "Fragmentos cortos seleccionados para conteo 3'",
+      "Lecturas de rRNA abundante conservadas como control",
+      "Amplicones dirigidos de una región viral concreta"
     ],
     "correcta": 0,
     "explicacion": "Reduce sesgos de extremos incompletos."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "PacBio es útil para transcriptómica porque:",
     "opciones": [
-      "Sus lecturas cortas evitan distinguir isoformas",
+      "Sus lecturas cortas obligan a ensamblar isoformas por solapamiento",
       "Sus lecturas largas ayudan a capturar isoformas completas",
-      "Solo genera valores Ct para genes diana",
-      "Requiere necesariamente fragmentar todos los transcritos"
+      "Genera valores Ct comparables a qPCR para genes diana",
+      "Requiere fragmentar transcritos antes de inferir exones"
     ],
     "correcta": 1,
     "explicacion": "Facilita resolver transcritos largos y splicing."
@@ -267,8 +267,8 @@
     "id": 23,
     "enunciado": "Oxford Nanopore puede aportar en RNA-Seq:",
     "opciones": [
-      "Solo lectura indirecta tras síntesis obligatoria de cDNA",
-      "Únicamente conteo de ciclos de amplificación",
+      "Lectura indirecta limitada a cDNA amplificado previamente",
+      "Conteo de ciclos de amplificación como salida cuantitativa",
       "Lectura directa de RNA y detección potencial de modificaciones",
       "Hibridación de sondas prefabricadas"
     ],
@@ -279,9 +279,9 @@
     "id": 24,
     "enunciado": "Nascent RNA-Seq estudia:",
     "opciones": [
-      "RNA maduro acumulado durante horas o días",
-      "Fragmentos protegidos por ribosomas",
-      "Transcritos seleccionados por cola poliA para estado estable",
+      "RNA maduro acumulado que integra estabilidad y degradación",
+      "Fragmentos de mRNA protegidos durante traducción activa",
+      "Transcritos poliadenilados usados como señal de estado estable",
       "RNA recién transcrito"
     ],
     "correcta": 3,
@@ -292,9 +292,9 @@
     "enunciado": "Ribo-Seq analiza:",
     "opciones": [
       "Fragmentos de RNA protegidos por ribosomas",
-      "Todo el mRNA maduro sin información de traducción",
-      "RNA naciente recién sintetizado en el núcleo",
-      "Lecturas directas de RNA largo en Nanopore"
+      "mRNA maduro total usado para estimar abundancia estable",
+      "RNA naciente marcado durante elongación transcripcional",
+      "Moléculas largas de RNA leídas directamente por Nanopore"
     ],
     "correcta": 0,
     "explicacion": "Aporta información sobre traducción activa."
@@ -303,10 +303,10 @@
     "id": 26,
     "enunciado": "La compresión de la dinámica de expresión se refiere a:",
     "opciones": [
-      "Que el RNA maduro refleja cambios instantáneos sin retraso",
+      "Que el RNA maduro amplifica cambios transcripcionales instantáneos",
       "Que la abundancia de RNA maduro puede ocultar cambios transcripcionales rápidos",
-      "Que todos los transcritos se degradan a la misma velocidad",
-      "Que el conteo de ribosomas sustituye al RNA naciente"
+      "Que la degradación homogénea hace equivalentes todos los transcritos",
+      "Que los ribosomas aportan una medida directa de transcripción naciente"
     ],
     "correcta": 1,
     "explicacion": "Por eso se estudia RNA naciente."

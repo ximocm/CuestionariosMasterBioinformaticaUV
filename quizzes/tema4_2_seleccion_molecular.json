@@ -4,7 +4,7 @@
     "enunciado": "Una mutacion sinonima es aquella que:",
     "opciones": [
       "No cambia el aminoacido codificado",
-      "Siempre cambia el aminoacido codificado",
+      "Cambia el aminoacido cuando afecta a la primera base del codon",
       "Introduce un codon stop prematuro",
       "Ocurre fuera de una region codificante"
     ],
@@ -52,9 +52,9 @@
     "enunciado": "Un omega mayor que 1 sugiere:",
     "opciones": [
       "Seleccion positiva sobre cambios aminoacidicos",
-      "Que no hay cambios no sinonimos",
-      "Que todas las mutaciones son silenciosas",
-      "Que el alineamiento no tiene codones"
+      "Ausencia de fijaciones no sinonimas en todo el gen",
+      "Predominio absoluto de mutaciones silenciosas",
+      "Un alineamiento nucleotidico no interpretado en codones"
     ],
     "correcta": 0,
     "explicacion": "dN superior a dS indica exceso de fijacion de cambios aminoacidicos respecto a neutralidad."
@@ -64,8 +64,8 @@
     "enunciado": "Los metodos por pares tienen poca potencia para detectar seleccion positiva porque:",
     "opciones": [
       "Promedian sobre todos los sitios y toda la distancia evolutiva",
-      "Separan todos los sitios bajo un omega propio con alta precision",
-      "Aislan automaticamente las ramas sometidas a seleccion",
+      "Asignan omega independiente a cada sitio con alta potencia",
+      "Identifican automaticamente ramas foreground bajo seleccion",
       "Corrigen por recombinacion sin necesidad de filogenia"
     ],
     "correcta": 0,
@@ -77,8 +77,8 @@
     "opciones": [
       "Si algunas ramas tienen omega distinto",
       "Si algunos sitios tienen omega distinto en todas las ramas",
-      "Si solo algunos sitios de una rama concreta tienen omega elevado",
-      "Si todas las ramas comparten obligatoriamente omega = 1"
+      "Si sitios concretos de una rama tienen omega elevado",
+      "Si las ramas se ajustan mejor fijando omega cercano a 1"
     ],
     "correcta": 0,
     "explicacion": "Los modelos de ramas permiten probar cambios de presion selectiva entre linajes.",
@@ -92,7 +92,7 @@
       "Hay posiciones con diferentes clases de omega",
       "Una rama concreta tiene omega distinto del resto",
       "La topologia cambia entre regiones recombinantes",
-      "Todos los sitios comparten necesariamente omega = 1"
+      "Los sitios comparten una clase neutral fija en omega = 1"
     ],
     "correcta": 0,
     "explicacion": "Los modelos de sitios permiten clases conservadas, neutrales y potencialmente positivas entre posiciones."
@@ -102,9 +102,9 @@
     "enunciado": "Los modelos rama-sitio son utiles para detectar:",
     "opciones": [
       "Seleccion positiva en algunos sitios de ramas concretas",
-      "Solo seleccion global en todo el genoma",
-      "Exclusivamente cambios sinonimos",
-      "Solo diferencias de omega entre genes completos sin asignar sitios"
+      "Seleccion global promediada en todo el genoma",
+      "Cambios sinonimos usados como unica senal",
+      "Diferencias de omega entre genes sin localizar sitios"
     ],
     "correcta": 0,
     "explicacion": "Combinan heterogeneidad entre sitios y ramas foreground."

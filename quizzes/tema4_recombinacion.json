@@ -3,10 +3,10 @@
     "id": 1,
     "enunciado": "La recombinacion complica la inferencia filogenetica porque:",
     "opciones": [
-      "Obliga a que todo el genoma comparta una unica genealogia",
+      "Hace que el genoma se ajuste mejor a una genealogia unica",
       "Diferentes regiones del genoma pueden tener historias evolutivas distintas",
-      "Hace que una sola topologia explique por igual todas las ventanas",
-      "Reduce siempre a cero la homoplasia entre regiones"
+      "Hace que una topologia unica parezca adecuada en todas las ventanas",
+      "Reduce la homoplasia aparente al separar regiones"
     ],
     "correcta": 1,
     "explicacion": "Un recombinante es una secuencia mosaico: distintos fragmentos pueden apoyar arboles distintos."
@@ -28,9 +28,9 @@
     "enunciado": "Un virus segmentado como influenza puede generar variacion por:",
     "opciones": [
       "Reassortment de segmentos",
-      "Recombinacion homologica que fusiona todos los segmentos en uno",
-      "Coinfeccion que mantiene siempre juntos los segmentos parentales originales",
-      "Mutacion puntual exclusivamente, sin mezclar segmentos"
+      "Recombinacion homologica que concatena segmentos parentales",
+      "Coinfeccion que conserva asociaciones parentales de segmentos",
+      "Mutacion puntual sin intercambio de segmentos completos"
     ],
     "correcta": 0,
     "explicacion": "En virus segmentados, segmentos completos pueden reordenarse cuando coinfectan variantes distintas."
@@ -41,7 +41,7 @@
     "opciones": [
       "Una posicion donde cambia la afinidad genealogica de una secuencia mosaico",
       "Una posicion donde aumenta la calidad del alineamiento pero no cambia la genealogia",
-      "Un sitio variable aislado que define por si solo todo un clado",
+      "Un sitio variable aislado que marca un clado local",
       "El limite de una ventana elegido al azar sin senal de cambio genealogico"
     ],
     "correcta": 0,
@@ -65,8 +65,8 @@
     "opciones": [
       "Mezcla historias evolutivas y puede simular cambios adaptativos concentrados",
       "Impide que existan sustituciones no sinonimas",
-      "Hace que dS sea siempre cero",
-      "Hace que todos los sitios tengan el mismo omega verdadero"
+      "Reduce dS hasta valores cercanos a cero por ventana",
+      "Homogeneiza omega real entre sitios recombinantes"
     ],
     "correcta": 0,
     "explicacion": "Modelos de seleccion pueden interpretar conflicto filogenetico como exceso de cambios no sinonimos."
@@ -90,9 +90,9 @@
     "enunciado": "MAXCHI usa principalmente:",
     "opciones": [
       "Pruebas chi-cuadrado por ventanas sobre patrones de sustitucion",
-      "Pruebas exactas sobre una sola columna sin ventanas",
+      "Pruebas exactas centradas en columnas individuales",
       "Comparacion de identidades por ventana sin estadistico chi-cuadrado",
-      "Estimacion de puntos de corte usando solo longitudes de rama"
+      "Estimacion de puntos de corte a partir de longitudes de rama"
     ],
     "correcta": 0,
     "explicacion": "MAXCHI busca agrupamientos de sustituciones incompatibles con una historia no recombinante."

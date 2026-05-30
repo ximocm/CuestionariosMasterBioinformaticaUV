@@ -4,9 +4,9 @@
     "enunciado": "Antes de un experimento proteómico hay que considerar:",
     "opciones": [
       "Tipo de muestra, complejidad, contaminantes e instrumentación",
-      "Únicamente la enzima de digestión que se usará",
-      "Solo el modelo de software de búsqueda",
-      "Exclusivamente el número de genes anotados"
+      "Estrategia de digestión y motor de búsqueda, asumiendo muestra ya compatible",
+      "Rango dinámico esperado y base de datos, sin revisar contaminantes",
+      "Número de proteínas anotadas y tipo de marcador cuantitativo previsto"
     ],
     "correcta": 0,
     "explicacion": "Estos factores definen la estrategia analítica."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "La preparación de muestra busca:",
     "opciones": [
-      "Añadir sales y detergentes incompatibles con MS",
+      "Mantener tampones fuertes para preservar complejos antes de ionizar",
       "Concentrar, limpiar, reducir/alquilar, digerir y ajustar medio",
-      "Mantener puentes disulfuro intactos antes de digerir",
-      "Evitar cualquier control de pH o contaminantes"
+      "Conservar puentes disulfuro para mejorar la cobertura de péptidos",
+      "Priorizar rendimiento de extracción aunque aumenten sales residuales"
     ],
     "correcta": 1,
     "explicacion": "El objetivo es hacer la muestra compatible y reproducible."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "Reducir y alquilar cisteínas evita:",
     "opciones": [
-      "El corte de lisina y arginina por tripsina",
-      "La formación de gotitas cargadas en ESI",
+      "Cortes inespecíficos de tripsina en residuos básicos bloqueados",
+      "Supresión de ionización por exceso de grupos tiol libres",
       "Puentes disulfuro y artefactos de tioles reactivos",
-      "La selección de iones por un cuadrupolo"
+      "Cambios de m/z producidos por selección de precursores en Q1"
     ],
     "correcta": 2,
     "explicacion": "Bloquea grupos tiol antes del análisis."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "En bottom-up se requiere:",
     "opciones": [
-      "Analizar siempre proteínas intactas sin corte",
-      "Usar solo imagen MALDI de tejidos",
-      "Omitir la digestión para conservar todos los enlaces peptídicos",
+      "Analizar proteoformas intactas y fragmentarlas sin digestión previa",
+      "Ionizar cortes de tejido por MALDI antes de extraer péptidos",
+      "Separar proteínas completas y conservar sus enlaces peptídicos",
       "Proteólisis para generar péptidos"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "La tripsina corta después de:",
     "opciones": [
       "Lisina y arginina, salvo antes de prolina",
-      "Fenilalanina y tirosina, salvo antes de prolina",
-      "Antes de todos los residuos ácidos",
-      "Al azar en cualquier enlace peptídico"
+      "Fenilalanina, tirosina y triptófano con preferencia hidrofóbica",
+      "Aspartato y glutamato en condiciones de digestión ácida",
+      "Enlaces peptídicos accesibles sin especificidad de residuo"
     ],
     "correcta": 0,
     "explicacion": "Genera péptidos adecuados para MS."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "La tripsina es útil porque:",
     "opciones": [
-      "Genera únicamente iones monocargados para MALDI",
+      "Genera péptidos con extremos ácidos que favorecen ionización negativa",
       "Produce péptidos de tamaño adecuado y carga positiva",
-      "Evita por completo la separación cromatográfica",
-      "Produce siempre proteínas intactas cargadas negativamente"
+      "Reduce la necesidad de cromatografía al generar masas muy uniformes",
+      "Mantiene proteoformas intactas con cargas negativas reproducibles"
     ],
     "correcta": 1,
     "explicacion": "Lys y Arg facilitan ionización positiva."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "La quimiotripsina corta preferentemente:",
     "opciones": [
-      "Lisina y arginina, salvo antes de prolina",
-      "Cisteínas después de la alquilación",
+      "Lisina y arginina en condiciones similares a tripsina",
+      "Cisteínas bloqueadas cuando quedan expuestas tras reducción",
       "Residuos apolares o aromáticos",
-      "El extremo N-terminal de todas las proteínas"
+      "El enlace cercano al extremo N-terminal de proteínas maduras"
     ],
     "correcta": 2,
     "explicacion": "Es una alternativa a tripsina."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "Fraccionar una muestra sirve para:",
     "opciones": [
-      "Aumentar deliberadamente el rango dinámico de la muestra",
-      "Mezclar fracciones para ocultar péptidos minoritarios",
-      "Eliminar la necesidad de ionizar los péptidos",
+      "Concentrar componentes abundantes en una fracción para priorizarlos",
+      "Agrupar péptidos minoritarios con abundantes para estabilizar la señal",
+      "Sustituir la ionización por separación cromatográfica previa",
       "Reducir complejidad antes de la MS"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "El fraccionamiento celular permite:",
     "opciones": [
       "Relacionar proteínas con compartimentos subcelulares",
-      "Separar péptidos por m/z dentro del analizador",
-      "Calcular masa monoisotópica desde la envolvente isotópica",
-      "Fragmentar precursores en una cámara de colisión"
+      "Ordenar péptidos por m/z antes de seleccionar precursores",
+      "Estimar masas monoisotópicas comparando envolventes isotópicas",
+      "Generar fragmentos diagnósticos dentro de una celda de colisión"
     ],
     "correcta": 0,
     "explicacion": "Puede detectar cambios de localización."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "Una inmunoprecipitación de complejos permite:",
     "opciones": [
-      "Medir únicamente la masa exacta de un péptido aislado",
+      "Enriquecer un péptido proteotípico mediante su masa exacta",
       "Estudiar proteínas que interaccionan con una proteína de interés",
-      "Enriquecer proteínas por punto isoeléctrico sin anticuerpo",
-      "Romper todas las interacciones antes de la captura"
+      "Separar proteínas por punto isoeléctrico antes de reconocerlas",
+      "Disociar complejos para capturar subunidades independientes"
     ],
     "correcta": 1,
     "explicacion": "Enriquece subproteomas específicos."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "nanoHPLC trabaja típicamente a:",
     "opciones": [
-      "Flujos de mililitros por minuto",
-      "Flujos de litros por minuto",
+      "Flujos de decenas de microlitros por minuto",
+      "Flujos de varios microlitros por segundo",
       "Flujos de cientos de nL/min",
-      "Flujos de microlitros por segundo"
+      "Flujos de mililitros por hora"
     ],
     "correcta": 2,
     "explicacion": "El PDF menciona 100-300 nL/min."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "Un flujo bajo en electrospray mejora:",
     "opciones": [
-      "La tolerancia a sales sin limpieza de muestra",
-      "La especificidad de corte de la enzima de digestión",
-      "La masa teórica de cada péptido antes de ionizar",
+      "La estabilidad frente a sales residuales en muestras complejas",
+      "La reproducibilidad del corte enzimático durante la digestión",
+      "La masa monoisotópica calculada antes de entrar en la fuente",
       "La sensibilidad de ionización"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "La precolumna en nanoHPLC permite:",
     "opciones": [
       "Retener y lavar muestra antes de la columna analítica",
-      "Fragmentar precursores seleccionados",
-      "Medir frecuencia orbital de iones",
-      "Introducir matriz para ionización MALDI"
+      "Seleccionar precursores y activar fragmentación en MS/MS",
+      "Medir frecuencias orbitales antes de la separación cromatográfica",
+      "Depositar matriz orgánica para cristalizar péptidos"
     ],
     "correcta": 0,
     "explicacion": "Conecta sistema de alto y bajo flujo."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "Un espectrómetro de masas contiene:",
     "opciones": [
-      "Columna de electroforesis, membrana y anticuerpo",
+      "Sistema de separación, celda de captura y anticuerpo",
       "Fuente de ionización, analizador y detector",
-      "Matriz, gel 2D y fluoróforo",
-      "Termociclador, cebadores y polimerasa"
+      "Matriz MALDI, placa de muestra y gel de separación",
+      "Termociclador, cebadores y detector fluorescente"
     ],
     "correcta": 1,
     "explicacion": "Son los tres bloques instrumentales principales."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "MALDI significa:",
     "opciones": [
-      "Mass Analyzer Laser Detection Ionization",
-      "Magnetic Assisted Linear Detector Imaging",
+      "Matrix Analyzer Laser-Driven Ionization",
+      "Mass-Assisted Laser Desorption Imaging",
       "Matrix-Assisted Laser Desorption/Ionization",
-      "Molecular Affinity Labeling and Direct Ionization"
+      "Molecular Affinity Laser Desorption Interface"
     ],
     "correcta": 2,
     "explicacion": "Usa matriz y láser para desorber/ionizar."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "MALDI produce mayoritariamente:",
     "opciones": [
-      "Series extensas de iones con cargas múltiples",
-      "Moléculas neutras sin ionización detectable",
-      "Fragmentos b e y como producto dominante de la fuente",
+      "Distribuciones amplias de estados de carga como ESI",
+      "Especies neutras que dominan la señal registrada",
+      "Series b/y generadas mayoritariamente en la fuente",
       "Iones monocargados"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "ESI requiere:",
     "opciones": [
       "Muestra en solución y alto voltaje",
-      "Matriz cristalina irradiada por láser",
-      "Proteínas inmovilizadas sobre una membrana",
-      "Muestra seca sin campo eléctrico"
+      "Matriz cristalina y pulsos láser sobre una placa",
+      "Proteínas retenidas en membrana antes de ionizar",
+      "Muestra desecada introducida sin campo eléctrico externo"
     ],
     "correcta": 0,
     "explicacion": "Genera gotitas cargadas y después iones gaseosos."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "ESI produce frecuentemente:",
     "opciones": [
-      "Solo iones monocargados como señal principal",
+      "Iones monocargados como señal dominante en moléculas grandes",
       "Iones con múltiples cargas",
-      "Únicamente moléculas neutras sin carga",
-      "Iones reporteros isobáricos como señal de la fuente"
+      "Especies neutras detectadas antes de adquirir carga",
+      "Iones reporteros isobáricos generados durante la ionización"
     ],
     "correcta": 1,
     "explicacion": "Permite observar moléculas grandes a m/z más bajos."
@@ -231,8 +231,8 @@
     "id": 20,
     "enunciado": "Un cuadrupolo actúa como:",
     "opciones": [
-      "Detector que mide únicamente abundancia de electrones",
-      "Cámara de colisión que fragmenta todos los iones",
+      "Detector de electrones secundarios tras impactar el ion",
+      "Celda de colisión que activa los precursores seleccionados",
       "Fuente láser para desorción de la muestra",
       "Filtro de masas por estabilidad de trayectorias"
     ],
@@ -255,7 +255,7 @@
     "id": 22,
     "enunciado": "La movilidad iónica separa por:",
     "opciones": [
-      "Solo masa exacta en vacío",
+      "Masa exacta en ausencia de gas de deriva",
       "Conformación o superficie del ion",
       "Intensidad total del pico cromatográfico",
       "Secuencia de aminoácidos por diferencias de masa"
@@ -267,7 +267,7 @@
     "id": 23,
     "enunciado": "TIMS acumula y eluye iones según:",
     "opciones": [
-      "Solo masa monoisotópica del precursor",
+      "Masa monoisotópica del precursor sin criterio de forma",
       "Tiempo de retención cromatográfico",
       "Movilidad iónica frente a campo eléctrico y gas",
       "Intensidad absoluta del pico MS1"
@@ -279,9 +279,9 @@
     "id": 24,
     "enunciado": "Un espectro de masas muestra:",
     "opciones": [
-      "Tiempo de retención frente a pH",
-      "Cobertura de secuencia frente a longitud proteica",
-      "Fluorescencia frente a ciclo de amplificación",
+      "Tiempo de retención frente a intensidad cromatográfica",
+      "Cobertura de secuencia frente a posición proteica",
+      "Intensidad fluorescente frente a ciclo de adquisición",
       "Intensidad frente a m/z"
     ],
     "correcta": 3,
@@ -292,9 +292,9 @@
     "enunciado": "La envolvente isotópica se debe a:",
     "opciones": [
       "Isótopos naturales de los elementos",
-      "Fragmentación inducida por colisión",
-      "Errores de calibración aleatorios",
-      "Diferentes tiempos de retención cromatográfica"
+      "Fragmentos generados por colisión con masas consecutivas",
+      "Desplazamientos de calibración repetidos en cada barrido",
+      "Elución cromatográfica de un mismo péptido en varios tiempos"
     ],
     "correcta": 0,
     "explicacion": "Varios picos pueden pertenecer al mismo ion."
@@ -303,10 +303,10 @@
     "id": 26,
     "enunciado": "El pico monoisotópico es:",
     "opciones": [
-      "El pico promedio ponderado por todos los isótopos",
+      "El centroide calculado a partir de toda la distribución isotópica",
       "El de composición con isótopos más abundantes y ligeros en proteómica",
-      "El pico más intenso aunque contenga isótopos pesados",
-      "Un fragmento C-terminal generado en MS/MS"
+      "El pico base de la envolvente aunque incluya isótopos pesados",
+      "Un fragmento y usado como referencia de masa en MS/MS"
     ],
     "correcta": 1,
     "explicacion": "Es el pico de masa exacta usada para identificación."
@@ -315,10 +315,10 @@
     "id": 27,
     "enunciado": "La masa promedio es:",
     "opciones": [
-      "La masa del pico monoisotópico más ligero",
-      "La masa de un único fragmento b",
+      "La masa exacta del isotopólogo más ligero observado",
+      "La masa de un fragmento b usado como ion diagnóstico",
       "Un cálculo ponderado por abundancias isotópicas",
-      "La carga calculada por separación entre picos"
+      "La carga inferida a partir de la separación isotópica"
     ],
     "correcta": 2,
     "explicacion": "No necesariamente coincide con un pico experimental."
@@ -327,9 +327,9 @@
     "id": 28,
     "enunciado": "La separación isotópica permite calcular:",
     "opciones": [
-      "El tiempo de retención cromatográfico",
-      "La longitud de la proteína de origen",
-      "La frecuencia de corte de la tripsina",
+      "La anchura cromatográfica del pico extraído",
+      "La masa nominal de la proteína sin conocer el precursor",
+      "La especificidad de corte que generó el péptido",
       "La carga del ion como inversa de la diferencia m/z"
     ],
     "correcta": 3,
@@ -340,9 +340,9 @@
     "enunciado": "La intensidad de un pico depende de:",
     "opciones": [
       "Abundancia y facilidad de ionización",
-      "Solo la masa molecular del péptido",
-      "Solo la carga nominal del ion",
-      "Solo la exactitud de calibración del instrumento"
+      "La masa molecular corregida por el número de aminoácidos básicos",
+      "El estado de carga nominal independientemente de la cantidad presente",
+      "La exactitud de calibración después de convertir m/z en masa"
     ],
     "correcta": 0,
     "explicacion": "No todos los péptidos ionizan igual."
@@ -353,8 +353,8 @@
     "opciones": [
       "Proximidad al valor teórico",
       "Reproducibilidad entre medidas",
-      "Anchura del pico a media altura",
-      "Ausencia total de contaminantes en la muestra"
+      "Anchura de pico usada para calcular poder resolutivo",
+      "Capacidad de eliminar contaminantes durante la adquisición"
     ],
     "correcta": 1,
     "explicacion": "No debe confundirse con exactitud."
@@ -363,10 +363,10 @@
     "id": 31,
     "enunciado": "La exactitud es:",
     "opciones": [
-      "Repetibilidad entre inyecciones",
-      "Anchura del pico a media altura",
+      "Reproducibilidad del valor medido entre inyecciones",
+      "Resolución expresada como anchura a media altura",
       "Proximidad al valor real o teórico",
-      "Número de fragmentos asignados en MS/MS"
+      "Número de fragmentos asignados a un espectro MS/MS"
     ],
     "correcta": 2,
     "explicacion": "Suele expresarse en ppm."
@@ -375,9 +375,9 @@
     "id": 32,
     "enunciado": "FWHM se relaciona con:",
     "opciones": [
-      "Cantidad inicial de muestra inyectada",
-      "Número de cargas del precursor",
-      "Secuencia de aminoácidos deducida de novo",
+      "Cantidad de muestra necesaria para obtener señal MS1",
+      "Separación entre picos isotópicos del precursor",
+      "Longitud de secuencia inferida por diferencias de fragmentos",
       "Resolución de un pico"
     ],
     "correcta": 3,
@@ -388,9 +388,9 @@
     "enunciado": "Un instrumento bien calibrado muestra errores:",
     "opciones": [
       "Centrados alrededor de 0 ppm",
-      "Desplazados siempre hacia +50 ppm",
-      "Separados en dos poblaciones por muestra",
-      "Iguales a la intensidad del pico"
+      "Con un desplazamiento constante hacia valores positivos",
+      "Agrupados por muestra aunque el calibrante sea común",
+      "Proporcionales a la intensidad del pico detectado"
     ],
     "correcta": 0,
     "explicacion": "Un desplazamiento indica sesgo de calibración."
@@ -399,10 +399,10 @@
     "id": 34,
     "enunciado": "En MS/MS, Q2 de un triple cuadrupolo suele ser:",
     "opciones": [
-      "Selector de precursores Q1",
+      "Filtro de precursores situado antes de la colisión",
       "Cámara de colisión",
-      "Analizador de fragmentos Q3",
-      "Fuente de ionización ESI"
+      "Filtro de fragmentos situado después de la colisión",
+      "Interfaz de ionización que genera gotitas cargadas"
     ],
     "correcta": 1,
     "explicacion": "Q1 selecciona precursor y Q3 analiza fragmentos."
@@ -411,10 +411,10 @@
     "id": 35,
     "enunciado": "Los iones b son:",
     "opciones": [
-      "Fragmentos C-terminales",
-      "Iones precursores intactos",
+      "Fragmentos que conservan el extremo C-terminal",
+      "Precursores intactos antes de activación por colisión",
       "Fragmentos N-terminales",
-      "Pérdidas neutras sin extremo definido"
+      "Pérdidas neutras usadas sin asignar un extremo peptídico"
     ],
     "correcta": 2,
     "explicacion": "Se generan por rotura del enlace peptídico."
@@ -423,9 +423,9 @@
     "id": 36,
     "enunciado": "Los iones y son:",
     "opciones": [
-      "Fragmentos N-terminales",
-      "Iones moleculares sin fragmentar",
-      "Aductos de sodio del precursor",
+      "Fragmentos que conservan el extremo N-terminal",
+      "Precursores moleculares seleccionados antes de fragmentar",
+      "Aductos de sodio observados en el espectro MS1",
       "Fragmentos C-terminales"
     ],
     "correcta": 3,
@@ -436,9 +436,9 @@
     "enunciado": "La secuenciación de novo usa:",
     "opciones": [
       "Diferencias de masa entre fragmentos para inferir aminoácidos",
-      "Solo la intensidad total de un pico MS1",
-      "El tiempo de retención cromatográfico",
-      "La cobertura de un genoma de referencia"
+      "La intensidad del precursor como sustituto de la serie de fragmentos",
+      "El tiempo de retención para ordenar aminoácidos sin MS/MS",
+      "Una referencia genómica para traducir automáticamente cada pico"
     ],
     "correcta": 0,
     "explicacion": "Permite deducir secuencia sin búsqueda directa en base de datos."
@@ -447,10 +447,10 @@
     "id": 38,
     "enunciado": "Los picos que se observan en el espectro de la derecha:",
     "opciones": [
-      "Pertenecen a distintos iones",
-      "Pertenecen al mismo ion pero con distintas cargas",
+      "Pertenecen a especies coeluyentes con masas cercanas",
+      "Pertenecen al mismo péptido observado en varios estados de carga",
       "Pertenecen al mismo ion pero con distintos isótopos",
-      "Pertenecen al mismo ion pero con distinto número de protones"
+      "Pertenecen a aductos del mismo ion con diferente catión"
     ],
     "correcta": 2,
     "explicacion": "Los picos pertenecen al mismo ion y forman una envolvente isotopica por la presencia natural de isotopos.",
@@ -475,10 +475,10 @@
     "id": 40,
     "enunciado": "¿Por qué hay varios picos en los espectros?",
     "opciones": [
-      "Porque los compuestos contienen impurezas",
-      "Porque los compuestos contienen modificaciones",
+      "Porque coeluyen especies de baja abundancia no resueltas",
+      "Porque cada molécula aparece con modificaciones parciales",
       "Porque los elementos de los compuestos contienen distintos isótopos",
-      "Porque cada compuesto se ioniza con varias cargas"
+      "Porque un mismo compuesto se detecta simultáneamente en varias cargas"
     ],
     "correcta": 2,
     "explicacion": "Los elementos tienen isotopos naturales y generan varios picos para una misma molecula.",
@@ -489,10 +489,10 @@
     "id": 41,
     "enunciado": "¿Por qué la separación entre picos es distinta en los dos espectros?",
     "opciones": [
-      "Porque el compuesto A tiene más contaminantes",
+      "Porque el compuesto A contiene una envolvente isotópica más ancha",
       "Porque la carga de los 2 compuestos es distinta",
-      "Porque la masa de los dos compuestos es distinta",
-      "Porque cada compuesto tiene un patrón de picos específico"
+      "Porque la masa neutra cambia la distancia entre isótopos en m/z",
+      "Porque cada compuesto contiene proporciones isotópicas no comparables"
     ],
     "correcta": 1,
     "explicacion": "La separacion entre picos isotopicos en m/z depende de la carga: a mayor carga, menor separacion.",

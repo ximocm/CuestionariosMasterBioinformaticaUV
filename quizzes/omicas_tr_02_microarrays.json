@@ -4,9 +4,9 @@
     "enunciado": "Un microarray es:",
     "opciones": [
       "Una superficie sólida con sondas inmovilizadas",
-      "Una reacción en solución con cebadores libres",
-      "Un detector que secuencia cada molécula híbrida",
-      "Un gel donde las sondas migran por tamaño"
+      "Una mezcla de sondas libres que hibridan en fase líquida",
+      "Un sistema que lee bases de cada molécula unida a la sonda",
+      "Una matriz de gel donde los fragmentos se separan por tamaño"
     ],
     "correcta": 0,
     "explicacion": "Las sondas detectan moléculas complementarias o ligandos."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "Los cDNA microarrays detectan:",
     "opciones": [
-      "Variantes de un único nucleótido sin medir expresión",
+      "Genotipos alélicos mediante sondas específicas de SNP",
       "Expresión génica mediante hibridación con cDNA de muestras",
-      "Interacciones proteína-proteína con anticuerpos inmovilizados",
-      "Abundancia de metabolitos por espectrometría de masas"
+      "Interacciones proteína-proteína usando ligandos inmovilizados",
+      "Metabolitos marcados detectados por espectrometría de masas"
     ],
     "correcta": 1,
     "explicacion": "El mRNA se retrotranscribe a cDNA."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "Los miRNA microarrays usan sondas contra:",
     "opciones": [
-      "Exones largos de mRNAs codificantes",
-      "Variantes SNP del genoma nuclear",
+      "Regiones exónicas comunes de transcritos codificantes",
+      "Alelos de SNPs presentes en DNA genómico",
       "Secuencias específicas de microRNA",
-      "Proteínas fusionadas a GST"
+      "Proteínas recombinantes fusionadas a GST"
     ],
     "correcta": 2,
     "explicacion": "Permiten estudiar RNAs pequeños reguladores."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "La retrotranscripción requiere:",
     "opciones": [
-      "DNasa para eliminar DNA contaminante",
-      "RNA polimerasa para sintetizar RNA nuevo",
-      "DNA ligasa para unir adaptadores al cDNA",
+      "DNA polimerasa dependiente de DNA para amplificar el producto",
+      "RNA polimerasa para generar una copia de RNA marcada",
+      "DNA ligasa para circularizar moléculas antes de hibridar",
       "Transcriptasa inversa"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "En eucariotas se usan cebadores oligo(dT) porque:",
     "opciones": [
       "El mRNA tiene cola poliA",
-      "Todo el rRNA tiene una cola poliA más larga",
-      "La transcriptasa inversa solo reconoce timinas",
-      "El DNA genómico aporta una región poliA universal"
+      "El rRNA maduro se enriquece por colas poliA largas",
+      "La transcriptasa inversa inicia preferentemente en timinas",
+      "El DNA genómico ofrece tramos poliA comunes a genes expresados"
     ],
     "correcta": 0,
     "explicacion": "El oligo(dT) hibrida con la cola poliA."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "La RNasa H se usa para:",
     "opciones": [
-      "Degradar el cDNA recién sintetizado",
+      "Eliminar la hebra de cDNA para recuperar RNA marcado",
       "Degradar el RNA del híbrido cDNA-RNA",
-      "Añadir fluoróforos Cy3 y Cy5 al cDNA",
-      "Sintetizar la segunda cadena sin eliminar RNA"
+      "Incorporar Cy3 o Cy5 durante la reacción de marcaje",
+      "Sintetizar la segunda cadena conservando intacto el RNA molde"
     ],
     "correcta": 1,
     "explicacion": "Permite obtener cDNA de cadena sencilla."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "El mRNA bacteriano dificulta la retrotranscripción con oligo(dT) porque:",
     "opciones": [
-      "Siempre posee una cola poliA más larga que el mRNA eucariota",
-      "No puede convertirse a cDNA por transcriptasa inversa",
+      "Posee colas poliA estables que enriquecen también rRNA",
+      "Requiere polimerasas bacterianas para convertirse en cDNA",
       "Normalmente no tiene cola poliA",
-      "Solo se expresa como RNA circular no hibridable"
+      "Se encuentra mayoritariamente circularizado y no accesible a cebadores"
     ],
     "correcta": 2,
     "explicacion": "Se recurre a hexámeros aleatorios o poliadenilación artificial."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "Los hexámeros aleatorios permiten:",
     "opciones": [
-      "Unirse solo a la cola poliA del mRNA eucariota",
-      "Retrotranscribir únicamente el extremo 3' del RNA",
-      "Capturar solo transcritos cuyo gen ya tiene sonda",
+      "Iniciar preferentemente en transcritos con cola poliA larga",
+      "Retrotranscribir preferentemente el extremo 3' del RNA",
+      "Seleccionar transcritos después de saber qué sondas habrá en el chip",
       "Iniciar retrotranscripción en múltiples puntos del RNA"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "El primer microarray publicado en 1995 estudiaba:",
     "opciones": [
       "Genes de Arabidopsis en una placa de 96 pocillos",
-      "Todos los miRNAs humanos en chips de alta densidad",
-      "SNPs humanos para estudios GWAS",
-      "Proteínas purificadas fusionadas a GST"
+      "Un panel de miRNAs humanos en una plataforma de oligonucleótidos",
+      "SNPs humanos comunes para asociación genómica",
+      "Proteínas recombinantes inmovilizadas para ensayos funcionales"
     ],
     "correcta": 0,
     "explicacion": "El PDF lo cita como ejemplo histórico."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "La fabricación fotolitográfica de sondas usa:",
     "opciones": [
-      "Impresión mecánica de cDNA ya sintetizado sobre vidrio",
+      "Depositar clones de cDNA previamente amplificados sobre vidrio",
       "Bloqueo/desbloqueo selectivo para añadir nucleótidos",
-      "Depositar bolitas barcoded al azar en pocillos",
-      "Ligación de adaptadores a RNAs pequeños"
+      "Distribuir bolitas barcoded en posiciones identificadas por imagen",
+      "Ligar adaptadores a RNAs pequeños antes de hibridarlos"
     ],
     "correcta": 1,
     "explicacion": "Se construyen oligos en posiciones definidas."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Cy3 y Cy5 se usan para:",
     "opciones": [
-      "Detectar biotina con estreptavidina",
-      "Fabricar sondas por fotolitografía",
+      "Detectar cDNA biotinilado mediante estreptavidina marcada",
+      "Activar ciclos de síntesis fotolitográfica de sondas",
       "Marcar dos muestras con fluoróforos distintos",
-      "Digerir el RNA del híbrido cDNA-RNA"
+      "Eliminar RNA de híbridos cDNA-RNA durante la preparación"
     ],
     "correcta": 2,
     "explicacion": "Permiten comparar expresión por color e intensidad."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "En un microarray de dos colores, amarillo suele indicar:",
     "opciones": [
-      "Expresión solo de la muestra marcada en verde",
-      "Expresión solo de la muestra marcada en rojo",
-      "Ausencia total de hibridación en ambas muestras",
+      "Predominio de la señal verde con baja contribución roja",
+      "Predominio de la señal roja con baja contribución verde",
+      "Fondo bajo tras corregir ambos canales",
       "Expresión en ambas muestras"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "El marcaje con biotina se detecta con:",
     "opciones": [
       "Estreptavidina o avidina acoplada a señal",
-      "Cy3 y Cy5 como par de fluoróforos competitivo",
-      "Transcriptasa inversa acoplada a señal",
-      "RNasa H marcada para reconocer híbridos"
+      "Un par Cy3/Cy5 incorporado en muestras competitivas",
+      "Transcriptasa inversa usada como detector del híbrido",
+      "RNasa H marcada que reconoce complejos cDNA-RNA"
     ],
     "correcta": 0,
     "explicacion": "Estas moléculas se unen fuertemente a biotina."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "Un microarray de genoma humano completo permite:",
     "opciones": [
-      "Medir un único gen por reacción",
+      "Medir genes seleccionados en reacciones independientes",
       "Analizar simultáneamente miles de genes",
-      "Secuenciar transcritos desconocidos sin sondas",
-      "Detectar proteínas sin usar anticuerpos ni ligandos"
+      "Descubrir transcritos no representados en el diseño de sondas",
+      "Detectar proteínas directamente a partir de hibridación de cDNA"
     ],
     "correcta": 1,
     "explicacion": "El PDF menciona plataformas con decenas de miles de sondas."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "BeadArray en R sirve para:",
     "opciones": [
-      "Diseñar sondas de cDNA antes de fabricarlas",
-      "Realizar la hibridación física en el chip",
+      "Seleccionar sondas antes de producir la matriz de bolitas",
+      "Ejecutar la hibridación física y los lavados del chip",
       "Procesar imágenes y datos de microarrays de bolitas",
-      "Sintetizar cDNA mediante retrotranscripción"
+      "Generar cDNA marcado a partir de RNA total"
     ],
     "correcta": 2,
     "explicacion": "Convierte señal de imagen en datos de expresión."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "Un SNP chip se usa para:",
     "opciones": [
-      "Cuantificar expresión por cDNA hibridado",
-      "Medir unión proteína-proteína en un chip funcional",
-      "Determinar regiones de DNA unidas a histonas",
+      "Cuantificar abundancia de transcritos por cDNA marcado",
+      "Medir interacciones proteína-proteína en matrices funcionales",
+      "Mapear regiones de cromatina enriquecidas por ChIP",
       "Genotipar variantes de un único nucleótido"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "En microarrays Infinium, heterocigotos pueden verse como:",
     "opciones": [
       "Señal combinada de dos colores",
-      "Solo señal de un alelo homocigoto",
-      "Ausencia de señal en ambos canales",
-      "Un patrón imposible de distinguir de fallo de hibridación"
+      "Señal dominante de un único alelo homocigoto",
+      "Fondo bajo en los dos canales alélicos",
+      "Patrón similar a una sonda fallida sin clustering"
     ],
     "correcta": 0,
     "explicacion": "El PDF menciona verde, rojo y amarillo."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "Los protein microarrays funcionales estudian:",
     "opciones": [
-      "Expresión de mRNA mediante cDNA marcado",
+      "Hibridación de cDNA para perfiles de expresión génica",
       "Interacciones proteína-proteína, proteína-DNA, proteína-fármaco y otras",
-      "Genotipado de SNPs mediante sondas alélicas",
-      "Metilación del DNA tras conversión con bisulfito"
+      "Genotipado alélico mediante sondas específicas de SNP",
+      "Metilación de DNA tras conversión o enriquecimiento"
     ],
     "correcta": 1,
     "explicacion": "Las proteínas inmovilizadas actúan como sondas."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "La etiqueta GST en protein chips ayuda a:",
     "opciones": [
-      "Marcar cDNA con Cy3 y Cy5",
-      "Hibridar RNAs a sondas de microRNA",
+      "Diferenciar muestras de cDNA mediante fluoróforos",
+      "Capturar RNAs pequeños con sondas complementarias",
       "Purificar proteínas mediante unión a glutatión",
-      "Detectar biotina con estreptavidina"
+      "Revelar biotina mediante estreptavidina marcada"
     ],
     "correcta": 2,
     "explicacion": "Se fusiona a proteínas expresadas para facilitar purificación."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "RIP-chip o RIP-Seq se orienta a:",
     "opciones": [
-      "Cuantificar todos los mRNAs por hibridación de cDNA",
-      "Genotipar SNPs con sondas alélicas",
-      "Medir interacción proteína-DNA en un protein chip",
+      "Perfilar expresión global sin inmunoprecipitación previa",
+      "Genotipar variantes usando sondas específicas de alelo",
+      "Detectar unión proteína-DNA con proteínas inmovilizadas",
       "Identificar RNAs asociados a proteínas de unión a RNA"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "ChIP-on-chip combina:",
     "opciones": [
       "Inmunoprecipitación de cromatina y microarrays",
-      "Retrotranscripción de mRNA y cDNA arrays",
-      "Protein chips funcionales y detección de ligandos",
-      "SNP chips y genotipado alélico"
+      "Retrotranscripción de mRNA seguida de arrays de expresión",
+      "Matrices de proteínas y detección de ligandos unidos",
+      "SNP chips con llamadas de genotipo alélico"
     ],
     "correcta": 0,
     "explicacion": "Permite estudiar regiones de DNA unidas a una proteína."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "Una limitación de ChIP-chip es que:",
     "opciones": [
-      "Permite descubrir regiones sin sondas diseñadas",
+      "Detecta regiones nuevas aunque no estén representadas por sondas",
       "Requiere conocer y diseñar sondas de las regiones a analizar",
-      "No necesita anticuerpo para enriquecer cromatina",
-      "Mide expresión de mRNA sin DNA asociado a proteínas"
+      "Sustituye el enriquecimiento por anticuerpo por hibridación directa",
+      "Mide mRNA asociado a proteínas sin recuperar DNA cromatínico"
     ],
     "correcta": 1,
     "explicacion": "La secuenciación redujo esta dependencia."

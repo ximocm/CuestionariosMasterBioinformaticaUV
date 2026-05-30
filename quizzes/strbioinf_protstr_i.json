@@ -3,8 +3,8 @@
     "id": 1,
     "enunciado": "Las proteínas se describen en las diapositivas como:",
     "opciones": [
-      "Cadenas de aminoácidos que permanecen siempre extendidas y sin función",
-      "Complejos formados necesariamente por varias cadenas idénticas",
+      "Cadenas aminoacídicas que adquieren función al permanecer extendidas",
+      "Complejos formados por subunidades idénticas como estado general",
       "Polímeros lineales de aminoácidos que se pliegan en estructuras 3D funcionales",
       "Moléculas sin enlaces peptídicos regulares"
     ],
@@ -15,9 +15,9 @@
     "id": 2,
     "enunciado": "El enlace peptídico limita la conformación de una proteína porque:",
     "opciones": [
-      "Es un enlace iónico reversible entre cadenas laterales",
-      "Rota libremente alrededor de C-N como un enlace simple",
-      "Sólo aparece dentro de hélices alfa y láminas beta",
+      "Actúa como interacción iónica reversible entre cadenas laterales",
+      "Permite rotación libre C-N equivalente a un enlace simple",
+      "Aparece de forma característica en hélices alfa y láminas beta",
       "Tiene carácter parcialmente doble y define estructuras planares"
     ],
     "correcta": 3,
@@ -87,7 +87,7 @@
     "id": 8,
     "enunciado": "La principal fuerza conductora del plegamiento de proteínas globulares es:",
     "opciones": [
-      "La formación obligatoria de puentes disulfuro en todas las proteínas",
+      "La formación de puentes disulfuro como requisito general",
       "El efecto hidrofóbico",
       "La repulsión entre enlaces peptídicos planares",
       "La atracción universal entre residuos cargados opuestos"
@@ -99,7 +99,7 @@
     "id": 9,
     "enunciado": "En proteínas de membrana, la lógica del efecto hidrofóbico se invierte en parte porque:",
     "opciones": [
-      "Los residuos polares siempre quedan expuestos al núcleo lipídico",
+      "Los residuos polares quedan favorecidos en el núcleo lipídico",
       "Las hélices de membrana carecen de interacciones de van der Waals",
       "Los residuos hidrofóbicos pueden quedar expuestos al entorno lipídico",
       "El entorno de membrana favorece superficies externas cargadas"
@@ -135,10 +135,10 @@
     "id": 12,
     "enunciado": "El experimento de Anfinsen demostró que:",
     "opciones": [
-      "La estructura nativa requiere siempre una plantilla externa",
+      "La estructura nativa depende necesariamente de una plantilla externa",
       "La secuencia puede contener la información necesaria para alcanzar la estructura nativa",
       "La secuencia pierde toda información al desnaturalizarse",
-      "Sólo las chaperonas determinan el plegamiento final"
+      "Las chaperonas determinan por sí solas el plegamiento final"
     ],
     "correcta": 1,
     "explicacion": "La ribonucleasa podía recuperar actividad tras desnaturalización y renaturalización."
@@ -172,8 +172,8 @@
     "enunciado": "Las proteínas intrínsecamente desordenadas rompen el paradigma clásico porque:",
     "opciones": [
       "Pueden ser funcionales sin una estructura 3D fija única",
-      "Siempre carecen de función biológica medible",
-      "Sólo funcionan cuando forman cristales ordenados",
+      "Carecen de actividad biológica por no tener un fold único",
+      "Funcionan al formar redes cristalinas ordenadas",
       "Adoptan una única conformación rígida antes de unirse"
     ],
     "correcta": 0,
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "Los dominios proteicos son importantes porque:",
     "opciones": [
-      "Son segmentos siempre sin estructura estable",
+      "Son segmentos definidos por ausencia estable de estructura",
       "Actúan como unidades estructurales, funcionales y evolutivas",
-      "Sólo aparecen en proteínas multiméricas",
+      "Aparecen principalmente como elementos de proteínas multiméricas",
       "Impiden la evolución modular de nuevas funciones"
     ],
     "correcta": 1,
@@ -198,7 +198,7 @@
       "Medir directamente movimientos rápidos en solución",
       "Secuenciar aminoácidos de proteínas desconocidas",
       "Determinar estructuras 3D de proteínas y complejos cristalizables",
-      "Inferir estructura secundaria sin cristal ni difracción"
+      "Inferir estructura secundaria sin obtener cristales ni difracción"
     ],
     "correcta": 2,
     "explicacion": "Es una técnica experimental central en estructura terciaria."
@@ -209,7 +209,7 @@
     "opciones": [
       "No puede generar mapas de densidad electrónica",
       "No permite estudiar complejos cristalizables",
-      "Requiere siempre proteínas completamente desordenadas",
+      "Requiere proteínas completamente desordenadas para cristalizar",
       "Aporta poca información dinámica directa"
     ],
     "correcta": 3,
@@ -268,7 +268,7 @@
     "enunciado": "La bioinformática participa en la determinación estructural mediante:",
     "opciones": [
       "Procesamiento de datos experimentales, validación y predicción de estructuras",
-      "Sustituir por completo la recogida de datos experimentales",
+      "Reemplazar la recogida experimental por modelos sin validación",
       "Convertir secuencias en cristales aptos para difracción",
       "Eliminar la necesidad de validar modelos estructurales"
     ],
@@ -279,10 +279,10 @@
     "id": 24,
     "enunciado": "La validación estructural evalúa, entre otros aspectos:",
     "opciones": [
-      "Sólo el número de publicaciones que citan la estructura",
+      "El número de publicaciones que citan la estructura",
       "Ángulos diedros, choques, accesibilidad y estereoquímica",
       "La especie de origen sin revisar coordenadas",
-      "Únicamente el tamaño total de la proteína"
+      "El tamaño total de la proteína como métrica principal"
     ],
     "correcta": 1,
     "explicacion": "Sirve para detectar modelos físicamente improbables."
@@ -292,7 +292,7 @@
     "enunciado": "El alineamiento estructural busca:",
     "opciones": [
       "Ordenar secuencias por identidad global",
-      "Comparar sólo masas moleculares de proteínas",
+      "Comparar masas moleculares como proxy de plegamiento",
       "Equivalencias entre residuos basadas en criterios geométricos",
       "Medir expresión génica de dominios homólogos"
     ],
@@ -305,7 +305,7 @@
     "opciones": [
       "Secuencias idénticas con estructura ya conocida",
       "Comparar proteínas sin coordenadas 3D",
-      "Detectar únicamente motivos de secuencia cortos",
+      "Detectar motivos de secuencia cortos sin coordenadas",
       "Homólogos remotos y análogos estructurales sin similitud clara de secuencia"
     ],
     "correcta": 3,
@@ -327,7 +327,7 @@
     "id": 28,
     "enunciado": "Una variante del alineamiento estructural es:",
     "opciones": [
-      "Alineamiento sólo por identidad de secuencia",
+      "Alineamiento basado en identidad global de secuencia",
       "Alineamiento local, flexible o múltiple",
       "Clasificación jerárquica SCOP",
       "Validación estereoquímica del modelo"
@@ -339,10 +339,10 @@
     "id": 29,
     "enunciado": "El espacio de folds proteicos naturales se considera:",
     "opciones": [
-      "Tan grande como todas las secuencias posibles",
-      "Uniformemente poblado por todas las familias",
+      "Comparable en tamaño al espacio de todas las secuencias posibles",
+      "Poblado de forma homogénea por todas las familias",
       "Relativamente pequeño y con población de secuencias muy desigual",
-      "Limitado sólo a proteínas de membrana"
+      "Restringido principalmente a proteínas de membrana"
     ],
     "correcta": 2,
     "explicacion": "Se estima que hay muchos menos folds que secuencias posibles."
@@ -351,8 +351,8 @@
     "id": 30,
     "enunciado": "Secuencias muy similares suelen:",
     "opciones": [
-      "Adoptar siempre folds no relacionados",
-      "Perder cualquier similitud estructural",
+      "Adoptar folds no relacionados pese a conservar secuencia",
+      "Perder similitud estructural al acumular cambios sinónimos",
       "Requerir distintas clases CATH por definición",
       "Plegarse en la misma estructura 3D"
     ],
@@ -365,7 +365,7 @@
     "opciones": [
       "Homología remota o convergencia evolutiva",
       "Identidad de secuencia necesariamente alta",
-      "Errores de alineamiento estructural únicamente",
+      "Errores de alineamiento estructural como explicación principal",
       "Ausencia total de restricciones físicas"
     ],
     "correcta": 0,
@@ -377,8 +377,8 @@
     "opciones": [
       "La misma secuencia casi idéntica",
       "El mismo origen evolutivo aunque la similitud de secuencia sea baja",
-      "Sólo el mismo contenido de hélices y láminas",
-      "Ausencia de cualquier indicio evolutivo"
+      "El mismo contenido secundario sin relación evolutiva",
+      "Ausencia de indicios evolutivos compartidos"
     ],
     "correcta": 1,
     "explicacion": "Superfamily implica homología."
@@ -387,10 +387,10 @@
     "id": 33,
     "enunciado": "En SCOP, la categoría family exige:",
     "opciones": [
-      "Sólo parecido de arquitectura global",
+      "Parecido de arquitectura global sin similitud clara",
       "Convergencia estructural sin homología",
       "Clara similitud de secuencia",
-      "Únicamente pertenecer a la misma clase secundaria"
+      "Pertenecer a la misma clase secundaria como único criterio"
     ],
     "correcta": 2,
     "explicacion": "Family es un nivel más cercano que superfamily."

@@ -4,9 +4,9 @@
     "enunciado": "La transcriptómica single-cell permite:",
     "opciones": [
       "Estudiar heterogeneidad que se pierde en muestras promedio",
-      "Obtener solo una expresión promedio del tejido completo",
-      "Eliminar la necesidad de amplificar RNA de baja cantidad",
-      "Medir únicamente genes housekeeping por célula"
+      "Estimar una señal promedio tras mezclar todos los tipos celulares",
+      "Evitar la amplificación al trabajar con RNA abundante por célula",
+      "Restringir la medición a genes de referencia estables"
     ],
     "correcta": 0,
     "explicacion": "Analiza célula a célula en vez de mezclar todo el tejido."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "Un método para aislar células individuales es:",
     "opciones": [
-      "UMI incorporada a cada molécula",
+      "Incorporación de UMI a moléculas antes de amplificar",
       "Micromanipulación",
-      "Reducción dimensional con t-SNE",
-      "Índice de muestra para multiplexar librerías"
+      "Reducción dimensional para separar clusters celulares",
+      "Indexación de muestras para mezclar bibliotecas"
     ],
     "correcta": 1,
     "explicacion": "Permite seleccionar células concretas, aunque con bajo rendimiento."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "La microdisección por captura láser sirve para:",
     "opciones": [
-      "Encapsular células en gotas con perlas barcoded",
-      "Asignar lecturas a moléculas originales",
+      "Encapsular células con perlas barcoded en emulsión",
+      "Asignar lecturas amplificadas a moléculas originales",
       "Aislar células o regiones específicas de un tejido",
-      "Agrupar células por similitud transcriptómica"
+      "Agrupar células después de reducir dimensionalidad"
     ],
     "correcta": 2,
     "explicacion": "Es útil cuando importa el contexto espacial."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "La microfluídica con válvulas permite:",
     "opciones": [
-      "Depositar células en pocillos abiertos sin canales",
-      "Disecar regiones tisulares con láser",
-      "Etiquetar moléculas por rondas split-and-pool",
+      "Depositar células en cavidades abiertas de una placa",
+      "Recortar regiones tisulares guiadas por microscopía láser",
+      "Generar barcodes combinatorios por rondas split-and-pool",
       "Controlar y procesar células en canales miniaturizados"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "La microfluídica con gotitas busca:",
     "opciones": [
       "Encapsular células individuales con reactivos",
-      "Depositar células en cavidades fijas de una placa",
-      "Seleccionar regiones tisulares con un láser",
-      "Visualizar clusters después del análisis"
+      "Depositar células en nanopocillos sellados por membrana",
+      "Seleccionar zonas de tejido antes de disociar células",
+      "Representar clusters tras normalización y PCA"
     ],
     "correcta": 0,
     "explicacion": "Cada gotita funciona como microreactor."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "Los nanopocillos en single-cell permiten:",
     "opciones": [
-      "Encapsular células en emulsiones con perlas",
+      "Formar emulsiones con célula y perla en cada gota",
       "Depositar células individuales en cavidades separadas",
-      "Etiquetar núcleos mediante rondas split-and-pool",
-      "Asignar SNPs a moléculas por UMI"
+      "Etiquetar células intactas por rondas combinatorias",
+      "Asignar variantes a moléculas usando identificadores moleculares"
     ],
     "correcta": 1,
     "explicacion": "Facilitan procesar muchas células en paralelo."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "Un problema de scRNA-Seq es:",
     "opciones": [
-      "Gran abundancia de RNA que evita amplificación",
-      "Ausencia de ruido técnico entre células",
+      "Cantidad de RNA suficiente para evitar pasos de amplificación",
+      "Variación técnica despreciable frente a diferencias biológicas",
       "La baja cantidad de RNA por célula",
-      "Expresión idéntica de todos los genes en cada célula"
+      "Perfiles de expresión equivalentes entre células del mismo tejido"
     ],
     "correcta": 2,
     "explicacion": "Obliga a amplificar y aumenta ruido técnico."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "Los dropouts son:",
     "opciones": [
-      "Genes realmente ausentes de esa célula",
-      "Duplicados de PCR identificados por UMI",
-      "Células descartadas por baja calidad",
+      "Genes biológicamente apagados en una célula concreta",
+      "Copias de PCR colapsadas por compartir UMI",
+      "Células eliminadas por baja complejidad de biblioteca",
       "Genes presentes pero no detectados por limitaciones técnicas"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "El transcriptional burst describe:",
     "opciones": [
       "Cambios rápidos y pulsátiles de expresión génica",
-      "Expresión estable y constante de todos los genes",
-      "Genes no detectados por baja captura técnica",
-      "Duplicación de moléculas durante PCR"
+      "Expresión constitutiva que suaviza diferencias célula a célula",
+      "Ceros de expresión causados por captura incompleta",
+      "Duplicación de moléculas durante ciclos de PCR"
     ],
     "correcta": 0,
     "explicacion": "La fijación temporal es importante para capturarlos."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "InDrop encapsula:",
     "opciones": [
-      "Nanopocillos sellados por membrana semipermeable",
+      "Nanopocillos sellados para retener células individuales",
       "Células, hidrogel con barcodes y reactivos de retrotranscripción",
-      "Rondas de barcoding combinatorial sin gotitas",
-      "Células seleccionadas manualmente con micropipeta"
+      "Rondas de barcoding combinatorio sin encapsulación inicial",
+      "Células seleccionadas por micromanipulación manual"
     ],
     "correcta": 1,
     "explicacion": "Permite etiquetar mRNA por célula."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Un barcode celular identifica:",
     "opciones": [
-      "La molécula original antes de PCR",
-      "La muestra multiplexada de procedencia",
+      "La molécula original marcada antes de amplificar",
+      "La muestra multiplexada a la que pertenece la biblioteca",
       "La célula de origen de las moléculas de RNA",
-      "El gen al que se alineó la lectura"
+      "El gen o transcrito al que se asignó la lectura"
     ],
     "correcta": 2,
     "explicacion": "Todas las moléculas de una misma célula comparten etiqueta celular."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "Un índice de muestra identifica:",
     "opciones": [
-      "La molécula original de RNA",
-      "La célula individual de origen",
-      "El cluster de t-SNE asignado",
+      "La molécula de RNA previa a duplicación por PCR",
+      "La célula individual capturada en una partición",
+      "El cluster obtenido tras reducción dimensional",
       "La muestra de procedencia"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "Seq-Well usa:",
     "opciones": [
       "Nanopocillos con bolitas barcoded y membranas semipermeables",
-      "Gotas de emulsión con perlas de gel",
-      "Micromanipulación manual de células aisladas",
-      "Rondas de split-and-pool combinatorial"
+      "Gotas de emulsión con perlas de gel barcoded",
+      "Selección manual de células con micropipeta",
+      "Rondas combinatorias de split-and-pool"
     ],
     "correcta": 0,
     "explicacion": "La lisis y retrotranscripción ocurren en los pocillos."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "10x Genomics usa GEMs, que son:",
     "opciones": [
-      "Nanopocillos con membrana semipermeable",
+      "Nanopocillos físicos cubiertos por membrana",
       "Gel Bead-in-Emulsion partitions",
-      "Células recogidas por captura láser",
-      "Índices de muestra añadidos tras la PCR"
+      "Regiones tisulares aisladas por captura láser",
+      "Índices de muestra añadidos después de PCR"
     ],
     "correcta": 1,
     "explicacion": "Encapsulan célula, reactivos y perla con barcode."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "Una UMI sirve para:",
     "opciones": [
-      "Identificar la célula de origen de todas las lecturas",
-      "Indicar la muestra multiplexada de procedencia",
+      "Etiquetar la célula de procedencia de las moléculas",
+      "Indicar de qué muestra multiplexada procede la biblioteca",
       "Distinguir moléculas originales de duplicados de PCR",
-      "Definir el tipo celular de un cluster"
+      "Definir automáticamente el tipo celular de un cluster"
     ],
     "correcta": 2,
     "explicacion": "Ayuda a corregir sesgos de amplificación."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "Si varias lecturas con la misma UMI comparten un SNP:",
     "opciones": [
-      "Demuestra que proceden de moléculas independientes",
-      "Identifica necesariamente la muestra de origen",
-      "Indica que el gen está diferencialmente expresado",
+      "Demuestra moléculas independientes con la misma variante",
+      "Permite asignar la lectura a una muestra multiplexada",
+      "Prueba que el gen cambia entre tipos celulares",
       "El SNP es más creíble que si aparece en una sola lectura"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "SeekGene es:",
     "opciones": [
       "Una plataforma de single-cell basada en microfluídica/barcoding",
-      "Un algoritmo de visualización tipo t-SNE",
-      "Un criterio de filtrado de células de baja calidad",
-      "Un método de captura láser de regiones tisulares"
+      "Un método de reducción dimensional para visualizar células",
+      "Un umbral de control de calidad para filtrar células",
+      "Una técnica de microdisección láser de tejido"
     ],
     "correcta": 0,
     "explicacion": "El PDF la menciona junto a otros métodos comerciales."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "SPLIT-seq se basa en:",
     "opciones": [
-      "Gotas de emulsión con una perla por célula",
+      "Particiones en emulsión con perlas barcoded",
       "Rondas de split-and-pool para barcoding combinatorial",
-      "Nanopocillos físicos con membrana semipermeable",
-      "Micromanipulación manual de células individuales"
+      "Nanopocillos físicos cubiertos por membrana",
+      "Aislamiento manual de células individuales"
     ],
     "correcta": 1,
     "explicacion": "No depende de encapsular cada célula desde el inicio."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "El control de calidad en scRNA-Seq revisa:",
     "opciones": [
-      "Solo la posición de los clusters en t-SNE",
-      "La asignación funcional de marcadores celulares",
+      "La posición de clusters tras reducción dimensional",
+      "Marcadores usados después para anotar tipos celulares",
       "Lecturas, genes detectados, UMIs y células de baja calidad",
-      "Únicamente el nombre de la plataforma comercial"
+      "El nombre de plataforma y química empleada"
     ],
     "correcta": 2,
     "explicacion": "Sirve para excluir células dañadas o datos pobres."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "t-SNE se usa para:",
     "opciones": [
-      "Aislar físicamente células antes de secuenciar",
-      "Eliminar duplicados de PCR mediante UMIs",
-      "Contar lecturas de cada gen sin reducción dimensional",
+      "Separar físicamente células antes de preparar bibliotecas",
+      "Colapsar duplicados de PCR mediante identificadores moleculares",
+      "Construir la matriz gen-célula antes de visualizar",
       "Visualizar datos single-cell reduciendo dimensionalidad"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "Una agrupación de células en t-SNE puede representar:",
     "opciones": [
       "Un tipo celular o estado transcripcional",
-      "Una UMI duplicada de PCR",
-      "Un índice de muestra mal asignado",
-      "Una región de tejido capturada por láser"
+      "Un conjunto de moléculas duplicadas con la misma UMI",
+      "Un lote de muestra identificado por índice común",
+      "Una región anatómica aislada antes de disociación"
     ],
     "correcta": 0,
     "explicacion": "Debe interpretarse con marcadores y contexto."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "La principal ventaja de single-cell frente a bulk RNA-Seq es:",
     "opciones": [
-      "Promediar todas las células en una sola señal",
+      "Resumir el tejido como una señal promedio por gen",
       "Separar subpoblaciones celulares mezcladas",
-      "Eliminar todos los dropouts técnicos",
-      "Evitar cualquier necesidad de control de calidad"
+      "Eliminar ceros técnicos mediante barcoding molecular",
+      "Prescindir de filtros de calidad tras capturar células"
     ],
     "correcta": 1,
     "explicacion": "Bulk promedia la señal de todas las células."

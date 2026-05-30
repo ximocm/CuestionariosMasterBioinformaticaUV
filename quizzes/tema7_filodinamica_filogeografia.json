@@ -4,8 +4,8 @@
     "enunciado": "La filodinamica estudia principalmente:",
     "opciones": [
       "Como procesos epidemiologicos, inmunologicos y evolutivos dan forma a filogenias",
-      "Solo el orden de ramificacion sin informacion temporal o demografica",
-      "Exclusivamente la distribucion geografica sin procesos epidemiologicos",
+      "Orden de ramificacion tratado sin informacion temporal o demografica",
+      "Distribucion geografica modelada sin procesos epidemiologicos",
       "La eleccion de matrices de sustitucion sin relacion con dinamica poblacional"
     ],
     "correcta": 0,
@@ -17,7 +17,7 @@
     "opciones": [
       "Hacia atras en el tiempo desde las muestras actuales",
       "Hacia delante simulando cada nacimiento desde la raiz",
-      "Sin permitir que dos linajes compartan ancestro",
+      "Sin modelar la union de linajes en ancestros comunes",
       "Como una topologia fija sin tiempos de coalescencia"
     ],
     "correcta": 0,
@@ -30,7 +30,7 @@
       "La probabilidad de compartir ancestro inmediato es menor",
       "La probabilidad de coalescencia por generacion es mayor",
       "El tamano efectivo no afecta al tiempo de coalescencia",
-      "Todos los linajes coalescen necesariamente en la generacion previa"
+      "Los linajes coalescen de forma casi inmediata en la generacion previa"
     ],
     "correcta": 0,
     "explicacion": "El tiempo coalescente esperado aumenta con el tamano efectivo."
@@ -52,9 +52,9 @@
     "enunciado": "Un reloj relajado no correlacionado lognormal en BEAST permite:",
     "opciones": [
       "Tasas de ramas independientes extraidas de una distribucion lognormal",
-      "Una unica tasa obligatoria en todo el arbol",
+      "Una tasa comun obligatoria para todas las ramas",
       "Tasas de ramas vecinas obligatoriamente correlacionadas",
-      "Fechas de muestreo identicas para todas las puntas"
+      "Fechas de muestreo homogeneas para calibrar todas las puntas"
     ],
     "correcta": 0,
     "explicacion": "Los relojes relajados no correlacionados permiten variacion de tasas entre ramas."
@@ -66,7 +66,7 @@
       "Secuencias muestreadas en diferentes fechas y acumulacion observable de sustituciones",
       "Secuencias contemporaneas sin fechas de muestreo",
       "Un reloj imposible de contrastar por falta de senal temporal",
-      "Solo una calibracion interna aunque las puntas no tengan fecha"
+      "Una calibracion interna aunque las puntas no aporten fechas"
     ],
     "correcta": 0,
     "explicacion": "Las fechas de muestreo de las puntas calibran el arbol cuando hay señal temporal."
@@ -76,7 +76,7 @@
     "enunciado": "Un skyline plot representa:",
     "opciones": [
       "Cambios en tamano poblacional efectivo a lo largo del tiempo o cambio genetico",
-      "Una unica estimacion constante de Ne sin cambios temporales",
+      "Una estimacion constante de Ne sin cambios temporales",
       "La tasa de sustitucion de cada rama sin inferir demografia",
       "La frecuencia de estados geograficos en las puntas sin tiempo"
     ],
@@ -90,7 +90,7 @@
     "enunciado": "En infecciones cortas con inmunidad parcial, como influenza A, se espera:",
     "opciones": [
       "Recambio rapido de cepas y estructura temporal marcada",
-      "Persistencia prolongada de todos los linajes sin reemplazo",
+      "Persistencia prolongada de linajes sin reemplazo competitivo",
       "Estructura temporal debil por ausencia de acumulacion de cambios",
       "Un arbol equilibrado donde ninguna cepa desplaza a otra"
     ],
@@ -103,7 +103,7 @@
     "opciones": [
       "Estados que pueden cambiar a lo largo del arbol",
       "Coordenadas continuas obligatorias en cada nodo",
-      "Rasgos fijos que no pueden cambiar entre ramas",
+      "Rasgos fijados en puntas sin transiciones ancestrales",
       "Etiquetas usadas solo para colorear puntas, no para inferir transiciones"
     ],
     "correcta": 0,
@@ -115,7 +115,7 @@
     "opciones": [
       "Coalescencia incompleta, recombinacion o transferencia horizontal",
       "Ausencia de conflicto entre loci independientes",
-      "Coalescencia completa antes de cada especiacion en todos los genes",
+      "Coalescencia completa antes de cada especiacion en cada locus",
       "Herencia vertical perfecta sin sorting ancestral ni flujo genico"
     ],
     "correcta": 0,

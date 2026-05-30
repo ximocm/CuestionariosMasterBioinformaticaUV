@@ -4,9 +4,9 @@
     "enunciado": "La huella peptídica se desarrolló históricamente asociada a:",
     "opciones": [
       "Spots de gel 2D recortados y digeridos",
-      "Muestras LC-MS/MS complejas sin separación previa",
-      "Proteínas intactas analizadas por top-down",
-      "Cuantificación multiplexada con iones reporteros"
+      "Fracciones LC-MS/MS con varias proteínas coeluyentes",
+      "Proteoformas intactas medidas antes de digestión",
+      "Ensayos multiplexados basados en fragmentos reporteros"
     ],
     "correcta": 0,
     "explicacion": "Se asumía que el spot contenía una proteína dominante."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "En PMF, los picos del espectro corresponden a:",
     "opciones": [
-      "Fragmentos b/y generados por MS/MS",
+      "Fragmentos b/y obtenidos al seleccionar precursores",
       "Péptidos generados por digestión",
-      "Iones reporteros isobáricos de etiquetas TMT",
-      "Proteínas intactas sin digestión"
+      "Iones reporteros usados para cuantificación isobárica",
+      "Proteínas intactas detectadas como proteoformas"
     ],
     "correcta": 1,
     "explicacion": "No son fragmentos MS/MS porque no se ha fragmentado el precursor."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "PMF identifica comparando:",
     "opciones": [
-      "Intensidades de spots sin valores de masa",
-      "Secuencias de RNA alineadas a un genoma",
+      "Intensidades de gel con la masa aparente del spot",
+      "Secuencias transcriptómicas traducidas a proteínas candidatas",
       "Masas experimentales con masas teóricas de digestiones in silico",
-      "Espectros MS/MS con librerías de fragmentos"
+      "Series de fragmentos MS/MS con bibliotecas espectrales"
     ],
     "correcta": 2,
     "explicacion": "El patrón de masas funciona como huella de la proteína."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "La digestión in silico usa:",
     "opciones": [
-      "Una enzima diferente para aumentar coincidencias",
-      "Cortes aleatorios independientes de la especificidad",
-      "Solo la masa intacta sin considerar cortes",
+      "Una enzima alternativa para rescatar coincidencias no explicadas",
+      "Cortes semiespecíficos usados como modelo principal de partida",
+      "La masa intacta de la proteína antes de generar péptidos",
       "La misma enzima que el experimento"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "PMF funciona peor cuando:",
     "opciones": [
       "El spot contiene mezcla de proteínas",
-      "El spot contiene una proteína purificada dominante",
-      "Los péptidos coinciden con una sola digestión teórica",
-      "Las masas tienen baja tolerancia instrumental"
+      "El spot procede de una banda dominada por una proteína",
+      "Las masas observadas encajan con una digestión teórica clara",
+      "La tolerancia de masa se ajusta a la exactitud instrumental"
     ],
     "correcta": 0,
     "explicacion": "El patrón de masas deja de corresponder a una sola proteína."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "Los datos profile contienen:",
     "opciones": [
-      "Solo una masa e intensidad centroidada por pico",
+      "Una masa centroide y una intensidad resumida por señal",
       "Muchos puntos de intensidad a lo largo del pico",
-      "Una lista final de proteínas identificadas",
-      "El umbral estadístico de MASCOT"
+      "Una lista de proteínas ordenadas por significación estadística",
+      "El valor umbral de score calculado por MASCOT"
     ],
     "correcta": 1,
     "explicacion": "Describen el perfil completo del espectro."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "Los datos centroides contienen:",
     "opciones": [
-      "Todos los puntos del perfil bruto",
-      "Cromatogramas LC organizados por tiempo",
+      "La traza completa de intensidad que define cada pico",
+      "Cromatogramas LC extraídos para cada precursor",
       "Una masa e intensidad resumida por pico",
-      "La secuencia completa del péptido"
+      "La secuencia peptídica inferida tras fragmentación"
     ],
     "correcta": 2,
     "explicacion": "Reducen la información a picos procesados."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "Para enviar a MASCOT conviene usar:",
     "opciones": [
-      "El espectro profile completo sin procesar",
-      "Imágenes del gel sin lista de masas",
-      "Secuencias de proteínas sin valores m/z",
+      "El espectro profile con todos los puntos de ruido incluidos",
+      "La imagen del gel junto al peso molecular aparente",
+      "La secuencia de proteínas candidatas sin lista de m/z",
       "Listados de picos centroides"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "El pico monoisotópico se selecciona porque:",
     "opciones": [
       "Representa una masa única interpretable del péptido",
-      "Representa la suma de toda la envolvente isotópica",
-      "Es siempre el pico más intenso de la envolvente",
-      "Corresponde a un fragmento MS/MS del péptido"
+      "Resume toda la envolvente isotópica como masa promedio",
+      "Coincide necesariamente con el pico base de la envolvente",
+      "Corresponde a un fragmento y usado para asignar secuencia"
     ],
     "correcta": 0,
     "explicacion": "Toda la envolvente isotópica pertenece al mismo ion."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "Missed cleavages son:",
     "opciones": [
-      "Cortes en residuos no específicos",
+      "Cortes semiespecíficos producidos fuera del motivo esperado",
       "Sitios de corte esperados que la enzima no cortó",
-      "Picos eliminados durante el centroidado",
-      "Modificaciones variables no consideradas"
+      "Señales descartadas durante el paso de profile a centroides",
+      "Cambios de masa que no se incluyeron como modificaciones"
     ],
     "correcta": 1,
     "explicacion": "Permitir 1-2 fallos aumenta realismo de la búsqueda."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Indicar taxonomía en MASCOT ayuda a:",
     "opciones": [
-      "Aumentar deliberadamente toda la base de datos",
-      "Cambiar la especificidad de la enzima de digestión",
+      "Ampliar el conjunto de proteínas candidatas a taxones remotos",
+      "Ajustar la especificidad enzimática a la especie elegida",
       "Reducir el espacio de búsqueda a especies probables",
-      "Corregir automáticamente la calibración del equipo"
+      "Recalibrar los errores de masa usando proteínas del taxón"
     ],
     "correcta": 2,
     "explicacion": "Hace la búsqueda más eficiente y específica."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "Una modificación fija significa:",
     "opciones": [
-      "Se prueba solo en algunos péptidos",
-      "Se ignora durante el cálculo de masa",
-      "Se aplica al azar para mejorar el score",
+      "Se evalúa como posibilidad en un subconjunto de péptidos",
+      "Se registra en la anotación pero no cambia la masa teórica",
+      "Se añade de forma selectiva cuando mejora el score de una candidata",
       "Se asume presente en todos los residuos correspondientes"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "Una modificación variable significa:",
     "opciones": [
       "Puede estar o no estar en un péptido",
-      "Se fuerza en todos los residuos posibles",
-      "No cambia la masa calculada",
-      "Se usa para indicar la taxonomía"
+      "Se modela como presente en cada residuo compatible",
+      "Se usa como etiqueta sin modificar la masa calculada",
+      "Restringe la búsqueda a proteínas de un taxón concreto"
     ],
     "correcta": 0,
     "explicacion": "Ejemplo típico: oxidación de metionina."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "Incluir demasiadas modificaciones variables puede:",
     "opciones": [
-      "Reducir siempre el espacio de búsqueda",
+      "Concentrar la búsqueda en un conjunto menor de masas teóricas",
       "Aumentar mucho el espacio de búsqueda y dificultar identificación",
-      "Mejorar la puntuación sin penalización",
-      "Convertir todas las modificaciones en fijas"
+      "Elevar scores al añadir explicaciones sin coste estadístico",
+      "Tratar automáticamente cada modificación como fija"
     ],
     "correcta": 1,
     "explicacion": "Hay que equilibrar realismo y complejidad."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "La tolerancia de masa debe reflejar:",
     "opciones": [
-      "El número de proteínas en el gel",
-      "El porcentaje de cobertura deseado",
+      "La cantidad de spots recortados de la misma región del gel",
+      "La cobertura de secuencia necesaria para aceptar un hit",
       "Exactitud del instrumento",
-      "El tamaño de la base de datos taxonómica"
+      "El tamaño de la base de datos después del filtro taxonómico"
     ],
     "correcta": 2,
     "explicacion": "Una tolerancia adecuada reduce falsos matches."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "El score de MASCOT es:",
     "opciones": [
-      "Porcentaje de cobertura de secuencia",
-      "Número bruto de picos enviados",
-      "Masa monoisotópica del péptido",
+      "Cobertura de secuencia ponderada por longitud proteica",
+      "Número de picos enviados antes de aplicar tolerancia",
+      "Masa monoisotópica media de los péptidos asignados",
       "-10*log(P)"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "Una proteína con score por encima del umbral se considera:",
     "opciones": [
       "Asignación significativa",
-      "Un match esperado por azar",
-      "Una proteína descartada por baja cobertura",
-      "Un péptido sin masa asignada"
+      "Un match compatible pero no distinguible del azar",
+      "Una proteína candidata descartada por evidencia insuficiente",
+      "Un conjunto de picos sin asignación peptídica"
     ],
     "correcta": 0,
     "explicacion": "El umbral depende de la búsqueda y p-valor."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "La cobertura de secuencia indica:",
     "opciones": [
-      "Porcentaje de picos no asignados",
+      "Proporción de señales del espectro que quedaron sin explicar",
       "Porcentaje de residuos cubiertos por péptidos asignados",
-      "Probabilidad estadística del match",
-      "Número de taxones incluidos en la búsqueda"
+      "Probabilidad de obtener el match por azar",
+      "Número de especies incluidas tras filtrar la base de datos"
     ],
     "correcta": 1,
     "explicacion": "Ayuda a evaluar la calidad de la identificación."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "Un error de masa centrado cerca de cero indica:",
     "opciones": [
-      "Sesgo sistemático de calibración",
-      "Tolerancia demasiado amplia sin control",
+      "Desplazamiento constante que requiere recalibración",
+      "Ventana de tolerancia amplia que acepta matches lejanos",
       "Buena calibración y asignación coherente",
-      "Picos procedentes solo de contaminantes"
+      "Dominio de contaminantes con masas cercanas al cero"
     ],
     "correcta": 2,
     "explicacion": "Los errores aleatorios alrededor de cero dan confianza."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "Péptidos sin asignar pueden deberse a:",
     "opciones": [
-      "Todos deben descartarse como ruido",
-      "Son solo errores de lectura de DNA",
-      "Demuestran que no hubo digestión",
+      "Deben retirarse antes de evaluar cobertura de la proteína",
+      "Proceden de errores de secuenciación del gen que codifica la proteína",
+      "Indican que la enzima no generó péptidos detectables",
       "Otra proteína en la muestra o modificaciones no especificadas"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "La búsqueda tolerante de MASCOT intenta:",
     "opciones": [
       "Reasignar péptidos no explicados considerando modificaciones",
-      "Repetir la búsqueda sin proteínas candidatas",
-      "Ignorar los picos no asignados",
-      "Convertir datos profile en centroides"
+      "Repetir la búsqueda ampliando la base a proteínas no candidatas",
+      "Excluir picos no asignados para recalcular el score inicial",
+      "Transformar espectros profile en listas de centroides"
     ],
     "correcta": 0,
     "explicacion": "Se aplica sobre un número reducido de proteínas candidatas."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "Una ventaja de PMF es:",
     "opciones": [
-      "Identificar mezclas complejas sin ambigüedad",
+      "Resolver mezclas complejas si comparten pocos péptidos",
       "Rapidez y simplicidad del análisis",
-      "Obtener la secuencia completa de todos los péptidos",
-      "No necesitar base de datos para ninguna identificación"
+      "Obtener secuencias completas sin fragmentar precursores",
+      "Identificar proteínas aunque no estén representadas en bases de datos"
     ],
     "correcta": 1,
     "explicacion": "Es útil cuando hay proteína purificada o spots simples."
@@ -267,10 +267,10 @@
     "id": 23,
     "enunciado": "Una limitación clave de PMF es:",
     "opciones": [
-      "Solo puede usar datos MS/MS",
-      "No permite elegir taxonomía",
+      "Depende de series de fragmentos b/y para cada precursor",
+      "No puede restringir la búsqueda por organismo probable",
       "Requerir que la proteína esté en la base de datos",
-      "No usa masas experimentales"
+      "Usa intensidades de spot en lugar de masas experimentales"
     ],
     "correcta": 2,
     "explicacion": "Si no está representada, la huella no encontrará coincidencia fiable."
@@ -279,9 +279,9 @@
     "id": 24,
     "enunciado": "MS/MS supera parte de las limitaciones de PMF porque:",
     "opciones": [
-      "Usa solo la masa intacta sin fragmentación",
-      "Reduce la información a intensidad del spot",
-      "Elimina la necesidad de interpretar fragmentos",
+      "Usa masas de péptidos intactos sin aislar precursores",
+      "Reduce la identificación al patrón de intensidad del gel",
+      "Evita asignar series b/y al usar masa MS1 como criterio principal",
       "Aporta información de secuencia de péptidos"
     ],
     "correcta": 3,
@@ -291,10 +291,10 @@
     "id": 25,
     "enunciado": "En un experimento de LC-MS/MS hemos identificado 4 péptidos que pueden asignarse a dos proteínas según el esquema de la derecha. Por tanto:",
     "opciones": [
-      "Sólo se puede identificar con certeza la proteína A.",
-      "Sólo se puede identificar con certeza la proteína B.",
+      "La evidencia contiene péptidos exclusivos para la proteína A, pero no para B.",
+      "La evidencia contiene péptidos exclusivos para la proteína B, pero no para A.",
       "Se pueden identificar con certeza las dos proteínas.",
-      "No se puede identificar con certeza ninguna de las proteínas."
+      "Los péptidos observados son compartidos y no resuelven ninguna proteína."
     ],
     "correcta": 2,
     "explicacion": "En esta variante hay péptidos exclusivos para ambas proteínas, por lo que ambas se pueden identificar con certeza.",
@@ -305,10 +305,10 @@
     "id": 26,
     "enunciado": "En el segundo esquema de péptidos asignados a proteínas A y B, por tanto:",
     "opciones": [
-      "Sólo se puede identificar con certeza la proteína A.",
-      "Sólo se puede identificar con certeza la proteína B.",
-      "Se pueden identificar con certeza las dos proteínas.",
-      "No se puede identificar con certeza ninguna de las proteínas."
+      "La evidencia identifica con certeza la proteína A.",
+      "La evidencia identifica con certeza la proteína B.",
+      "Hay péptidos exclusivos suficientes para ambas proteínas.",
+      "Todos los péptidos observados son compartidos entre A y B."
     ],
     "correcta": 0,
     "explicacion": "En esta variante sólo aparece un péptido exclusivo de la proteína A; los demás también son compatibles con B.",

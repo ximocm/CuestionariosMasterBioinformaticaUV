@@ -4,9 +4,9 @@
     "enunciado": "La metagenómica estudia:",
     "opciones": [
       "Comunidades microbianas sin aislar ni cultivar sus miembros",
-      "Un único microorganismo cultivado en una placa pura",
-      "Una mezcla microbiana después de separar cada especie en cultivo",
-      "Un único gen marcador sin analizar el conjunto comunitario"
+      "Cepas aisladas comparadas tras obtener cultivos puros representativos",
+      "Consorcios separados en especies antes de secuenciar cada genoma",
+      "Amplicones marcadores usados como sustituto de todo el DNA comunitario"
     ],
     "correcta": 0,
     "explicacion": "Permite analizar microorganismos no cultivables."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "El problema de muchos microorganismos ambientales es que:",
     "opciones": [
-      "Tienen genomas demasiado pequeños para ser secuenciados",
+      "Requieren genomas de referencia antes de poder extraer DNA ambiental",
       "No pueden cultivarse con técnicas convencionales",
-      "Carecen siempre de genes ribosomales detectables",
-      "No contienen DNA ni RNA recuperable de la muestra"
+      "Se detectan cuando existe un marcador ribosomal clonado previamente",
+      "Pierden toda señal molecular al mezclarse con otros organismos"
     ],
     "correcta": 1,
     "explicacion": "Por eso se estudian directamente desde la muestra."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "Para estudiar biodiversidad bacteriana se usa típicamente:",
     "opciones": [
-      "El gen de rRNA 18S",
-      "El gen mitocondrial COI de animales",
+      "El marcador ITS usado con frecuencia en hongos",
+      "El gen mitocondrial COI empleado en barcoding animal",
       "El gen de rRNA 16S",
-      "Un gen ribosomal exclusivo de eucariotas"
+      "El rRNA 18S de la subunidad pequeña eucariota"
     ],
     "correcta": 2,
     "explicacion": "Es un marcador conservado de procariotas."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "Para biodiversidad eucariota se puede usar:",
     "opciones": [
-      "El gen bacteriano de rRNA 16S exclusivamente",
-      "Un marcador plasmídico de bacterias ambientales",
-      "Sólo genes plasmídicos de procariotas",
+      "El gen 16S cuando se busca separar bacterias y arqueas",
+      "Genes plasmídicos de bacterias ambientales como marcador universal",
+      "Amplicones de operones procariotas conservados",
       "rRNA 18S"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "El metagenoma informa sobre:",
     "opciones": [
       "El potencial genético de la comunidad",
-      "Sólo los genes que se están transcribiendo en ese instante",
-      "Únicamente las proteínas detectadas por espectrometría",
-      "Metabolitos finales producidos en el medio"
+      "La fracción de genes transcritos bajo una condición concreta",
+      "Las proteínas comunitarias identificadas por espectrometría",
+      "El perfil químico de metabolitos producidos o consumidos"
     ],
     "correcta": 0,
     "explicacion": "Analiza el DNA presente en la muestra."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "El metatranscriptoma informa sobre:",
     "opciones": [
-      "El repertorio total de genes presentes aunque estén silenciados",
+      "El repertorio de genes presentes aunque no se expresen",
       "Los genes que se están expresando en la comunidad",
-      "La composición de metabolitos extracelulares",
-      "La identidad de proteínas ya traducidas y modificadas"
+      "La composición de metabolitos extracelulares acumulados",
+      "La identidad de proteínas traducidas y modificadas"
     ],
     "correcta": 1,
     "explicacion": "Analiza RNA y por tanto actividad transcripcional."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "El metaproteoma estudia:",
     "opciones": [
-      "El conjunto de genes potenciales de la comunidad",
-      "Los RNAs transcritos por todos los microorganismos",
+      "El repertorio de genes codificados por la comunidad",
+      "Los RNAs expresados por los microorganismos presentes",
       "Proteínas presentes en una comunidad microbiana",
-      "Sólo marcadores ribosomales usados para taxonomía"
+      "Marcadores ribosomales usados para inferir taxonomía"
     ],
     "correcta": 2,
     "explicacion": "Es otra capa funcional de la comunidad."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "El metametaboloma estudia:",
     "opciones": [
-      "Genes de rRNA usados como marcadores taxonómicos",
-      "Lecturas de DNA sin ensamblar de toda la comunidad",
-      "Proteínas estructurales presentes en microorganismos",
+      "Genes marcadores usados para clasificar miembros de la comunidad",
+      "Lecturas de DNA comunitario antes de ensamblaje o anotación",
+      "Proteínas identificadas como productos funcionales del consorcio",
       "Metabolitos producidos o consumidos por la comunidad"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "SILVA y RDP se usan para:",
     "opciones": [
       "Asignación taxonómica de secuencias ribosomales",
-      "Montar contigs de genomas completos no ribosomales",
-      "Asignar funciones metabólicas a genes no ribosomales",
-      "Agrupar proteínas comunitarias por abundancia"
+      "Ensamblar contigs de shotgun metagenómico no ribosomal",
+      "Asignar rutas metabólicas a genes codificantes no ribosomales",
+      "Cuantificar proteínas comunitarias por espectrometría de masas"
     ],
     "correcta": 0,
     "explicacion": "Son bases de datos/herramientas de rRNA."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "Una OTU es:",
     "opciones": [
-      "Una especie cultivada con nombre taxonómico formal obligatorio",
+      "Una especie descrita formalmente tras aislarla en cultivo puro",
       "Una unidad taxonómica operativa agrupada por similitud de secuencia",
-      "Una lectura individual descartada por baja calidad",
-      "Una enzima que amplifica regiones 16S"
+      "Una lectura representativa elegida por su mayor calidad Phred",
+      "Un marcador enzimático usado para amplificar regiones 16S"
     ],
     "correcta": 1,
     "explicacion": "Se usa cuando no se tiene una especie cultivada nombrada."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "El binning en 16S consiste en:",
     "opciones": [
-      "Asignar cada secuencia 16S a un genoma completo ensamblado",
-      "Agrupar lecturas por muestra sin comparar similitud de secuencia",
+      "Asignar amplicones 16S a bins genómicos reconstruidos por cobertura",
+      "Separar lecturas por muestra antes de calcular similitud",
       "Agrupar secuencias similares en OTUs",
-      "Eliminar las diferencias de secuencia antes de formar grupos"
+      "Corregir secuencias hasta hacerlas idénticas antes de agrupar"
     ],
     "correcta": 2,
     "explicacion": "Se toleran pequeñas diferencias por errores de secuenciación."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "El ensamblaje metagenómico completo es difícil porque:",
     "opciones": [
-      "Todas las especies aparecen siempre con la misma cobertura",
-      "Cada lectura procede necesariamente del mismo genoma clonal",
-      "Los genomas ambientales no contienen regiones repetidas",
+      "Las especies abundantes y raras generan profundidades de lectura comparables",
+      "Cada lectura puede asignarse de forma inequívoca a un genoma clonal",
+      "Las repeticiones compartidas entre especies se resuelven sin ambigüedad",
       "La muestra contiene lecturas cortas de muchas especies a la vez"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "Una quimera de ensamblaje aparece cuando:",
     "opciones": [
       "Se unen fragmentos procedentes de organismos distintos",
-      "Una lectura conserva su taxonomía original sin ensamblarse",
-      "Un marcador 16S se asigna correctamente a una OTU",
-      "La curva de rarefacción alcanza una meseta clara"
+      "Una lectura se clasifica antes de entrar en el ensamblaje",
+      "Un amplicón 16S se agrupa con secuencias de alta similitud",
+      "El muestreo alcanza una meseta en la curva de rarefacción"
     ],
     "correcta": 0,
     "explicacion": "Es un riesgo en comunidades complejas."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "MetaVelvet es un ejemplo de:",
     "opciones": [
-      "Base de datos de secuencias ribosomales 16S",
+      "Base curada para clasificar secuencias ribosomales 16S",
       "Ensamblador específico para muestras metagenómicas",
-      "Índice de diversidad alfa basado en riqueza",
-      "Herramienta para agrupar amplicones 16S en OTUs"
+      "Índice de diversidad alfa que corrige por especies no observadas",
+      "Herramienta de clustering de amplicones en OTUs"
     ],
     "correcta": 1,
     "explicacion": "Usa enfoques adaptados a mezclas de especies."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "Una genoteca 16S/18S se elige cuando se quiere:",
     "opciones": [
-      "Recuperar todos los genes metabólicos de la comunidad",
-      "Medir proteínas activas en un metaproteoma",
+      "Inferir potencial metabólico completo mediante shotgun",
+      "Cuantificar proteínas comunitarias detectables por MS",
       "Estudiar biodiversidad taxonómica",
-      "Detectar metabolitos consumidos por el ecosistema"
+      "Perfilar metabolitos consumidos o secretados por el ecosistema"
     ],
     "correcta": 2,
     "explicacion": "No busca necesariamente todos los genes del metagenoma."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "Una genoteca de metagenoma completo se elige para:",
     "opciones": [
-      "Analizar sólo un marcador ribosomal amplificado",
-      "Estimar biodiversidad sin recuperar genes no ribosomales",
-      "Evitar cualquier secuenciación de DNA comunitario",
+      "Analizar amplicones ribosomales como proxy taxonómico",
+      "Estimar diversidad sin recuperar genes codificantes no ribosomales",
+      "Sustituir la secuenciación de DNA por perfiles metabolómicos",
       "Analizar el potencial genético global"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "La diversidad alfa describe:",
     "opciones": [
       "Riqueza y distribución de taxones dentro de una muestra",
-      "Diferencias de composición entre dos ecosistemas distintos",
-      "La asociación entre microbioma y una enfermedad concreta",
-      "El número de genes codificantes en un genoma aislado"
+      "Distancias de composición entre muestras o ecosistemas",
+      "Asociación estadística entre microbioma y un fenotipo",
+      "Contenido génico de un genoma aislado reconstruido"
     ],
     "correcta": 0,
     "explicacion": "Índices como Chao1 estiman diversidad interna."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "Las curvas de rarefacción se usan para:",
     "opciones": [
-      "Asignar taxonomía mediante bases SILVA y RDP",
+      "Asignar taxonomía usando bases de datos ribosomales",
       "Evaluar si el muestreo captura suficiente diversidad",
-      "Comparar comunidades sin considerar profundidad de muestreo",
-      "Asignar cada OTU a una especie cultivada obligatoriamente"
+      "Comparar comunidades con abundancias sin normalizar por esfuerzo",
+      "Convertir cada OTU en una especie cultivada con nombre formal"
     ],
     "correcta": 1,
     "explicacion": "Relacionan esfuerzo de muestreo y número de taxones detectados."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "La diversidad beta compara:",
     "opciones": [
-      "La riqueza interna de una única muestra",
-      "El número de genes de rRNA por genoma",
+      "La riqueza y equitatividad dentro de una muestra",
+      "La copia media de genes ribosomales por genoma",
       "Diferencias de composición entre muestras",
-      "La longitud de los amplicones 16S secuenciados"
+      "La longitud y calidad de amplicones 16S secuenciados"
     ],
     "correcta": 2,
     "explicacion": "Permite evaluar separación entre comunidades."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "PCA en microbioma sirve para:",
     "opciones": [
-      "Asignar taxonomía a una única lectura ribosomal",
-      "Secuenciar más profundamente una muestra sin cambiar el análisis",
-      "Aumentar artificialmente el número de OTUs observadas",
+      "Clasificar lecturas ribosomales frente a una base curada",
+      "Compensar baja profundidad añadiendo lecturas simuladas",
+      "Incrementar el número de OTUs separando clusters existentes",
       "Reducir variables y explorar fuentes principales de variación"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "Un buen diseño metagenómico requiere:",
     "opciones": [
       "Hipótesis, controles y metadatos adecuados",
-      "Analizar sólo muestras sin registrar su origen",
-      "Evitar réplicas para maximizar variación no controlada",
-      "Interpretar asociaciones sin considerar factores de confusión"
+      "Muestras seleccionadas por disponibilidad aunque falten metadatos",
+      "Reducir réplicas para dedicar más lecturas a una muestra representativa",
+      "Interpretar asociaciones registrando el fenotipo principal como único metadato"
     ],
     "correcta": 0,
     "explicacion": "El PDF advierte contra limitarse a data mining sin diseño."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "MWAS busca:",
     "opciones": [
-      "Describir únicamente la riqueza alfa dentro de una muestra",
+      "Describir riqueza alfa y equitatividad sin fenotipos asociados",
       "Asociaciones entre microbioma y rasgos o enfermedades",
-      "Comparar muestras sin registrar rasgos ni enfermedades",
-      "Buscar sólo taxones presentes sin relacionarlos con fenotipos"
+      "Comparar comunidades sin variables clínicas o ambientales",
+      "Catalogar taxones presentes antes de relacionarlos con rasgos"
     ],
     "correcta": 1,
     "explicacion": "Es análogo conceptual a GWAS pero con datos de microbioma."

@@ -3,10 +3,10 @@
     "id": 1,
     "enunciado": "La predicción de interacciones proteína-proteína intenta:",
     "opciones": [
-      "Asignar dominios internos sin evaluar pares de proteínas",
-      "Predecir la secuencia de aminoácidos a partir del genoma",
+      "Asignar dominios internos como proxy único de asociación",
+      "Inferir secuencias proteicas sin evaluar relaciones entre productos",
       "Identificar qué proteínas interactúan o están funcionalmente relacionadas",
-      "Medir expresión sin inferir relación entre proteínas"
+      "Medir coexpresión sin modelar evidencia de relación funcional"
     ],
     "correcta": 2,
     "explicacion": "El tema distingue interacción física y asociación funcional."
@@ -15,9 +15,9 @@
     "id": 2,
     "enunciado": "Un problema de datos experimentales high-throughput de interacciones es:",
     "opciones": [
-      "Tienen siempre resolución atómica de la interfaz",
-      "No generan datos suficientes para redes grandes",
-      "Sólo detectan interacciones ya validadas manualmente",
+      "Suelen resolver interfaces atómicas aunque cubran pocas condiciones",
+      "Aportan cobertura amplia pero con sensibilidad uniforme entre métodos",
+      "Recuperan preferentemente interacciones ya conocidas y curadas",
       "Pueden contener falsos positivos y falsos negativos"
     ],
     "correcta": 3,
@@ -28,9 +28,9 @@
     "enunciado": "Dos proteínas con perfiles filogenéticos similares probablemente:",
     "opciones": [
       "Interaccionan o están funcionalmente relacionadas",
-      "Evolucionan de forma independiente sin relación funcional",
-      "Forman obligatoriamente un homodímero",
-      "Tienen secuencias idénticas en todos los organismos"
+      "Comparten historia taxonómica sin acoplamiento funcional",
+      "Forman un complejo homomérico por conservar presencia/ausencia",
+      "Mantienen identidad de secuencia alta en todos los genomas"
     ],
     "correcta": 0,
     "explicacion": "La presencia/ausencia coordinada en genomas sugiere acoplamiento funcional."
@@ -39,10 +39,10 @@
     "id": 4,
     "enunciado": "La conservación de vecindad génica indica:",
     "opciones": [
-      "Genes vecinos conservados codifican proteínas sin relación",
+      "Genes vecinos conservados reflejan proximidad cromosómica accidental",
       "Posible relación funcional o interacción entre productos génicos",
-      "La proximidad génica implica siempre contacto físico directo",
-      "La vecindad sólo informa sobre abundancia de RNA"
+      "La proximidad génica prueba contacto físico directo entre productos",
+      "La vecindad informa principalmente sobre niveles de transcripción"
     ],
     "correcta": 1,
     "explicacion": "Genes vecinos conservados pueden codificar proteínas acopladas."
@@ -51,10 +51,10 @@
     "id": 5,
     "enunciado": "La fusión génica como evidencia de interacción se basa en que:",
     "opciones": [
-      "Dos proteínas fusionadas en un organismo nunca comparten función",
-      "La fusión génica sólo mide coexpresión transcriptómica",
+      "Dos dominios fusionados suelen indicar pérdidas independientes de función",
+      "La fusión génica equivale a una señal de coexpresión transcriptómica",
       "Proteínas separadas en unos organismos aparecen fusionadas en otros",
-      "Proteínas fusionadas indican necesariamente homología de secuencia"
+      "La fusión demuestra homología global entre las proteínas separadas"
     ],
     "correcta": 2,
     "explicacion": "Esto sugiere que sus funciones están acopladas."
@@ -63,9 +63,9 @@
     "id": 6,
     "enunciado": "La coevolución entre proteínas indica:",
     "opciones": [
-      "Mutaciones independientes sin compensación entre proteínas",
-      "Identidad de secuencia completa entre las dos proteínas",
-      "Ausencia de selección sobre residuos de interfaz",
+      "Cambios acumulados sin dependencia entre superficies proteicas",
+      "Identidad global alta entre dos proteínas no homólogas",
+      "Relajación de la selección en residuos de interfaz",
       "Presiones evolutivas relacionadas por interacción o función compartida"
     ],
     "correcta": 3,
@@ -76,9 +76,9 @@
     "enunciado": "Los interólogos son:",
     "opciones": [
       "Interacciones conservadas entre ortólogos en otros organismos",
-      "Interacciones observadas entre parálogos sin conservar ortología",
-      "Pares de proteínas coexpresadas sin evidencia de interacción",
-      "Contactos atómicos predichos dentro de una sola cadena"
+      "Interacciones transferidas entre parálogos sin comprobar ortología",
+      "Pares coexpresados usados como evidencia funcional indirecta",
+      "Contactos intramoleculares predichos dentro de una cadena"
     ],
     "correcta": 0,
     "explicacion": "Una interacción conocida en un organismo puede transferirse con cautela."
@@ -87,10 +87,10 @@
     "id": 8,
     "enunciado": "La coexpresión como evidencia sugiere:",
     "opciones": [
-      "Expresión anticorrelacionada en todos los tejidos",
+      "Expresión opuesta que separa sistemáticamente sus contextos celulares",
       "Proteínas activas en los mismos contextos funcionales",
-      "Secuencias idénticas aunque se expresen en contextos distintos",
-      "Contacto físico directo demostrado por estructura atómica"
+      "Conservación de secuencia suficiente para transferir interacción",
+      "Contacto directo validado por una estructura del complejo"
     ],
     "correcta": 1,
     "explicacion": "No prueba interacción física, pero apoya relación funcional."
@@ -99,10 +99,10 @@
     "id": 9,
     "enunciado": "La letalidad sintética es un ejemplo de:",
     "opciones": [
-      "Interacción física directa de dos superficies proteicas",
-      "Coexpresión de genes sin efecto fenotípico combinado",
+      "Contacto directo entre interfaces en un complejo estable",
+      "Coexpresión sin cambio fenotípico al combinar mutaciones",
       "Interacción genética",
-      "Fusión génica conservada entre organismos"
+      "Fusión génica que conserva dos dominios en una cadena"
     ],
     "correcta": 2,
     "explicacion": "Indica relación funcional entre genes."
@@ -111,9 +111,9 @@
     "id": 10,
     "enunciado": "El text-mining de cocitación usa:",
     "opciones": [
-      "Mapas de densidad electrónica de complejos",
-      "Fenotipos de doble mutante medidos experimentalmente",
-      "Alineamientos múltiples de secuencias coevolutivas",
+      "Densidades electrónicas para inferir interfaces de complejos",
+      "Fenotipos combinados de mutantes dobles",
+      "Señales de covariación en alineamientos múltiples",
       "Literatura científica como evidencia indirecta de relación"
     ],
     "correcta": 3,
@@ -124,9 +124,9 @@
     "enunciado": "STRING es:",
     "opciones": [
       "Un repositorio online de redes proteína-proteína con evidencias múltiples",
-      "Un método de docking físico de dos estructuras",
-      "Un predictor exclusivo de estructura secundaria",
-      "Una medida de confianza de interfaz de AlphaFold-Multimer"
+      "Un algoritmo de docking rígido para puntuar poses",
+      "Un predictor de estructura secundaria basado en ventanas",
+      "Una métrica de confianza de interfaces modeladas"
     ],
     "correcta": 0,
     "explicacion": "Incluye evidencias físicas, funcionales, experimentales y predichas."
@@ -135,10 +135,10 @@
     "id": 12,
     "enunciado": "Reconstruir interactomas robustos requiere:",
     "opciones": [
-      "Aceptar una única evidencia sin ponderarla",
+      "Priorizar una evidencia dominante para evitar conflictos entre fuentes",
       "Combinar fuentes de información independientes",
-      "Eliminar evidencias experimentales para evitar sesgos",
-      "Usar sólo cocitación como prueba definitiva"
+      "Descartar datos experimentales cuando hay predicción estructural",
+      "Usar cocitación como criterio concluyente de interacción"
     ],
     "correcta": 1,
     "explicacion": "Distintas evidencias compensan limitaciones individuales."
@@ -147,10 +147,10 @@
     "id": 13,
     "enunciado": "Predecir complejos puede servir para inferir partners porque:",
     "opciones": [
-      "Un mal ajuste de interfaz confirma interacción fuerte",
-      "El modelo de complejo no aporta información sobre partners",
+      "Un ajuste geométrico pobre indica una interacción transitoria fuerte",
+      "El modelo de complejo describe monómeros independientes sin orientar la interfaz",
       "Buenos modelos de complejo para un par sugieren posible interacción",
-      "La predicción sólo devuelve secuencias, no interfaces"
+      "La predicción devuelve secuencias alineadas sin proponer interfaz"
     ],
     "correcta": 2,
     "explicacion": "Se pueden probar muchas parejas y seleccionar las de mejor puntuación."
@@ -159,9 +159,9 @@
     "id": 14,
     "enunciado": "AlphaPulldown usa:",
     "opciones": [
-      "Docking rígido basado sólo en geometría",
-      "Cocitación bibliográfica para construir complejos",
-      "Genómica de vecindad génica sin modelos estructurales",
+      "Docking rígido geométrico usado como filtro principal",
+      "Cocitación bibliográfica para priorizar parejas",
+      "Vecindad génica conservada sin modelos tridimensionales",
       "AlphaFold-Multimer para cribar posibles interacciones"
     ],
     "correcta": 3,
@@ -172,9 +172,9 @@
     "enunciado": "La predicción de complejos parte de proteínas que:",
     "opciones": [
       "Se sabe o se sospecha que interactúan",
-      "Proteínas elegidas al azar sin hipótesis de interacción",
-      "Una única proteína sin posible partner",
-      "Genes no traducidos sin producto proteico"
+      "Proteínas seleccionadas por tamaño similar aunque sin hipótesis",
+      "Una cadena aislada sin partner candidato",
+      "Genes no traducidos usados como sustitutos de proteínas"
     ],
     "correcta": 0,
     "explicacion": "El objetivo es predecir su arreglo espacial."
@@ -183,10 +183,10 @@
     "id": 16,
     "enunciado": "El docking físico busca principalmente:",
     "opciones": [
-      "Minimizar todo contacto entre superficies",
+      "Minimizar el área enterrada para evitar interfaces espurias",
       "Maximizar complementariedad geométrica entre cadenas",
-      "Ordenar proteínas por coexpresión únicamente",
-      "Predecir mutaciones sin colocar estructuras"
+      "Ordenar parejas por coexpresión antes de modelar superficies",
+      "Inferir mutaciones compensatorias sin posicionar cadenas"
     ],
     "correcta": 1,
     "explicacion": "Es la aproximación clásica más común."
@@ -195,10 +195,10 @@
     "id": 17,
     "enunciado": "El primer paso del docking físico es:",
     "opciones": [
-      "Elegir el mejor scoring antes de crear poses",
-      "Validar experimentalmente cada orientación inicial",
+      "Fijar el scoring final antes de explorar orientaciones",
+      "Validar una orientación inicial antes de muestrear alternativas",
       "Generar muchas orientaciones alternativas del complejo",
-      "Descartar todas las orientaciones alternativas"
+      "Eliminar poses alternativas para reducir el espacio de búsqueda"
     ],
     "correcta": 2,
     "explicacion": "Explora el espacio de soluciones."
@@ -207,9 +207,9 @@
     "id": 18,
     "enunciado": "Tras generar poses de docking, se evalúa:",
     "opciones": [
-      "La identidad taxonómica de los organismos",
-      "La abundancia absoluta de mRNA",
-      "La longitud del gen que codifica cada cadena",
+      "La cercanía taxonómica de los organismos fuente",
+      "La abundancia transcriptómica de cada gen",
+      "La longitud de los genes que codifican las cadenas",
       "Complementariedad geométrica y pseudoenergía"
     ],
     "correcta": 3,
@@ -220,9 +220,9 @@
     "enunciado": "Después de rankear poses de docking se puede:",
     "opciones": [
       "Filtrar por electrostática, potenciales de pares o información experimental",
-      "Ignorar toda información experimental disponible",
-      "Aceptar siempre la primera pose sin filtrado",
-      "Convertir las poses en secuencias no estructurales"
+      "Repetir el ranking ignorando restricciones experimentales disponibles",
+      "Aceptar la pose superior aunque contradiga datos de interfaz",
+      "Convertir orientaciones 3D en pares de secuencias no estructurales"
     ],
     "correcta": 0,
     "explicacion": "Se añaden criterios adicionales a posteriori."
@@ -231,10 +231,10 @@
     "id": 20,
     "enunciado": "Una limitación del docking físico es:",
     "opciones": [
-      "Sólo puede generar una pose por par de proteínas",
+      "Genera pocas poses porque el espacio rotacional está cerrado",
       "La complementariedad geométrica no explica todas las interacciones",
-      "Siempre incorpora flexibilidad completa de ambas cadenas",
-      "La mejor forma geométrica garantiza siempre interacción biológica"
+      "Incluye flexibilidad completa de ambas cadenas durante el muestreo",
+      "Una interfaz geométricamente óptima garantiza relevancia biológica"
     ],
     "correcta": 1,
     "explicacion": "Otros factores como electrostática y flexibilidad son críticos."
@@ -243,10 +243,10 @@
     "id": 21,
     "enunciado": "Otra limitación del docking físico es:",
     "opciones": [
-      "Modela de entrada todos los cambios conformacionales",
-      "No necesita estructuras iniciales de las proteínas",
+      "Modela de entrada grandes cambios conformacionales inducidos",
+      "Parte de secuencias sin requerir modelos o estructuras iniciales",
       "La flexibilidad suele ignorarse o tratarse a posteriori",
-      "Siempre trata agua y ligandos explícitamente"
+      "Trata agua y ligandos explícitamente en el scoring básico"
     ],
     "correcta": 2,
     "explicacion": "Las proteínas no son cuerpos rígidos perfectos."
@@ -255,9 +255,9 @@
     "id": 22,
     "enunciado": "CAPRI evalúa:",
     "opciones": [
-      "Competición de secuenciación de genomas completos",
-      "Base de datos de coexpresión sin estructuras",
-      "Método para detectar dominios transmembrana",
+      "Evaluación comunitaria de ensamblaje de genomas completos",
+      "Base de datos de redes de coexpresión sin modelos 3D",
+      "Benchmark de predicción de hélices transmembrana",
       "Predicción de interacciones y complejos macromoleculares"
     ],
     "correcta": 3,
@@ -268,9 +268,9 @@
     "enunciado": "Combinar docking con predicción de sitios de interacción ayuda a:",
     "opciones": [
       "Restringir y seleccionar poses más plausibles",
-      "Eliminar todas las restricciones sobre la interfaz",
-      "Aumentar el número de poses incompatibles",
-      "Sustituir el scoring por el nombre de las proteínas"
+      "Relajar restricciones para explorar más interfaces posibles",
+      "Conservar poses incompatibles para aumentar diversidad",
+      "Reemplazar el scoring físico por anotaciones de nombres"
     ],
     "correcta": 0,
     "explicacion": "La información funcional reduce el espacio de soluciones."
@@ -279,10 +279,10 @@
     "id": 24,
     "enunciado": "Los alineamientos múltiples de proteínas contienen:",
     "opciones": [
-      "Sólo información de expresión celular",
+      "Perfiles de expresión alineados por condición celular",
       "Información funcional y estructural explotable",
-      "Únicamente coordenadas atómicas experimentales",
-      "Ninguna señal evolutiva útil"
+      "Coordenadas atómicas experimentales de todos los homólogos",
+      "Variación aleatoria sin señal evolutiva interpretable"
     ],
     "correcta": 1,
     "explicacion": "Conservación, coevolución y especificidad se extraen de MSAs."
@@ -291,10 +291,10 @@
     "id": 25,
     "enunciado": "Una posición conservada suele indicar:",
     "opciones": [
-      "Una posición sin presión selectiva detectable",
-      "Un residuo que cambia libremente en todos los homólogos",
+      "Una posición tolerante a muchos cambios sin efecto funcional",
+      "Un residuo variable sin restricción entre homólogos",
       "Importancia para función o estructura de la familia",
-      "Un error sistemático de secuenciación"
+      "Un sesgo técnico repetido en las secuencias usadas"
     ],
     "correcta": 2,
     "explicacion": "La conservación sugiere restricción evolutiva."
@@ -303,9 +303,9 @@
     "id": 26,
     "enunciado": "Una SDP es:",
     "opciones": [
-      "Una posición idéntica en todas las subfamilias",
-      "Un residuo variable sin patrón de subfamilia",
-      "Una región eliminada del alineamiento por baja calidad",
+      "Una posición conservada igual en todas las subfamilias",
+      "Un residuo variable sin asociación a grupos funcionales",
+      "Una región filtrada por baja confianza del alineamiento",
       "Una posición diferencialmente conservada entre subfamilias"
     ],
     "correcta": 3,
@@ -316,9 +316,9 @@
     "enunciado": "Las SDPs suelen apuntar a:",
     "opciones": [
       "Residuos relacionados con especificidad funcional",
-      "Residuos irrelevantes para diferencias entre subfamilias",
-      "Posiciones conservadas sólo por estabilidad global",
-      "Errores de alineamiento sin significado funcional"
+      "Residuos variables sin relación con preferencias de subfamilia",
+      "Posiciones conservadas por estabilidad general de la familia",
+      "Columnas mal alineadas que simulan patrones funcionales"
     ],
     "correcta": 0,
     "explicacion": "Algunas pueden participar en interfaces proteína-proteína."
@@ -327,10 +327,10 @@
     "id": 28,
     "enunciado": "Las mutaciones correlacionadas inter-proteína pueden ayudar a:",
     "opciones": [
-      "Elegir poses con residuos coevolutivos alejados",
+      "Favorecer poses donde residuos coevolutivos quedan separados",
       "Seleccionar el complejo de docking correcto",
-      "Ignorar contactos entre las dos cadenas",
-      "Seleccionar orientaciones incompatibles con la coevolución"
+      "Descartar restricciones entre cadenas durante el ranking",
+      "Priorizar orientaciones que contradicen la señal evolutiva"
     ],
     "correcta": 1,
     "explicacion": "La coevolución entre partners aporta restricciones."
@@ -339,10 +339,10 @@
     "id": 29,
     "enunciado": "AlphaFold-Multimer modifica AlphaFold principalmente en:",
     "opciones": [
-      "Eliminar toda información de MSA",
-      "Usar sólo docking rígido posterior",
+      "Descartar señales de MSA para evitar sesgos de ortología",
+      "Añadir un docking rígido posterior como paso principal",
       "El emparejamiento de secuencias del MSA por organismo",
-      "Predecir cada cadena aislada sin emparejar secuencias"
+      "Modelar cadenas aisladas y combinarlas después por superposición"
     ],
     "correcta": 2,
     "explicacion": "La generación de MSA pareado ayuda a modelar complejos."
@@ -351,9 +351,9 @@
     "id": 30,
     "enunciado": "El ipTM score de AlphaFold-Multimer estima:",
     "opciones": [
-      "La longitud total del complejo",
-      "La identidad de secuencia entre monómeros",
-      "La cobertura de literatura de la interacción",
+      "El tamaño total del ensamblaje modelado",
+      "La identidad de secuencia media entre cadenas",
+      "El soporte bibliográfico de la pareja de proteínas",
       "Confianza en la interfaz modelada"
     ],
     "correcta": 3,
@@ -364,9 +364,9 @@
     "enunciado": "Según las diapositivas, AlphaFold-Multimer predice superficies de interacción con:",
     "opciones": [
       "Mejor rendimiento que la calidad completa del complejo en muchos casos",
-      "Sin estimar contactos entre cadenas",
-      "Sólo cuando no hay MSA emparejado",
-      "Exactamente la misma precisión que un docking aleatorio"
+      "Poca utilidad cuando existen contactos intercadena claros",
+      "Dependencia de ausencia de MSA emparejado para funcionar",
+      "Precisión comparable a orientaciones aleatorias sin aprendizaje"
     ],
     "correcta": 0,
     "explicacion": "Se citan porcentajes altos de superficie correcta frente a DockQ perfecto."
@@ -375,10 +375,10 @@
     "id": 32,
     "enunciado": "Una interacción funcional no implica siempre:",
     "opciones": [
-      "Implica necesariamente contacto atómico estable",
+      "Requiere contacto atómico estable para tener efecto biológico",
       "Contacto físico directo entre proteínas",
-      "Equivale siempre a formar un complejo permanente",
-      "Sólo existe si hay una interfaz estructural resuelta"
+      "Equivale a formar un complejo permanente y aislable",
+      "Exige una interfaz estructural resuelta experimentalmente"
     ],
     "correcta": 1,
     "explicacion": "Puede reflejar participación en una misma ruta o proceso."
@@ -387,10 +387,10 @@
     "id": 33,
     "enunciado": "Una interacción física implica:",
     "opciones": [
-      "Relación funcional sin acercamiento molecular",
-      "Coexpresión sin contacto entre proteínas",
+      "Participación en la misma ruta sin acercamiento molecular",
+      "Coexpresión funcional sin evidencia de contacto",
       "Contacto molecular directo o formación de complejo",
-      "Cocitación bibliográfica sin evidencia física"
+      "Cocitación bibliográfica como señal indirecta"
     ],
     "correcta": 2,
     "explicacion": "Es un subconjunto más estricto que asociación funcional."
@@ -399,9 +399,9 @@
     "id": 34,
     "enunciado": "Un buen predictor de interacción debería integrar:",
     "opciones": [
-      "Una sola fuente de evidencia sin validación",
-      "Sólo longitud de secuencia de las proteínas",
-      "Únicamente nombres de genes en la literatura",
+      "Una fuente dominante de evidencia sin calibración externa",
+      "Longitud de secuencia y tamaño esperado del complejo",
+      "Nombres de genes y frecuencia de mención en literatura",
       "Evidencia genómica, evolutiva, experimental y estructural"
     ],
     "correcta": 3,
@@ -412,9 +412,9 @@
     "enunciado": "La predicción de complejos por deep learning ha cambiado el campo porque:",
     "opciones": [
       "Puede modelar interfaces directamente a partir de secuencias y plantillas aprendidas",
-      "Sólo enumera pares de proteínas sin estructura",
-      "Depende exclusivamente de docking rígido clásico",
-      "No usa información aprendida de estructuras previas"
+      "Enumera parejas candidatas sin proponer geometría de complejo",
+      "Depende de docking rígido clásico como etapa central",
+      "Evita aprender patrones de estructuras resueltas previamente"
     ],
     "correcta": 0,
     "explicacion": "AlphaFold-Multimer y AF3 son ejemplos de este cambio."

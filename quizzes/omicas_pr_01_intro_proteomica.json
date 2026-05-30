@@ -4,9 +4,9 @@
     "enunciado": "PeptideShaker se usa para:",
     "opciones": [
       "Identificación de proteínas usando resultados de motores de búsqueda",
-      "Adquisición directa de espectros desde el espectrómetro",
-      "Diseño de digestiones in silico sin validar resultados",
-      "Cuantificación dirigida sin integrar motores de búsqueda"
+      "Control de adquisición LC-MS/MS durante corridas dependientes de datos",
+      "Generación de bases de datos teóricas antes de lanzar búsquedas",
+      "Cuantificación dirigida de transiciones sin revisar PSMs"
     ],
     "correcta": 0,
     "explicacion": "El PDF destaca su interfaz y utilidad para identificación."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "OpenMS permite:",
     "opciones": [
-      "Controlar el voltaje de la fuente de ionización",
+      "Configurar parámetros instrumentales de la fuente durante la adquisición",
       "Diversos análisis de datos de espectrometría de masas",
-      "Reemplazar al detector físico del espectrómetro",
-      "Inferir proteínas sin datos espectrométricos"
+      "Sustituir el detector físico por un módulo de procesamiento",
+      "Inferir proteínas a partir de anotaciones genómicas sin espectros"
     ],
     "correcta": 1,
     "explicacion": "Es una plataforma de análisis MS."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "MZmine3 es especialmente conocido en:",
     "opciones": [
-      "Búsqueda principal de PSMs en proteómica bottom-up",
-      "Cuantificación dirigida de péptidos en triple cuadrupolo",
+      "Validación de PSMs en flujos clásicos de proteómica bottom-up",
+      "Diseño de métodos MRM para cuantificación dirigida",
       "Metabolómica por espectrometría de masas",
-      "Análisis de imágenes de geles 2D"
+      "Segmentación de spots en geles 2D antes de digestión"
     ],
     "correcta": 2,
     "explicacion": "El PDF menciona que integra nuevas herramientas."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "MaxQuant se usa para:",
     "opciones": [
-      "Calibrar físicamente el láser MALDI durante la adquisición",
-      "Diseñar cebadores para amplificación de genes",
-      "Separar proteínas intactas antes de la digestión",
+      "Ajustar en tiempo real la potencia del láser MALDI",
+      "Diseñar cebadores para verificar genes candidatos por PCR",
+      "Fraccionar proteínas intactas antes de generar péptidos",
       "Procesar datos de espectrometría de masas y cuantificación"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "FragPipe destaca por:",
     "opciones": [
       "Análisis rápidos de identificación y cuantificación, incluyendo DIA-NN",
-      "Un protocolo húmedo para digerir proteínas en gel",
-      "Un instrumento MALDI dedicado a imagen tisular",
-      "Edición manual de espectros sin identificación automatizada"
+      "Un flujo experimental de digestión en gel previo a LC-MS/MS",
+      "Un instrumento MALDI optimizado para imagen molecular",
+      "Curación manual de espectros sin motores de identificación"
     ],
     "correcta": 0,
     "explicacion": "El PDF lo menciona como herramienta útil para muchos análisis."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "Estimar proteínas desde mRNA es limitado porque:",
     "opciones": [
-      "El mRNA siempre predice la abundancia proteica",
+      "La normalización de mRNA corrige por completo traducción y degradación",
       "mRNA y proteínas no siempre correlacionan bien",
-      "Todas las proteínas se traducen con la misma eficiencia",
-      "La estabilidad proteica no influye en la abundancia final"
+      "La eficiencia de traducción puede asumirse constante entre genes",
+      "La vida media proteica se deduce directamente del nivel de transcrito"
     ],
     "correcta": 1,
     "explicacion": "Hay regulación translacional, degradación y modificaciones."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "La complejidad aumenta al acercarse al fenotipo porque:",
     "opciones": [
-      "El RNA elimina todas las diferencias entre genotipo y fenotipo",
-      "Las proteínas carecen de modificaciones tras la traducción",
+      "El RNA captura por completo los estados funcionales de cada proteína",
+      "Las proteínas mantienen una forma funcional fija tras traducirse",
       "Existen más niveles de regulación y modificación",
-      "La actividad celular depende solo de la secuencia de DNA"
+      "La actividad celular se explica si se conoce la secuencia codificante"
     ],
     "correcta": 2,
     "explicacion": "Esto desacopla DNA, RNA, proteína y función."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "Una proteína se define funcionalmente por:",
     "opciones": [
-      "Únicamente la longitud del gen que la codifica",
-      "Solo su masa molecular teórica",
-      "Exclusivamente el nivel de mRNA correspondiente",
+      "La longitud del gen y el número de exones anotados",
+      "Su masa molecular teórica y el péptido más abundante",
+      "El nivel de mRNA usado como aproximación a abundancia",
       "Su actividad, interacciones, modificaciones y localización"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "Las modificaciones postraduccionales pueden:",
     "opciones": [
       "Cambiar actividad, interacción o localización proteica",
-      "Mantener invariable la función aunque cambie el residuo modificado",
-      "Convertir siempre una proteína en un transcrito nuevo",
-      "Eliminar toda regulación alostérica"
+      "Modificar masa sin alterar reconocimiento por partners o enzimas",
+      "Generar una isoforma transcripcional alternativa a partir de la proteína",
+      "Sustituir la regulación alostérica por un cambio irreversible"
     ],
     "correcta": 0,
     "explicacion": "Son fundamentales para entender función."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "Una limitación frente a ácidos nucleicos es que:",
     "opciones": [
-      "Las proteínas se amplifican con polimerasa igual que el DNA",
+      "Las proteínas pueden copiarse si se conservan sus péptidos molde",
       "No existe una PCR para amplificar proteínas",
-      "Los péptidos conservan una plantilla complementaria amplificable",
-      "La detección proteica no depende de la sensibilidad instrumental"
+      "Los péptidos conservan una hebra complementaria detectable por cebadores",
+      "La sensibilidad instrumental pesa menos que en análisis de ácidos nucleicos"
     ],
     "correcta": 1,
     "explicacion": "La sensibilidad instrumental es crítica."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "La proteómica permite:",
     "opciones": [
-      "Inferir proteínas solo desde niveles de mRNA",
-      "Medir únicamente genes potencialmente codificantes",
+      "Estimar proteínas a partir de abundancias transcriptómicas normalizadas",
+      "Medir regiones codificantes para anticipar productos proteicos",
       "Identificar y cuantificar proteínas directamente",
-      "Evitar por completo la información experimental sobre péptidos"
+      "Sustituir espectros peptídicos por anotaciones de ORFs"
     ],
     "correcta": 2,
     "explicacion": "Evita inferir todo desde RNA."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "QTRAP 6500 es:",
     "opciones": [
-      "Un Orbitrap de alta resolución para shotgun no dirigido",
-      "Un sistema MALDI para imagen molecular de tejidos",
-      "Un cromatógrafo líquido sin analizador de masas",
+      "Un analizador de alta resolución orientado a shotgun global",
+      "Una plataforma MALDI para imagen molecular de tejidos",
+      "Un sistema LC usado como separación previa sin MS/MS",
       "Un triple cuadrupolo para cuantificación dirigida"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "TimsTOF fleX y SCP combinan:",
     "opciones": [
       "MALDI, electrospray, cuadrupolo y tiempo de vuelo en equipos híbridos",
-      "Solo cromatografía líquida sin ionización",
-      "Un triple cuadrupolo dedicado exclusivamente a MRM",
-      "Un sistema de gel 2D sin analizador de masas"
+      "Cromatografía líquida acoplada a detección UV de péptidos",
+      "Triple cuadrupolo optimizado para transiciones MRM",
+      "Separación por gel 2D seguida de escaneo densitométrico"
     ],
     "correcta": 0,
     "explicacion": "El PDF los presenta como instrumentos Bruker."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "Una aplicación actual de MALDI es:",
     "opciones": [
-      "Secuenciación rutinaria de péptidos por ESI-LC",
+      "Adquisición LC-ESI para shotgun profundo de péptidos",
       "Imagen molecular de tejidos",
-      "Cuantificación de transiciones MRM en plasma",
-      "Digestión tríptica para identificar spots de gel"
+      "Monitorización dirigida de transiciones en plasma",
+      "Separación previa de spots proteicos antes de digestión"
     ],
     "correcta": 1,
     "explicacion": "Asocia espectros a coordenadas del tejido."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "La proteómica top-down analiza:",
     "opciones": [
-      "Péptidos trípticos generados por digestión completa",
-      "Transcritos completos antes de traducirse",
+      "Péptidos proteotípicos tras digestión enzimática",
+      "Transcritos completos usados para inferir proteoformas",
       "Proteínas intactas",
-      "Spots de gel recortados y digeridos antes de MS"
+      "Proteínas separadas en gel y luego digeridas para MS"
     ],
     "correcta": 2,
     "explicacion": "Conserva información de la proteína completa."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "Una limitación de top-down es:",
     "opciones": [
-      "Aumentar siempre la cobertura proteómica frente a bottom-up",
-      "Eliminar la necesidad de alta resolución instrumental",
-      "Simplificar todos los espectros al usar precursores intactos",
+      "Incrementar de forma rutinaria la cobertura frente a bottom-up",
+      "Reducir la exigencia de resolución al conservar proteoformas",
+      "Simplificar la interpretación al fragmentar precursores intactos",
       "Menor número de proteínas analizables y necesidad de alta resolución"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "La proteómica bottom-up analiza:",
     "opciones": [
       "Péptidos generados por digestión de proteínas",
-      "Proteínas intactas sin digestión previa",
-      "Transcritos completos usados como moléculas analíticas",
-      "Metabolitos pequeños sin enlaces peptídicos"
+      "Proteoformas intactas seleccionadas antes de fragmentar",
+      "Transcritos completos usados para estimar proteínas",
+      "Metabolitos pequeños separados en LC-MS no peptídica"
     ],
     "correcta": 0,
     "explicacion": "Infere proteínas a partir de péptidos."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "Una limitación de bottom-up es:",
     "opciones": [
-      "Conservar siempre combinaciones de isoformas y PTMs",
+      "Mantener intacta la combinación de isoformas y PTMs",
       "Pérdida de información de la proteína completa",
-      "Medir proteínas intactas sin ambigüedad de inferencia",
-      "Eliminar el problema de asignar péptidos compartidos"
+      "Resolver proteoformas intactas sin inferencia proteína-péptido",
+      "Asignar péptidos compartidos sin ambigüedad entre proteínas"
     ],
     "correcta": 1,
     "explicacion": "Al digerir se pierde el contexto completo de isoformas o modificaciones combinadas."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "Un flujo bottom-up tras enriquecimiento implica:",
     "opciones": [
-      "Digerir toda la muestra antes de seleccionar el subproteoma",
-      "Secuenciar el RNA del complejo sin espectrometría de masas",
+      "Digerir la mezcla completa y enriquecer después péptidos proteotípicos",
+      "Secuenciar el RNA asociado al complejo para inferir sus proteínas",
       "Purificar un grupo de proteínas y después digerirlas",
-      "Evitar la digestión para analizar solo proteínas intactas"
+      "Mantener el complejo intacto para un análisis top-down global"
     ],
     "correcta": 2,
     "explicacion": "Reduce complejidad antes de MS."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "La espectrometría de masas aporta:",
     "opciones": [
-      "Solo imágenes de gel sin información de masa",
-      "Lecturas de nucleótidos alineadas a un genoma",
-      "Medidas de fluorescencia sin fragmentación peptídica",
+      "Imágenes densitométricas de gel como señal final de identificación",
+      "Lecturas de nucleótidos alineadas a ORFs codificantes",
+      "Intensidades fluorescentes de péptidos sin información de masa",
       "Espectros para deducir secuencia y cuantificar péptidos"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "El enfoque ómico actual frente al reduccionista estudia:",
     "opciones": [
       "Cientos o miles de proteínas simultáneamente",
-      "Una única proteína aislada sin comparar redes",
-      "Solo un péptido marcador por experimento",
-      "Únicamente una modificación puntual concreta"
+      "Una proteína candidata validada fuera del contexto celular",
+      "Un conjunto mínimo de péptidos marcadores sin explorar el sistema",
+      "Una modificación puntual elegida antes de medir el proteoma"
     ],
     "correcta": 0,
     "explicacion": "No se limita a una proteína individual."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "El análisis de redes busca:",
     "opciones": [
-      "Ordenar proteínas solo por masa molecular",
+      "Ordenar proteínas por masa molecular y abundancia aislada",
       "Entender interacciones y procesos, no sólo moléculas aisladas",
-      "Evaluar cada proteína sin contexto de sus vecinos",
-      "Sustituir datos experimentales por una lista de genes"
+      "Evaluar cada proteína por separado antes de integrar relaciones",
+      "Proyectar una lista de genes sobre rutas sin evidencia proteica"
     ],
     "correcta": 1,
     "explicacion": "El PDF propone interpretar proteínas en su contexto."

@@ -4,9 +4,9 @@
     "enunciado": "La espectrometría de masas no es cuantitativa per se porque:",
     "opciones": [
       "La señal no se traduce directamente en concentración",
-      "Todas las moléculas ionizan con la misma eficiencia",
-      "El detector mide molaridad absoluta directamente",
-      "La matriz no afecta a la intensidad detectada"
+      "La eficiencia de ionización puede asumirse equivalente tras normalizar",
+      "La intensidad MS1 equivale a concentración molar si el péptido es único",
+      "Los efectos de matriz se corrigen por el tiempo de retención"
     ],
     "correcta": 0,
     "explicacion": "Se necesitan estrategias de cuantificación y normalización."
@@ -15,10 +15,10 @@
     "id": 2,
     "enunciado": "El flujo clásico 2DE + PMF cuantificaba mediante:",
     "opciones": [
-      "Ratios de iones reporteros en MS/MS",
+      "Relación entre canales reporteros después de identificar el spot",
       "Intensidad de spots o bandas en el gel",
-      "Pares de picos isotópicos MS1 tras SILAC",
-      "Áreas de XIC de péptidos en LC-MS/MS"
+      "Pares isotópicos MS1 generados por marcaje metabólico",
+      "Áreas de cromatogramas extraídos tras LC-MS/MS"
     ],
     "correcta": 1,
     "explicacion": "Luego se identificaban proteínas por MS."
@@ -27,10 +27,10 @@
     "id": 3,
     "enunciado": "El rango dinámico del proteoma se refiere a:",
     "opciones": [
-      "Diferencias de masa entre isótopos de un mismo péptido",
-      "Rango de tiempos de retención cromatográfica",
+      "Separación entre picos isotópicos de un mismo precursor",
+      "Ventana cromatográfica cubierta por un gradiente LC",
       "Diferencias de abundancia entre proteínas",
-      "Número de péptidos seleccionados para MS/MS"
+      "Cantidad de precursores seleccionados en cada ciclo DDA"
     ],
     "correcta": 2,
     "explicacion": "Proteínas muy abundantes pueden ocultar las menos abundantes."
@@ -39,9 +39,9 @@
     "id": 4,
     "enunciado": "El plasma humano es problemático porque:",
     "opciones": [
-      "Todas las proteínas plasmáticas tienen abundancia similar",
-      "El plasma carece de proteínas de alta abundancia",
-      "Las proteínas sanguíneas no pueden ionizarse",
+      "Las proteínas plasmáticas minoritarias dominan la señal total",
+      "Las proteínas abundantes se eliminan durante la ionización",
+      "La matriz sanguínea homogeneiza la respuesta de péptidos distintos",
       "Pocas proteínas dominan la masa proteica total"
     ],
     "correcta": 3,
@@ -52,9 +52,9 @@
     "enunciado": "La cuantificación relativa compara:",
     "opciones": [
       "La misma proteína entre muestras o condiciones",
-      "Todas las proteínas dentro de una muestra como ranking absoluto",
-      "Masas de péptidos frente a una digestión teórica",
-      "Longitud de proteína frente a número de espectros"
+      "Proteínas distintas dentro de una muestra para estimar copias absolutas",
+      "Masas experimentales frente a digestiones teóricas de una base de datos",
+      "Longitud proteica frente a conteos espectrales sin comparar condiciones"
     ],
     "correcta": 0,
     "explicacion": "Da ratios o cambios, no concentración absoluta directa."
@@ -63,10 +63,10 @@
     "id": 6,
     "enunciado": "La cuantificación absoluta compara:",
     "opciones": [
-      "Ratios de la misma proteína entre condiciones",
+      "Cambios relativos de una proteína entre tratamientos",
       "Abundancias de proteínas dentro de una muestra",
-      "Solo el color de spots en un gel",
-      "Presencia o ausencia sin estimar abundancia"
+      "Intensidad de spots expresada como porcentaje de cambio relativo",
+      "Presencia o ausencia de péptidos sin calibración de cantidad"
     ],
     "correcta": 1,
     "explicacion": "Puede requerir estándares para obtener unidades reales."
@@ -75,10 +75,10 @@
     "id": 7,
     "enunciado": "Los geles 2D pueden revelar:",
     "opciones": [
-      "Duplicados de PCR identificados por UMI",
-      "Iones reporteros liberados en MS/MS",
+      "Duplicados de preparación reconocidos por índices moleculares",
+      "Canales reporteros liberados tras fragmentación isobárica",
       "Isoformas o modificaciones que cambian la migración",
-      "Transiciones precursor-fragmento monitorizadas"
+      "Transiciones precursor-fragmento en un método dirigido"
     ],
     "correcta": 2,
     "explicacion": "Una modificación puede desplazar el spot."
@@ -87,9 +87,9 @@
     "id": 8,
     "enunciado": "En LC-MS/MS, los cromatogramas aportan:",
     "opciones": [
-      "Orden de aminoácidos sin fragmentación",
-      "Etiquetas de compartimentos subcelulares",
-      "Asignación taxonómica por librerías",
+      "Orden de aminoácidos inferido a partir del tiempo de retención",
+      "Etiquetas de localización subcelular independientes de intensidad",
+      "Asignación taxonómica basada en librerías de fragmentos",
       "Información cuantitativa de péptidos"
     ],
     "correcta": 3,
@@ -100,9 +100,9 @@
     "enunciado": "SILAC es:",
     "opciones": [
       "Marcaje metabólico con aminoácidos isotópicos en cultivo celular",
-      "Marcaje químico isobárico después de la digestión",
-      "Integración label-free de XICs sin marcaje",
-      "Adición de péptidos sintéticos tras la lisis"
+      "Marcaje químico isobárico aplicado a péptidos digeridos",
+      "Cuantificación label-free por integración de XICs",
+      "Adición post-lisis de péptidos sintéticos pesados"
     ],
     "correcta": 0,
     "explicacion": "Las células incorporan los aminoácidos al sintetizar proteínas."
@@ -111,10 +111,10 @@
     "id": 10,
     "enunciado": "En SILAC se usan a menudo Lys y Arg porque:",
     "opciones": [
-      "Son fluoróforos detectados fuera del espectrómetro",
+      "Generan etiquetas fluorescentes separables antes de MS",
       "Son sitios de corte de tripsina y marcan la mayoría de péptidos",
-      "Detienen la proteólisis después de la digestión",
-      "Generan iones reporteros TMT en MS/MS"
+      "Bloquean la actividad de tripsina al incorporarse a proteínas",
+      "Liberan iones reporteros equivalentes a TMT en MS/MS"
     ],
     "correcta": 1,
     "explicacion": "Asegura incorporación en péptidos trípticos."
@@ -123,10 +123,10 @@
     "id": 11,
     "enunciado": "Una ventaja de SILAC es:",
     "opciones": [
-      "Multiplexar decenas de biopsias no cultivables sin marcaje",
-      "Eliminar la necesidad de medición por MS",
+      "Aplicarse directamente a biopsias primarias sin cultivo previo",
+      "Cuantificar proteínas mediante fluorescencia sin espectrometría",
       "Mezclar muestras al inicio y reducir variabilidad experimental posterior",
-      "Separar péptidos únicamente por punto isoeléctrico"
+      "Separar las condiciones por punto isoeléctrico antes de mezclarlas"
     ],
     "correcta": 2,
     "explicacion": "Extracción, digestión y análisis afectan conjuntamente a todas."
@@ -135,9 +135,9 @@
     "id": 12,
     "enunciado": "SILAC cuantifica usando:",
     "opciones": [
-      "Iones reporteros liberados en MS/MS",
-      "Número de PSMs asignados a cada proteína",
-      "Valores Ct de genes de referencia",
+      "Iones reporteros generados tras fragmentar etiquetas isobáricas",
+      "Conteos espectrales normalizados por longitud proteica",
+      "Ciclos umbral de genes de referencia tras retrotranscripción",
       "Intensidades de picos o áreas de péptidos isotópicamente distintos"
     ],
     "correcta": 3,
@@ -148,9 +148,9 @@
     "enunciado": "SILAC es útil para estudiar:",
     "opciones": [
       "Dinámica de síntesis y degradación proteica",
-      "Genotipado de SNPs en una población",
-      "Medición directa de metilación del DNA",
-      "Secuenciación de RNAs pequeños"
+      "Frecuencias alélicas de SNPs en una cohorte",
+      "Patrones de metilación de citosinas en DNA",
+      "Perfiles de RNAs pequeños marcados isotópicamente"
     ],
     "correcta": 0,
     "explicacion": "El marcaje metabólico permite seguir renovación de proteínas."
@@ -159,10 +159,10 @@
     "id": 14,
     "enunciado": "Una limitación de SILAC es:",
     "opciones": [
-      "No requerir incorporación metabólica",
+      "Poder añadirse después de lisar cualquier muestra",
       "Difícil aplicación a biopsias o muestras no cultivables",
-      "Funcionar solo con spots de proteína purificada",
-      "No necesitar crecimiento celular durante el marcaje"
+      "Depender de spots purificados en gel antes del marcaje",
+      "No requerir crecimiento celular durante la incorporación"
     ],
     "correcta": 1,
     "explicacion": "Requiere incorporación metabólica de aminoácidos marcados."
@@ -171,10 +171,10 @@
     "id": 15,
     "enunciado": "Otra limitación de SILAC es:",
     "opciones": [
-      "Todas las formas isotópicas se fusionan en un único pico",
-      "Solo permite comparar una condición",
+      "Las formas isotópicas se vuelven indistinguibles en MS1",
+      "El diseño impide comparar más de dos estados de marcaje",
       "División de señal y aumento de complejidad espectral",
-      "Elimina la complejidad cromatográfica"
+      "Reduce el número de especies observadas por cada péptido"
     ],
     "correcta": 2,
     "explicacion": "Cada péptido aparece en varias versiones isotópicas."
@@ -183,9 +183,9 @@
     "id": 16,
     "enunciado": "iTRAQ y TMT son:",
     "opciones": [
-      "Marcajes metabólicos con aminoácidos pesados",
-      "Métodos label-free por intensidad cromatográfica",
-      "Enzimas usadas para digerir proteínas",
+      "Marcajes metabólicos incorporados durante crecimiento celular",
+      "Métodos label-free basados en áreas cromatográficas",
+      "Reactivos enzimáticos para generar péptidos trípticos",
       "Marcajes isobáricos"
     ],
     "correcta": 3,
@@ -196,9 +196,9 @@
     "enunciado": "El grupo reactivo de iTRAQ/TMT se une a:",
     "opciones": [
       "Grupos amino de péptidos",
-      "La columna fosfato del DNA",
-      "Exclusivamente tioles después de reducción",
-      "Solo grupos carboxilo de péptidos"
+      "Grupos fosfato de ácidos nucleicos contaminantes",
+      "Tioles reducidos cuando se bloquean cisteínas",
+      "Grupos carboxilo activados tras la digestión"
     ],
     "correcta": 0,
     "explicacion": "Marca el extremo N-terminal y lisinas."
@@ -207,10 +207,10 @@
     "id": 18,
     "enunciado": "La cuantificación iTRAQ/TMT se basa en:",
     "opciones": [
-      "Desplazamientos de masa MS1 entre pares pesado/ligero",
+      "Desplazamientos precursor pesado/ligero observados en MS1",
       "Iones reporteros en MS/MS",
-      "Intensidad de spots en geles 2D",
-      "Conteo de PSMs sin canales reporteros"
+      "Densidad de spots tras separación por gel 2D",
+      "Conteo de PSMs normalizado por longitud proteica"
     ],
     "correcta": 1,
     "explicacion": "Cada etiqueta libera un reportero de masa distinta."
@@ -219,10 +219,10 @@
     "id": 19,
     "enunciado": "En MS1, péptidos isobáricos de distintas muestras:",
     "opciones": [
-      "Se separan por masas precursoras distintas",
-      "Eluyen solo en corridas LC diferentes",
+      "Se distinguen por desplazamientos de masa del precursor",
+      "Se resuelven al analizarlos en corridas LC separadas por canal",
       "Se solapan en un mismo pico",
-      "Solo se detectan si también llevan SILAC"
+      "Necesitan un segundo marcaje SILAC para aparecer en MS1"
     ],
     "correcta": 2,
     "explicacion": "La etiqueta completa tiene la misma masa."
@@ -231,9 +231,9 @@
     "id": 20,
     "enunciado": "Una limitación de marcaje isobárico es:",
     "opciones": [
-      "Aumento artificial del ratio verdadero",
-      "Imposibilidad de multiplexar muestras",
-      "Eliminación completa de señales contaminantes",
+      "Amplificación aparente de diferencias por fragmentos coaislados",
+      "Reducción del multiplexado al mezclar canales en MS1",
+      "Desaparición de interferencias al compartir masa precursora",
       "Compresión de ratios por coaislamiento de contaminantes"
     ],
     "correcta": 3,
@@ -244,9 +244,9 @@
     "enunciado": "El marcaje isobárico sirve para:",
     "opciones": [
       "Cuantificación relativa multiplexada",
-      "Cuantificación absoluta sin estándares",
-      "Secuenciación de novo sin fragmentación",
-      "Enriquecimiento físico de fracciones subcelulares"
+      "Cuantificación absoluta sin curva ni estándar interno",
+      "Secuenciación de novo usando masa precursora como criterio principal",
+      "Separación física de fracciones subcelulares antes de MS"
     ],
     "correcta": 0,
     "explicacion": "Permite comparar varias muestras en un análisis."
@@ -255,10 +255,10 @@
     "id": 22,
     "enunciado": "En proteómica single-cell con TMT, un carrier ayuda a:",
     "opciones": [
-      "Definir la masa reportera de cada canal",
+      "Asignar masas reporteras distintas a células individuales",
       "Aumentar señal para identificación",
-      "Eliminar todos los valores perdidos",
-      "Reemplazar la muestra single-cell por bulk"
+      "Completar valores perdidos sin introducir interferencias",
+      "Usar una muestra bulk como sustituto cuantitativo directo"
     ],
     "correcta": 1,
     "explicacion": "Suma material para detectar péptidos."
@@ -267,10 +267,10 @@
     "id": 23,
     "enunciado": "La cuantificación label-free por intensidad usa:",
     "opciones": [
-      "Número de aminoácidos de la proteína",
-      "Intensidades de iones reporteros TMT",
+      "Longitud proteica como proxy de intensidad total",
+      "Intensidades de canales reporteros en MS2",
       "Área de XICs de péptidos",
-      "Diferencias Ct frente a housekeeping"
+      "Diferencias de Ct frente a genes de referencia"
     ],
     "correcta": 2,
     "explicacion": "Integra el perfil cromatográfico."
@@ -279,9 +279,9 @@
     "id": 24,
     "enunciado": "Spectral counting cuenta:",
     "opciones": [
-      "Área bajo cada pico cromatográfico",
-      "Número de sitios trípticos teóricos",
-      "Canales reporteros de MS2",
+      "Intensidad integrada de cada cromatograma extraído",
+      "Péptidos teóricos esperados tras digestión completa",
+      "Canales reporteros liberados en MS2",
       "PSMs o espectros asignados a proteínas"
     ],
     "correcta": 3,
@@ -292,9 +292,9 @@
     "enunciado": "NSAF corrige principalmente por:",
     "opciones": [
       "Longitud de la proteína",
-      "Eficiencia de ionización del péptido",
-      "Canal de marcaje de la muestra",
-      "Error de masa en ppm"
+      "Eficiencia de ionización de cada péptido identificado",
+      "Canal isobárico asignado a cada muestra",
+      "Error de masa usado como filtro de identificación"
     ],
     "correcta": 0,
     "explicacion": "Las proteínas grandes generan más péptidos potenciales."
@@ -303,10 +303,10 @@
     "id": 26,
     "enunciado": "emPAI relaciona:",
     "opciones": [
-      "Los tres péptidos más intensos de una proteína",
+      "La suma de los péptidos más intensos de una proteína",
       "Péptidos observados frente a péptidos observables teóricos",
-      "Número de iones reporteros detectados",
-      "Alineamiento de tiempos de retención"
+      "Número de canales reporteros detectados por proteína",
+      "Alineamiento de tiempos de retención entre corridas"
     ],
     "correcta": 1,
     "explicacion": "Es un índice de abundancia aproximado."
@@ -315,10 +315,10 @@
     "id": 27,
     "enunciado": "Top3 usa:",
     "opciones": [
-      "Todos los PSMs normalizados por longitud",
+      "PSMs totales corregidos por longitud proteica",
       "Péptidos observados frente a observables",
       "Los tres péptidos más intensos de una proteína",
-      "Transiciones precursor-fragmento dirigidas"
+      "Transiciones precursor-fragmento monitorizadas en MRM"
     ],
     "correcta": 2,
     "explicacion": "La suma estima la abundancia proteica."
@@ -327,9 +327,9 @@
     "id": 28,
     "enunciado": "DDA cuantifica por intensidad normalmente en:",
     "opciones": [
-      "La región de iones reporteros TMT en MS2",
-      "Conteos de transcritos tras mapeo",
-      "Tiempo de permanencia de transiciones MRM",
+      "Canales reporteros de etiquetas isobáricas en MS2",
+      "Conteos transcriptómicos normalizados tras mapeo",
+      "Tiempo de permanencia asignado a transiciones dirigidas",
       "MS1"
     ],
     "correcta": 3,
@@ -340,9 +340,9 @@
     "enunciado": "Para definir bien un pico cromatográfico se necesitan:",
     "opciones": [
       "Varios puntos o espectros a lo largo del pico",
-      "Un único scan en el ápice del pico",
-      "Ausencia total de información de retención",
-      "Solo la masa teórica del péptido"
+      "Un scan representativo en el ápice con máxima intensidad",
+      "El m/z del precursor sin información temporal de elución",
+      "La masa teórica del péptido y su carga esperada"
     ],
     "correcta": 0,
     "explicacion": "El PDF menciona 6-8 puntos como referencia."
@@ -351,10 +351,10 @@
     "id": 30,
     "enunciado": "SRM/MRM monitoriza:",
     "opciones": [
-      "Todas las ventanas de m/z sin selección",
+      "Ventanas amplias de m/z adquiridas de forma secuencial",
       "Transiciones precursor-fragmento",
-      "El espectro MS2 completo de cada precursor",
-      "Intensidades de spots de gel"
+      "Espectros MS2 completos de precursores seleccionados",
+      "Intensidades de spots tras separación por gel"
     ],
     "correcta": 1,
     "explicacion": "Es una estrategia dirigida en triple cuadrupolo."
@@ -363,10 +363,10 @@
     "id": 31,
     "enunciado": "MRM es sensible porque:",
     "opciones": [
-      "Fragmenta todos los precursores de forma indiscriminada",
-      "Adquiere cada ion con el mismo tiempo de permanencia",
+      "Fragmenta ventanas amplias sin priorizar transiciones",
+      "Reparte el tiempo de permanencia por igual entre todo el rango m/z",
       "Dedica tiempo de medida a transiciones concretas",
-      "Selecciona péptidos al azar en cada ciclo"
+      "Selecciona péptidos según intensidad en cada ciclo DDA"
     ],
     "correcta": 2,
     "explicacion": "Menos objetivos permiten más tiempo por transición."
@@ -375,9 +375,9 @@
     "id": 32,
     "enunciado": "En PRM se registra:",
     "opciones": [
-      "Una transición de baja resolución por fragmento",
-      "Pares de picos pesado/ligero en MS1",
-      "Intensidades de spots en gel",
+      "Una transición predefinida de baja resolución por precursor",
+      "Pares pesado/ligero cuantificados en MS1 como señal principal",
+      "Densidades de spots proteicos tras tinción",
       "Un espectro MS2 de alta resolución para cada precursor seleccionado"
     ],
     "correcta": 3,
@@ -388,9 +388,9 @@
     "enunciado": "DIA cuantifica fragmentando:",
     "opciones": [
       "Todo el rango de m/z por ventanas",
-      "Solo los N precursores más intensos",
-      "Solo transiciones MRM predefinidas",
-      "Solo un estándar peptídico aislado"
+      "Los N precursores más intensos de cada ciclo",
+      "Transiciones MRM predefinidas para péptidos diana",
+      "Un estándar peptídico aislado para cada adquisición"
     ],
     "correcta": 0,
     "explicacion": "No depende de seleccionar sólo los picos más intensos."
@@ -399,10 +399,10 @@
     "id": 34,
     "enunciado": "DIA-SWATH usa:",
     "opciones": [
-      "Etiquetas isobáricas con iones reporteros",
+      "Etiquetas isobáricas usadas para multiplexar canales",
       "Librerías de fragmentos para identificar y cuantificar péptidos",
-      "Mapas de spots de gel 2D",
-      "Genes de referencia Ct"
+      "Mapas de spots de gel 2D alineados entre muestras",
+      "Valores Ct de genes de referencia para normalización"
     ],
     "correcta": 1,
     "explicacion": "Compara espectros experimentales con espectros de referencia."
@@ -411,10 +411,10 @@
     "id": 35,
     "enunciado": "Cuantificar en MS2 con DIA mejora:",
     "opciones": [
-      "Menor selectividad que MS1 a propósito",
-      "Uso exclusivo de masas precursoras",
+      "Menor selectividad al integrar fragmentos de ventanas amplias",
+      "Dependencia exclusiva de masas precursoras para cuantificar",
       "Especificidad y relación señal/ruido en muestras complejas",
-      "Eliminación de la identificación peptídica"
+      "Cuantificación sin necesidad de identificar péptidos"
     ],
     "correcta": 2,
     "explicacion": "Los fragmentos son más selectivos que MS1."
@@ -423,9 +423,9 @@
     "id": 36,
     "enunciado": "El análisis cuantitativo final suele incluir:",
     "opciones": [
-      "Exportar espectros sin normalización",
-      "Elegir solo la enzima de digestión",
-      "Inspeccionar manualmente una proteína",
+      "Exportar matrices crudas antes de corregir sesgos de corrida",
+      "Ajustar la enzima de digestión como parámetro central del análisis",
+      "Revisar manualmente una proteína representativa por condición",
       "Log-transformación, normalización, PCA, clustering y análisis diferencial"
     ],
     "correcta": 3,
