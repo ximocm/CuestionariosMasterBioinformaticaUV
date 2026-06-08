@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "La enorme cantidad de datos obliga a combinar disciplinas."
+  },
+  {
+    "id": 23,
+    "enunciado": "Si el mRNA de un gen aumenta claramente pero la proteína no cambia, la conclusión más prudente es:",
+    "opciones": [
+      "El experimento transcriptómico es necesariamente erróneo",
+      "La transcripción basta para predecir el fenotipo",
+      "Puede existir regulación translacional, degradación proteica o desfase temporal",
+      "La proteína debe estar más activa aunque no cambie su abundancia"
+    ],
+    "correcta": 2,
+    "explicacion": "Las capas ómicas no son copias unas de otras; cada nivel añade regulación y tiempos propios."
+  },
+  {
+    "id": 24,
+    "enunciado": "En un estudio que pretende explicar un fenotipo fisiológico inmediato, ¿qué afirmación es más defendible?",
+    "opciones": [
+      "El genoma por sí solo describe el estado funcional puntual",
+      "El transcriptoma siempre es la capa más próxima al fenotipo",
+      "Proteoma y metaboloma suelen estar más cerca del estado funcional que la secuencia de DNA",
+      "La capa más barata debe considerarse siempre la más informativa"
+    ],
+    "correcta": 2,
+    "explicacion": "DNA define potencial, pero proteínas, modificaciones y metabolitos reflejan mejor el estado celular en ese momento."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un resultado multiómico muestra cambios en RNA, proteínas y metabolitos, pero las muestras proceden de lotes distintos. El principal riesgo es:",
+    "opciones": [
+      "Que las capas ómicas midan exactamente la misma señal",
+      "Confundir diferencias de lote o población con relaciones biológicas entre capas",
+      "Que el análisis sea inválido solo si incluye metabolómica",
+      "Que la integración elimine automáticamente cualquier sesgo experimental"
+    ],
+    "correcta": 1,
+    "explicacion": "Integrar capas exige muestras comparables; si no, los efectos técnicos pueden dominar la interpretación."
   }
 ]

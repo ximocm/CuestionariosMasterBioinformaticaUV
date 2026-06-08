@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "Los errores iniciales se trasladan a estudios posteriores."
+  },
+  {
+    "id": 23,
+    "enunciado": "En un genoma eucariota se predice una ORF larga sin soporte de RNA-Seq ni señales claras de splicing. ¿Qué actitud es más correcta?",
+    "opciones": [
+      "Aceptarla como gen seguro porque una ORF larga siempre se traduce",
+      "Descartarla automáticamente porque los genes eucariotas nunca son compactos",
+      "Mantenerla como predicción provisional y buscar evidencia transcriptómica, proteómica o comparativa",
+      "Anotarla funcionalmente por longitud aunque no tenga homólogos"
+    ],
+    "correcta": 2,
+    "explicacion": "En eucariotas la estructura génica requiere evidencias adicionales; una ORF sola puede ser falso positivo."
+  },
+  {
+    "id": 24,
+    "enunciado": "Un BLAST devuelve similitud alta frente a una 'proteína hipotética conservada'. La anotación funcional más prudente sería:",
+    "opciones": [
+      "Asignar una función enzimática concreta por homología general",
+      "Anotar conservación/homología sin inventar una función molecular no demostrada",
+      "Eliminar el gen porque no tiene nombre funcional",
+      "Cambiar la predicción estructural hasta que aparezca una enzima conocida"
+    ],
+    "correcta": 1,
+    "explicacion": "La homología con proteínas no caracterizadas apoya existencia o conservación, pero no una función bioquímica específica."
+  },
+  {
+    "id": 25,
+    "enunciado": "Si una anotación fusiona por error dos genes vecinos en una sola proteína, el efecto probable en análisis posteriores es:",
+    "opciones": [
+      "Solo cambia el identificador, no la función ni los alineamientos",
+      "Puede alterar dominios predichos, ortología, rutas y cuantificación de expresión",
+      "Mejora la anotación porque las proteínas largas tienen más evidencia",
+      "Solo afecta a RNA no codificante"
+    ],
+    "correcta": 1,
+    "explicacion": "Los errores estructurales se propagan a la interpretación funcional y a comparaciones entre genomas."
   }
 ]

@@ -312,5 +312,41 @@
     ],
     "correcta": 1,
     "explicacion": "Permite comparar cobertura entre contigs o muestras."
+  },
+  {
+    "id": 27,
+    "enunciado": "En genes solapados en hebras opuestas, una librería stranded es útil porque:",
+    "opciones": [
+      "Aumenta artificialmente la longitud de las lecturas",
+      "Permite asignar lecturas a la hebra transcrita correcta",
+      "Elimina la necesidad de anotación del genoma",
+      "Convierte automáticamente conteos en TPM"
+    ],
+    "correcta": 1,
+    "explicacion": "La orientación conserva información para distinguir transcritos antisense o genes solapados."
+  },
+  {
+    "id": 28,
+    "enunciado": "Para expresión diferencial con edgeR/DESeq-like, la entrada más apropiada suele ser:",
+    "opciones": [
+      "Conteos crudos por gen o transcrito con diseño experimental",
+      "TPM ya transformados como si fueran conteos independientes",
+      "Solo porcentajes de GC por gen",
+      "Únicamente genes con fold-change alto sin replicación"
+    ],
+    "correcta": 0,
+    "explicacion": "Los modelos de diferencial estiman dispersión y normalización desde conteos; TPM sirve para otros tipos de comparación descriptiva."
+  },
+  {
+    "id": 29,
+    "enunciado": "En un análisis sin genoma de referencia, después de ensamblar un transcriptoma de novo normalmente se remapean las lecturas para:",
+    "opciones": [
+      "Cuantificar abundancia de los transcritos ensamblados",
+      "Eliminar todos los contigs que no codifican proteínas",
+      "Convertir lecturas RNA en lecturas de DNA genómico",
+      "Sustituir la normalización y el control de calidad"
+    ],
+    "correcta": 0,
+    "explicacion": "El ensamblaje crea la referencia; el remapeo permite contar cuántas lecturas apoyan cada transcrito."
   }
 ]

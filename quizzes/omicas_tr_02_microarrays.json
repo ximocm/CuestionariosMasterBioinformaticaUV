@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "La secuenciación redujo esta dependencia."
+  },
+  {
+    "id": 23,
+    "enunciado": "En un microarray de dos colores, si una muestra siempre se marca con Cy5 y la otra con Cy3, el control más útil para detectar sesgo de color es:",
+    "opciones": [
+      "Un dye swap intercambiando los fluoróforos entre muestras",
+      "Eliminar todos los genes sin señal amarilla",
+      "Usar únicamente genes housekeeping como sondas",
+      "Convertir las intensidades a genotipos"
+    ],
+    "correcta": 0,
+    "explicacion": "Intercambiar tintes permite separar diferencias biológicas de eficiencia distinta de marcaje o detección."
+  },
+  {
+    "id": 24,
+    "enunciado": "En un SNP chip bialélico, una nube de puntos intermedia entre las señales de los dos alelos suele corresponder a:",
+    "opciones": [
+      "Homocigotos para el alelo A",
+      "Homocigotos para el alelo B",
+      "Heterocigotos",
+      "Sondas sin DNA hibridado"
+    ],
+    "correcta": 2,
+    "explicacion": "Los heterocigotos hibridan con sondas de ambos alelos y quedan entre los clusters homocigotos."
+  },
+  {
+    "id": 25,
+    "enunciado": "Si se sospecha unión de una proteína a regiones no representadas en un array, ChIP-chip es peor opción que ChIP-Seq porque:",
+    "opciones": [
+      "ChIP-chip solo mide RNA y no DNA",
+      "ChIP-chip depende de sondas predefinidas",
+      "ChIP-Seq no requiere inmunoprecipitación",
+      "ChIP-Seq no necesita controles de fondo"
+    ],
+    "correcta": 1,
+    "explicacion": "La secuenciación permite descubrir señal fuera de un diseño cerrado de sondas."
   }
 ]

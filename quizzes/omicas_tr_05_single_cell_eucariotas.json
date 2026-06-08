@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "Bulk promedia la señal de todas las células."
+  },
+  {
+    "id": 23,
+    "enunciado": "Si un gen marcador esperado aparece como cero en muchas células donde debería expresarse, una explicación técnica plausible es:",
+    "opciones": [
+      "Dropout por baja captura/amplificación de moléculas",
+      "Que el gen no existe en esas células",
+      "Que t-SNE eliminó el gen de la matriz original",
+      "Que todas esas células pertenecen necesariamente a otro tejido"
+    ],
+    "correcta": 0,
+    "explicacion": "En scRNA-Seq una ausencia de señal no siempre significa ausencia biológica de transcrito."
+  },
+  {
+    "id": 24,
+    "enunciado": "Las UMIs permiten:",
+    "opciones": [
+      "Asignar una célula a su posición exacta en el tejido original",
+      "Distinguir moléculas originales de duplicados generados por PCR",
+      "Convertir RNA bacteriano en RNA poliadenilado",
+      "Determinar por sí solas el tipo celular"
+    ],
+    "correcta": 1,
+    "explicacion": "Si varias lecturas comparten UMI y gen, pueden proceder de la misma molécula inicial amplificada."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un cluster separado en UMAP/t-SNE debe interpretarse como un nuevo tipo celular solo si:",
+    "opciones": [
+      "Tiene color distinto en la figura",
+      "Está apoyado por marcadores, controles de lote y contexto biológico",
+      "Contiene pocas células y por eso es más específico",
+      "Aparece tras filtrar todos los genes de baja expresión"
+    ],
+    "correcta": 1,
+    "explicacion": "La reducción dimensional puede reflejar tipos celulares, estados, lote o calidad; hace falta validación."
   }
 ]

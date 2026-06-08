@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "El PDF remarca que no siempre se obtiene un cromosoma en un solo contig."
+  },
+  {
+    "id": 23,
+    "enunciado": "Dos ensamblajes tienen N50 parecido, pero uno contiene una unión discordante entre regiones lejanas del genoma. ¿Qué conclusión es correcta?",
+    "opciones": [
+      "El N50 descarta automáticamente errores estructurales",
+      "El ensamblaje con menos contigs siempre es mejor",
+      "La continuidad debe evaluarse junto con exactitud, completitud y coherencia biológica",
+      "Un misjoin mejora la calidad porque aumenta el tamaño de contig"
+    ],
+    "correcta": 2,
+    "explicacion": "N50 resume continuidad, pero puede mejorar artificialmente si hay uniones incorrectas."
+  },
+  {
+    "id": 24,
+    "enunciado": "Un ensamblaje con Illumina queda roto siempre en la misma repetición de 8 kb pese a tener 100x de cobertura. La mejora más lógica es:",
+    "opciones": [
+      "Aumentar solo la cobertura con las mismas lecturas de 150 pb",
+      "Usar lecturas largas que atraviesen la repetición",
+      "Reducir el valor de k hasta que todos los contigs se unan",
+      "Eliminar todas las lecturas repetidas antes de ensamblar"
+    ],
+    "correcta": 1,
+    "explicacion": "Más profundidad no resuelve una repetición si ninguna lectura o par proporciona contexto único a ambos lados."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un scaffold con Ns entre dos contigs indica que:",
+    "opciones": [
+      "La secuencia intermedia se conoce pero se oculta por baja calidad",
+      "Los contigs se han ordenado/orientado, pero queda un hueco de secuencia desconocida",
+      "El ensamblaje ya está cerrado a nivel de cromosoma",
+      "Los dos contigs proceden necesariamente de especies distintas"
+    ],
+    "correcta": 1,
+    "explicacion": "El scaffold aporta relación y distancia aproximada; el gap closing sería el paso que intentaría rellenar la secuencia."
   }
 ]

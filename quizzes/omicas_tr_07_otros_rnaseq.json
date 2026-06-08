@@ -298,5 +298,41 @@
     ],
     "correcta": 0,
     "explicacion": "Sirve para consultar y clasificar RNAs pequeños."
+  },
+  {
+    "id": 26,
+    "enunciado": "Un ensamblaje de novo de una muestra clínica genera un contig similar a un virus nuevo. El siguiente paso más prudente es:",
+    "opciones": [
+      "Publicarlo como genoma completo sin más comprobaciones",
+      "Validar cobertura, extremos y descartar contaminación o ensamblaje quimérico",
+      "Eliminarlo si no coincide al 100 % con un virus conocido",
+      "Asumir que todo contig largo procede del hospedador"
+    ],
+    "correcta": 1,
+    "explicacion": "Un contig candidato necesita evidencia adicional antes de aceptarse como genoma viral completo."
+  },
+  {
+    "id": 27,
+    "enunciado": "La circularidad aparente de un contig en datos metagenómicos puede indicar un virus circular, pero también:",
+    "opciones": [
+      "Un plásmido u otro elemento circular no viral",
+      "Un mRNA eucariota poliadenilado",
+      "Una proteína traducida incompleta",
+      "Un error imposible si la cobertura es alta"
+    ],
+    "correcta": 0,
+    "explicacion": "La estructura circular no basta para clasificar; hacen falta genes, cobertura, taxonomía y contexto."
+  },
+  {
+    "id": 28,
+    "enunciado": "Para confirmar los extremos de un genoma viral de RNA ensamblado, una técnica apropiada es:",
+    "opciones": [
+      "RACE sobre cDNA viral",
+      "Un SNP chip humano",
+      "ChIP-Seq del hospedador",
+      "DIGE de proteínas completas"
+    ],
+    "correcta": 0,
+    "explicacion": "RACE permite recuperar y validar extremos 5' o 3' que el ensamblaje puede dejar ambiguos."
   }
 ]

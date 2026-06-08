@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "Es análogo conceptual a GWAS pero con datos de microbioma."
+  },
+  {
+    "id": 23,
+    "enunciado": "Si un estudio 16S detecta que aumenta un género bacteriano, ¿qué NO puede concluirse solo con ese dato?",
+    "opciones": [
+      "Que cambió la composición taxonómica aproximada",
+      "Que hay señal compatible con cambio de comunidad",
+      "Qué genes funcionales concretos porta y expresa esa población",
+      "Que conviene validar con más resolución si la hipótesis es funcional"
+    ],
+    "correcta": 2,
+    "explicacion": "16S informa de composición, no de repertorio funcional completo ni actividad transcripcional."
+  },
+  {
+    "id": 24,
+    "enunciado": "Metagenómica y metatranscriptómica difieren porque:",
+    "opciones": [
+      "La primera mide potencial genético y la segunda actividad de genes expresados",
+      "La primera solo sirve para virus y la segunda solo para bacterias",
+      "Ambas miden exactamente lo mismo si se normaliza por profundidad",
+      "La metatranscriptómica evita cualquier sesgo de extracción o abundancia"
+    ],
+    "correcta": 0,
+    "explicacion": "El DNA indica qué podría hacer la comunidad; el RNA aproxima qué está expresando en esa condición."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un MAG recuperado de una muestra compleja debe reportarse junto con:",
+    "opciones": [
+      "Solo su longitud total, porque basta para saber si es un genoma completo",
+      "Completitud, contaminación y criterios de binning",
+      "El número de OTUs 16S aunque el ensamblaje sea shotgun",
+      "Una asignación de especie obligatoria aunque no haya marcadores suficientes"
+    ],
+    "correcta": 1,
+    "explicacion": "Los bins metagenómicos pueden estar incompletos o mezclar organismos; su calidad forma parte del resultado."
   }
 ]

@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "No toda señal bioquímica implica función biológica esencial."
+  },
+  {
+    "id": 23,
+    "enunciado": "En una enfermedad rara se secuencia solo el exoma y no aparece ninguna variante candidata. La conclusión correcta es:",
+    "opciones": [
+      "La causa genética queda descartada",
+      "Puede haber variantes reguladoras, estructurales o intrónicas no cubiertas por el exoma",
+      "El exoma detecta todas las variantes del genoma con la misma sensibilidad",
+      "Debe tratarse necesariamente de un error de fenotipado"
+    ],
+    "correcta": 1,
+    "explicacion": "El exoma es eficiente para regiones codificantes, pero no sustituye a un genoma completo cuando la causa está fuera de exones."
+  },
+  {
+    "id": 24,
+    "enunciado": "Un GWAS detecta un SNP asociado a una enfermedad. ¿Qué afirmación es más correcta?",
+    "opciones": [
+      "El SNP asociado es automáticamente la variante causal",
+      "La asociación puede marcar una región en desequilibrio de ligamiento que requiere validación",
+      "El resultado identifica directamente el gen y mecanismo molecular",
+      "La asociación solo es válida si el SNP cambia un aminoácido"
+    ],
+    "correcta": 1,
+    "explicacion": "GWAS localiza asociaciones estadísticas; causalidad y mecanismo necesitan fine mapping y validación funcional."
+  },
+  {
+    "id": 25,
+    "enunciado": "En un ChIP-Seq de un factor de transcripción, el control de input sirve principalmente para:",
+    "opciones": [
+      "Convertir automáticamente todos los picos en sitios funcionales",
+      "Corregir sesgos de accesibilidad, sonicación y mapeabilidad del DNA",
+      "Evitar por completo la necesidad de anticuerpo específico",
+      "Medir expresión diferencial de los genes cercanos"
+    ],
+    "correcta": 1,
+    "explicacion": "Un pico se interpreta mejor comparándolo con la señal de fondo esperada en esa región del genoma."
   }
 ]

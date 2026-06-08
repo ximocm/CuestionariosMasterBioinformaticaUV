@@ -262,5 +262,53 @@
     ],
     "correcta": 1,
     "explicacion": "El PDF propone interpretar proteínas en su contexto."
+  },
+  {
+    "id": 23,
+    "enunciado": "Para averiguar qué alérgenos están causando la alergia de un paciente mediante un array de proteínas, lo correcto sería:",
+    "opciones": [
+      "Fijar todos los anticuerpos del paciente en posiciones separadas del array",
+      "Fijar alérgenos en el array y detectar qué anticuerpos del paciente se unen",
+      "Usar el array solo si previamente se purifican anticuerpos monoclonales",
+      "Descartar el array porque los alérgenos no pueden inmovilizarse"
+    ],
+    "correcta": 1,
+    "explicacion": "El array presenta posibles antígenos; el suero del paciente revela cuáles reconocen sus anticuerpos."
+  },
+  {
+    "id": 24,
+    "enunciado": "En los arrays de proteínas in situ:",
+    "opciones": [
+      "Las proteínas purificadas se depositan robóticamente en cada posición",
+      "Las proteínas se sintetizan directamente en cada posición del soporte",
+      "Las proteínas se capturan por anticuerpos impresos en el soporte",
+      "Las proteínas quedan unidas a su mRNA para ser secuenciadas"
+    ],
+    "correcta": 1,
+    "explicacion": "La idea in situ es producir la proteína en la propia posición, reduciendo la necesidad de purificar cada proteína por separado."
+  },
+  {
+    "id": 25,
+    "enunciado": "Frente a la espectrometría de masas, una ventaja típica de la RMN en metabolómica es:",
+    "opciones": [
+      "Mayor sensibilidad, mayor reproducibilidad y menor tasa de falsos positivos",
+      "Mayor reproducibilidad, menor preparación de muestra y menor tasa de falsos positivos",
+      "Ser más cuantitativa, más reproducible y requerir menor preparación de muestra",
+      "Ser más cuantitativa, más sensible y requerir menor preparación de muestra"
+    ],
+    "correcta": 2,
+    "explicacion": "RMN suele ser menos sensible que MS, pero destaca por reproducibilidad, preparación simple y señal más directamente cuantitativa."
+  },
+  {
+    "id": 26,
+    "enunciado": "En un espectro de RMN, si dos señales tienen anchuras muy distintas, una interpretación razonable es que:",
+    "opciones": [
+      "Las señales anchas corresponden a moléculas grandes y las estrechas a moléculas pequeñas",
+      "Las señales anchas corresponden a moléculas más estables y las estrechas a inestables",
+      "La anchura indica presencia de oxígeno, no tamaño ni dinámica",
+      "Las señales estrechas siempre pertenecen a moléculas rápidas y abundantes"
+    ],
+    "correcta": 0,
+    "explicacion": "La anchura depende de propiedades físicas como tamaño y dinámica molecular; no solo de concentración."
   }
 ]

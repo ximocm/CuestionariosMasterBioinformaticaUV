@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "Demasiada depleción o mala captura puede sesgar el transcriptoma."
+  },
+  {
+    "id": 23,
+    "enunciado": "Un protocolo de scRNA-Seq bacteriano basado en oligo(dT) falla con señal muy baja. La causa más probable es:",
+    "opciones": [
+      "El mRNA bacteriano no suele tener cola poliA útil para captura",
+      "Las bacterias no producen mRNA",
+      "El rRNA bacteriano es siempre minoritario",
+      "Las células bacterianas no pueden lisarse"
+    ],
+    "correcta": 0,
+    "explicacion": "La ausencia de poliA obliga a usar cebadores aleatorios, sondas específicas u otras estrategias."
+  },
+  {
+    "id": 24,
+    "enunciado": "En una comunidad bacteriana mixta, una especie desaparece tras el protocolo single-cell. Antes de concluir que estaba inactiva, habría que considerar:",
+    "opciones": [
+      "Sesgo de lisis, permeabilización o captura específico de especie",
+      "Que single-cell siempre mide todas las especies por igual",
+      "Que la ausencia de señal equivale a ausencia absoluta de células",
+      "Que el rRNA eliminado demuestra que no había mRNA"
+    ],
+    "correcta": 0,
+    "explicacion": "Las paredes celulares y eficiencias de captura varían entre bacterias, generando sesgos taxonómicos."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un buen control para evaluar sesgos en scRNA-Seq microbiana sería:",
+    "opciones": [
+      "Una mezcla conocida de cultivos puros o especies de referencia",
+      "Solo una muestra ambiental sin metadatos",
+      "Eliminar controles negativos para ahorrar lecturas",
+      "Validar únicamente con t-SNE"
+    ],
+    "correcta": 0,
+    "explicacion": "Las mezclas conocidas permiten detectar pérdidas o sobre-representación de especies durante el protocolo."
   }
 ]

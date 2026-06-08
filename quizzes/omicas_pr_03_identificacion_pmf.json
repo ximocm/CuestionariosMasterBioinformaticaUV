@@ -314,5 +314,101 @@
     "explicacion": "En esta variante sólo aparece un péptido exclusivo de la proteína A; los demás también son compatibles con B.",
     "imagen": "../assets/pdf-page-03-image-2.png",
     "imagenAlt": "Esquema alternativo de péptidos asignados a proteínas A y B"
+  },
+  {
+    "id": 27,
+    "enunciado": "En una PMF de una muestra humana no obtenemos ningún hit positivo, aunque el espectro MS es de buena calidad. La explicación más probable es:",
+    "opciones": [
+      "El spot o banda contiene una mezcla de proteínas",
+      "No se fijó la taxonomía humana al iniciar la búsqueda",
+      "La muestra no procede necesariamente de una electroforesis 2D",
+      "La proteína humana no está en ninguna base de datos"
+    ],
+    "correcta": 0,
+    "explicacion": "En humano la base de datos suele ser suficiente; PMF falla especialmente cuando la huella no corresponde a una proteína dominante."
+  },
+  {
+    "id": 28,
+    "enunciado": "En una identificación de un extracto celular no aparece ningún péptido con cisteína. Si la muestra fue reducida y alquilada, la causa más probable es:",
+    "opciones": [
+      "La muestra realmente no contiene péptidos con cisteína",
+      "Los péptidos con cisteína nunca se observan por MS",
+      "No se indicó la modificación de cisteínas en el motor de búsqueda",
+      "Las cisteínas generan siempre artefactos que impiden cualquier identificación"
+    ],
+    "correcta": 2,
+    "explicacion": "La alquilación desplaza la masa de los péptidos con Cys; si no se declara como modificación fija o variable, el buscador no los asigna."
+  },
+  {
+    "id": 29,
+    "enunciado": "Si durante el procesamiento se ha usado acrilamida en lugar de iodoacetamida para bloquear cisteínas, ¿podemos identificar proteínas?",
+    "opciones": [
+      "No, solo la iodoacetamida genera modificaciones compatibles con MS",
+      "No, porque cualquier cambio de masa impide la búsqueda",
+      "Sí, si se indica al motor de búsqueda la modificación de masa correspondiente",
+      "Sí, pero únicamente en identificación por huella peptídica"
+    ],
+    "correcta": 2,
+    "explicacion": "El problema no es usar otro alquilante, sino modelar correctamente el cambio de masa que introduce."
+  },
+  {
+    "id": 30,
+    "enunciado": "En una identificación por huella peptídica enviada a Mascot, el dato de entrada correcto es:",
+    "opciones": [
+      "Un espectro MS completo en formato de imagen",
+      "Una lista de picos de un espectro MS",
+      "Un espectro MS/MS de fragmentación",
+      "Una lista de picos de un espectro MS/MS"
+    ],
+    "correcta": 1,
+    "explicacion": "PMF compara masas de péptidos intactos, normalmente una peak list centroide, no espectros de fragmentación."
+  },
+  {
+    "id": 31,
+    "enunciado": "Una base de datos decoy es:",
+    "opciones": [
+      "Una base de proteínas traducida desde DNA genómico sin anotar",
+      "Una base filtrada para conservar solo proteínas de un organismo",
+      "Una base a la que se añaden contaminantes frecuentes de laboratorio",
+      "Una base con secuencias ficticias, invertidas o aleatorizadas"
+    ],
+    "correcta": 3,
+    "explicacion": "Las secuencias decoy permiten estimar matches esperables por azar y controlar el FDR."
+  },
+  {
+    "id": 32,
+    "enunciado": "En una identificación por espectros MS/MS, la información mínima que se usa para buscar un péptido incluye:",
+    "opciones": [
+      "La m/z y carga del precursor junto con la lista de picos de fragmentación",
+      "Solo la masa del precursor y el tiempo de retención",
+      "Solo la lista de picos de fragmentación, sin precursor",
+      "La imagen del gel y la masa molecular aparente"
+    ],
+    "correcta": 0,
+    "explicacion": "El precursor restringe candidatos y el patrón de fragmentos permite evaluar qué secuencia explica el espectro."
+  },
+  {
+    "id": 33,
+    "enunciado": "El objetivo de la secuenciación de novo es:",
+    "opciones": [
+      "Interpretar un espectro de fragmentación para deducir la secuencia de un péptido",
+      "Identificar el péptido únicamente por coincidencia exacta en una base de datos",
+      "Combinar espectrometría de masas con secuenciación de Edman",
+      "Generar el espectro teórico a partir de una secuencia ya conocida"
+    ],
+    "correcta": 0,
+    "explicacion": "La secuencia se infiere desde diferencias de masa entre fragmentos, sin depender primero de que el péptido esté en la base de datos."
+  },
+  {
+    "id": 34,
+    "enunciado": "Si varios péptidos identificados son compartidos por dos proteínas homólogas y solo una tiene un péptido exclusivo, la inferencia correcta es:",
+    "opciones": [
+      "Ambas proteínas quedan demostradas con la misma certeza",
+      "Solo puede afirmarse con seguridad la proteína que tiene el péptido exclusivo",
+      "La proteína sin péptido exclusivo queda demostrada por parsimonia",
+      "Ninguna proteína puede aceptarse aunque haya péptidos exclusivos"
+    ],
+    "correcta": 1,
+    "explicacion": "Los péptidos compartidos no distinguen isoformas u homólogos; los péptidos proteotípicos son los que resuelven la asignación."
   }
 ]

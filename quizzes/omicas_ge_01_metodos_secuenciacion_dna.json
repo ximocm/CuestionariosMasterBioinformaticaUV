@@ -358,5 +358,53 @@
     ],
     "correcta": 1,
     "explicacion": "No existe una plataforma universalmente óptima."
+  },
+  {
+    "id": 31,
+    "enunciado": "Para cerrar un genoma bacteriano con muchas repeticiones largas, la elección más razonable entre estas sería:",
+    "opciones": [
+      "Solo lecturas Illumina muy cortas, porque su bajo error resuelve repeticiones",
+      "Lecturas largas PacBio/ONT, idealmente corregidas o combinadas con lecturas precisas",
+      "Sanger de un único fragmento aleatorio para representar todo el genoma",
+      "Un SNP chip, porque detecta variantes sin ensamblar"
+    ],
+    "correcta": 1,
+    "explicacion": "Las lecturas largas atraviesan repeticiones y conectan regiones; la precisión puede mejorarse con consenso o estrategia híbrida."
+  },
+  {
+    "id": 32,
+    "enunciado": "Una base con calidad Q30 implica aproximadamente:",
+    "opciones": [
+      "1 error cada 10 bases",
+      "1 error cada 100 bases",
+      "1 error cada 1000 bases",
+      "30 errores por millón de bases"
+    ],
+    "correcta": 2,
+    "explicacion": "Q = -10 log10(Perror); Q30 corresponde a Perror = 0,001."
+  },
+  {
+    "id": 33,
+    "enunciado": "Si varias muestras se secuencian juntas en una misma carrera, los índices sirven para:",
+    "opciones": [
+      "Aumentar la longitud real de cada lectura",
+      "Separar bioinformáticamente las lecturas de cada muestra tras la secuenciación",
+      "Corregir automáticamente todos los errores de PCR",
+      "Evitar que haga falta ligar adaptadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Los índices son códigos de muestra; permiten multiplexar sin perder el origen de cada lectura."
+  },
+  {
+    "id": 34,
+    "enunciado": "Un diseño que busque SNPs puntuales en muchas muestras humanas con bajo coste por base suele favorecer:",
+    "opciones": [
+      "Lecturas cortas de alto rendimiento y buena exactitud",
+      "Una única lectura larga por cromosoma sin cobertura",
+      "MALDI-TOF, porque separa moléculas por masa/carga",
+      "RNA-Seq sin genoma de referencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Para variantes puntuales interesa profundidad, exactitud y coste; no siempre hace falta leer moléculas muy largas."
   }
 ]

@@ -459,7 +459,7 @@
   },
   {
     "id": 39,
-    "enunciado": "La masa del peptido correspondiente al ion del pico de la izquierda, con m/z 334,34 y carga 3+, es:",
+    "enunciado": "La masa del péptido correspondiente al ion del pico de la izquierda, con m/z 334,34 y carga 3+, es:",
     "opciones": [
       "334.34 Da",
       "668.60 Da",
@@ -495,7 +495,7 @@
       "Porque cada compuesto contiene proporciones isotópicas no comparables"
     ],
     "correcta": 1,
-    "explicacion": "La separacion entre picos isotopicos en m/z depende de la carga: a mayor carga, menor separacion.",
+    "explicacion": "La separación entre picos isotópicos en m/z depende de la carga: a mayor carga, menor separación.",
     "imagen": "../assets/pdf-page-05-image-1.png",
     "imagenAlt": "Espectros de masas de los compuestos A y B"
   },
@@ -523,7 +523,7 @@
       "Ninguno de ellos"
     ],
     "correcta": 0,
-    "explicacion": "En peptidos, el pico monoisotopico corresponde al isotopologo de menor masa observable.",
+    "explicacion": "En péptidos, el pico monoisotópico corresponde al isotopólogo de menor masa observable.",
     "imagen": "../assets/pdf-page-09-image-1.png",
     "imagenAlt": "Distribución isotópica de un péptido"
   },
@@ -537,7 +537,7 @@
       "Ninguno de ellos es un cálculo ponderado"
     ],
     "correcta": 3,
-    "explicacion": "La masa promedio es un calculo ponderado por abundancias isotopicas, no necesariamente coincide con un pico concreto.",
+    "explicacion": "La masa promedio es un cálculo ponderado por abundancias isotópicas, no necesariamente coincide con un pico concreto.",
     "imagen": "../assets/pdf-page-09-image-1.png",
     "imagenAlt": "Distribución isotópica de un péptido"
   },
@@ -551,7 +551,7 @@
       "No puede determinarse"
     ],
     "correcta": 2,
-    "explicacion": "La separacion isotopica de aproximadamente 0,33 m/z indica una carga 3+.",
+    "explicacion": "La separación isotópica de aproximadamente 0,33 m/z indica una carga 3+.",
     "imagen": "../assets/pdf-page-09-image-1.png",
     "imagenAlt": "Distribución isotópica de un péptido"
   },
@@ -565,8 +565,272 @@
       "No puede determinarse"
     ],
     "correcta": 1,
-    "explicacion": "Con carga 3+, la masa del peptido se obtiene multiplicando el m/z corregido por la carga, dando aproximadamente 3500 Da.",
+    "explicacion": "Con carga 3+, la masa del péptido se obtiene multiplicando el m/z corregido por la carga, dando aproximadamente 3500 Da.",
     "imagen": "../assets/pdf-page-09-image-1.png",
     "imagenAlt": "Distribución isotópica de un péptido"
+  },
+  {
+    "id": 47,
+    "enunciado": "La ortogonalidad en un método de separación se refiere a:",
+    "opciones": [
+      "La compatibilidad química entre dos etapas de preparación de muestra",
+      "La combinación de etapas de separación basadas en criterios independientes",
+      "La separación por pI seguida necesariamente de una separación por masa molecular",
+      "La mezcla de una etapa cromatográfica y otra electroforética, aunque separen por el mismo criterio"
+    ],
+    "correcta": 1,
+    "explicacion": "Lo importante no es el nombre de las técnicas, sino que el segundo criterio aporte información independiente del primero."
+  },
+  {
+    "id": 48,
+    "enunciado": "En la preparación de muestras para espectrometría de masas, un protocolo completo suele incluir:",
+    "opciones": [
+      "Precipitación o concentración de proteínas si la muestra está diluida",
+      "Reducción y alquilación de cisteínas antes de interpretar masas",
+      "Desalado o cambio de medio para retirar contaminantes incompatibles",
+      "Todas las anteriores"
+    ],
+    "correcta": 3,
+    "explicacion": "El examen mezcla tres pasos reales de preparación: concentrar, bloquear tioles y dejar la muestra en un medio compatible con MS."
+  },
+  {
+    "id": 49,
+    "enunciado": "Si durante la preparación de muestra hace falta cambiar el medio, el método más habitual es:",
+    "opciones": [
+      "Precipitación de proteínas como paso universal de intercambio",
+      "Microdiálisis, porque conserva siempre todo el material",
+      "Sistemas de filtración en membrana",
+      "Microcolumnas de afinidad frente a cada proteína"
+    ],
+    "correcta": 2,
+    "explicacion": "La filtración en membrana permite retirar sales o cambiar tampón con pérdidas razonables en flujos proteómicos habituales."
+  },
+  {
+    "id": 50,
+    "enunciado": "En el isoelectroenfoque de una electroforesis bidimensional:",
+    "opciones": [
+      "Conviene preservar la estructura nativa de todas las proteínas",
+      "Se usa SDS como detergente principal de la primera dimensión",
+      "Se mantiene el gradiente de pH con alta concentración de sales",
+      "Se añade DTT para evitar puentes disulfuro durante la separación por pI"
+    ],
+    "correcta": 3,
+    "explicacion": "En la primera dimensión interesa separar por pI en condiciones compatibles con el gradiente; el SDS pertenece a la segunda dimensión."
+  },
+  {
+    "id": 51,
+    "enunciado": "Una característica clave de los sistemas de nanoHPLC usados antes de MS es que:",
+    "opciones": [
+      "Trabajan a presiones más altas que cualquier HPLC convencional",
+      "Garantizan flujos más estables por usar solo una bomba",
+      "Combinan un flujo alto de carga/lavado con un flujo bajo hacia la columna analítica",
+      "Se denominan nanoHPLC porque el instrumento completo tiene tamaño nanométrico"
+    ],
+    "correcta": 2,
+    "explicacion": "La precolumna conecta el tramo de carga a mayor flujo con el análisis a 100-300 nL/min, que mejora la sensibilidad en ESI."
+  },
+  {
+    "id": 52,
+    "enunciado": "En la ionización MALDI:",
+    "opciones": [
+      "La muestra se dispersa por nebulización desde un capilar cargado",
+      "Se usan matrices con cromóforos capaces de absorber la energía de un láser",
+      "La muestra debe estar en un tampón de alta fuerza iónica",
+      "Solo pueden ionizarse moléculas de bajo peso molecular"
+    ],
+    "correcta": 1,
+    "explicacion": "La matriz absorbe el pulso láser y transfiere energía al analito para desorberlo e ionizarlo."
+  },
+  {
+    "id": 53,
+    "enunciado": "Un cuadrupolo, en un espectrómetro de masas, es:",
+    "opciones": [
+      "Un analizador o filtro de masas",
+      "Un método de ionización por láser",
+      "Una cámara de nebulización de electrospray",
+      "Un tipo de análisis estadístico de espectros"
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadrupolo deja pasar iones con una relación m/z compatible con los voltajes y radiofrecuencia aplicados."
+  },
+  {
+    "id": 54,
+    "enunciado": "Si la exactitud de masa del instrumento es 10 ppm, el error máximo para un péptido de m/z 1000 será:",
+    "opciones": [
+      "0,0001",
+      "0,001",
+      "0,01",
+      "0,1"
+    ],
+    "correcta": 2,
+    "explicacion": "10 ppm equivale a 10 x 10^-6; multiplicado por 1000 da un error de 0,01 unidades de m/z."
+  },
+  {
+    "id": 55,
+    "enunciado": "Un experimento de espectrometría de masas en tándem implica:",
+    "opciones": [
+      "Cuantificar proteínas con dos isótopos estables sin fragmentar péptidos",
+      "Fragmentar un ion precursor para obtener información de secuencia",
+      "Secuenciar péptidos por degradación de Edman dentro del espectrómetro",
+      "Medir solo la masa intacta de la proteína completa"
+    ],
+    "correcta": 1,
+    "explicacion": "MS/MS selecciona un precursor, lo fragmenta y analiza los fragmentos para inferir o confirmar la secuencia peptídica."
+  },
+  {
+    "id": 56,
+    "enunciado": "Los iones de la serie y son:",
+    "opciones": [
+      "Fragmentos C-terminales producidos al romper un péptido",
+      "Fragmentos N-terminales producidos al romper un péptido",
+      "Fragmentos doblemente cargados independientemente de su extremo",
+      "Fragmentos triplemente cargados independientemente de su extremo"
+    ],
+    "correcta": 0,
+    "explicacion": "En la nomenclatura clásica, los fragmentos N-terminales son a/b/c y los C-terminales son x/y/z."
+  },
+  {
+    "id": 57,
+    "enunciado": "En secuenciación de novo por MS/MS se pretende:",
+    "opciones": [
+      "Deducir la secuencia de un péptido a partir de su espectro de fragmentación",
+      "Buscar una lista de picos MS1 contra digestiones teóricas de proteínas",
+      "Obtener la secuencia de una proteína completa a partir de la masa de sus péptidos",
+      "Usar Edman para validar cada fragmento observado en el espectrómetro"
+    ],
+    "correcta": 0,
+    "explicacion": "Las diferencias de masa entre fragmentos consecutivos se interpretan como residuos de aminoácidos, con ambigüedades como Leu/Ile."
+  },
+  {
+    "id": 58,
+    "enunciado": "En LC-MS/MS con adquisición dependiente de datos (DDA):",
+    "opciones": [
+      "Se obtiene información de secuencia de todos los péptidos detectados",
+      "Se obtiene información de m/z de los péptidos detectados en el espectro MS1",
+      "Se obtiene directamente la longitud de todos los péptidos",
+      "Todas las opciones son correctas"
+    ],
+    "correcta": 1,
+    "explicacion": "El MS1 registra los iones que llegan; solo una selección, normalmente los más intensos y con carga adecuada, pasa a MS/MS."
+  },
+  {
+    "id": 59,
+    "enunciado": "¿Qué combinación de métodos es más ortogonal?",
+    "opciones": [
+      "Isoelectroenfoque e intercambio iónico",
+      "Isoelectroenfoque y filtración en gel",
+      "Fase reversa a pH básico y fase reversa a pH ácido",
+      "Todas por igual"
+    ],
+    "correcta": 1,
+    "explicacion": "pI y tamaño/forma son criterios más independientes que dos separaciones basadas en carga o en interacciones hidrofóbicas similares."
+  },
+  {
+    "id": 60,
+    "enunciado": "Si ya hemos digerido un extracto celular antes del análisis por MS, ya no tiene sentido aplicar:",
+    "opciones": [
+      "Electroforesis 2D de proteínas intactas seguida de identificación por PMF del spot",
+      "Cromatografía bidimensional de péptidos y SRM/MRM",
+      "Isoelectroenfoque de péptidos seguido de LC-MS/MS",
+      "Ninguna de ellas; todas requieren obligatoriamente proteínas intactas"
+    ],
+    "correcta": 0,
+    "explicacion": "La 2DE clásica separa proteínas antes de recortar spots; si la muestra ya son péptidos, ese flujo experimental se ha perdido."
+  },
+  {
+    "id": 61,
+    "enunciado": "Sobre los sistemas de nanoHPLC, la afirmación más correcta es:",
+    "opciones": [
+      "Se denominan así por el pequeño tamaño del equipo",
+      "Solo pueden usarse con moléculas pequeñas como péptidos",
+      "Solo permiten inyectar nanolitros de muestra",
+      "Proporcionan flujos muy bajos hacia el electrospray"
+    ],
+    "correcta": 3,
+    "explicacion": "El rasgo funcional es el caudal bajo, no el tamaño físico del equipo ni una restricción absoluta del volumen inyectado."
+  },
+  {
+    "id": 62,
+    "enunciado": "El término MALDI se refiere a:",
+    "opciones": [
+      "Un instrumento completo",
+      "Un tipo de ionización",
+      "Un analizador de masas",
+      "Un detector de iones"
+    ],
+    "correcta": 1,
+    "explicacion": "MALDI describe la desorción/ionización asistida por matriz y láser; puede acoplarse a analizadores como TOF."
+  },
+  {
+    "id": 63,
+    "enunciado": "Un analizador de tiempo de vuelo (TOF) separa iones según:",
+    "opciones": [
+      "Su relación masa/carga, a partir del tiempo que tardan en llegar al detector",
+      "Su capacidad de absorber energía de un láser",
+      "La afinidad del péptido por una matriz orgánica",
+      "La intensidad de los iones reporteros generados en MS/MS"
+    ],
+    "correcta": 0,
+    "explicacion": "En un TOF, los iones acelerados recorren el tubo con velocidades que dependen de su m/z."
+  },
+  {
+    "id": 64,
+    "enunciado": "En la proteómica bottom-up vista en clase:",
+    "opciones": [
+      "La MS analiza proteínas completas como unidad principal",
+      "Siempre se digiere antes de cualquier fraccionamiento",
+      "La MS se aplica a péptidos generados por digestión proteica",
+      "La MS solo se usa para proteínas intactas"
+    ],
+    "correcta": 2,
+    "explicacion": "Puede haber fraccionamiento a nivel de proteína o de péptido, pero la lectura MS/MS final se basa en péptidos."
+  },
+  {
+    "id": 65,
+    "enunciado": "Para analizar una muestra por electrospray (ESI), la muestra debe:",
+    "opciones": [
+      "Mezclarse con una matriz cristalina",
+      "Ser volátil antes de entrar en el capilar",
+      "Estar en disolución",
+      "Mantenerse en un medio de alta fuerza iónica"
+    ],
+    "correcta": 2,
+    "explicacion": "ESI forma gotitas cargadas desde una solución; las sales altas suelen perjudicar la ionización."
+  },
+  {
+    "id": 66,
+    "enunciado": "La precisión de un instrumento describe:",
+    "opciones": [
+      "La proximidad entre el valor medido y el valor real",
+      "La capacidad de discriminar dos masas muy próximas",
+      "La capacidad de detectar compuestos de muy baja concentración",
+      "La reproducibilidad entre valores de varias medidas"
+    ],
+    "correcta": 3,
+    "explicacion": "Exactitud es cercanía al valor real; precisión es concordancia entre medidas repetidas."
+  },
+  {
+    "id": 67,
+    "enunciado": "El espectro de fragmentación de un péptido es:",
+    "opciones": [
+      "La fragmentación de un espectro de masas para verlo con más detalle",
+      "Un espectro de masas de los fragmentos generados en la cámara de colisión",
+      "El espectro de cada fragmento producido por tratamiento químico externo",
+      "La lista de masas intactas obtenida antes de seleccionar precursores"
+    ],
+    "correcta": 1,
+    "explicacion": "Tras seleccionar un precursor, la cámara de colisión genera fragmentos que se miden como un espectro MS/MS."
+  },
+  {
+    "id": 68,
+    "enunciado": "En LC-MS/MS con adquisición independiente de datos (DIA):",
+    "opciones": [
+      "Se fragmentan los péptidos de dos en dos",
+      "No se fragmentan péptidos",
+      "Se fragmentan ventanas de m/z que pueden contener un número variable de péptidos",
+      "Se fragmentan todos los péptidos individualmente, uno por espectro"
+    ],
+    "correcta": 2,
+    "explicacion": "DIA no selecciona un único precursor por evento; divide el rango de m/z en ventanas y fragmenta todo lo que cae en cada una."
   }
 ]

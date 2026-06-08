@@ -262,5 +262,41 @@
     ],
     "correcta": 1,
     "explicacion": "Su tamaño pequeño permite muchísimas copias."
+  },
+  {
+    "id": 23,
+    "enunciado": "En una muestra tratada con DNasa desaparece gran parte de la señal de un gen intrónico. La interpretación más probable es:",
+    "opciones": [
+      "La señal inicial incluía contaminación de DNA genómico",
+      "El gen se apagó biológicamente durante la digestión",
+      "La DNasa degrada selectivamente mRNA poliadenilado",
+      "El intrón demuestra traducción activa de la proteína"
+    ],
+    "correcta": 0,
+    "explicacion": "La señal intrónica puede delatar DNA residual; por eso el tratamiento con DNasa y controles son críticos."
+  },
+  {
+    "id": 24,
+    "enunciado": "Para estudiar transcriptoma bacteriano total, una captura basada solo en oligo(dT) sería problemática porque:",
+    "opciones": [
+      "El mRNA bacteriano normalmente no tiene cola poliA estable",
+      "El rRNA bacteriano no puede eliminarse de ninguna forma",
+      "Los genes bacterianos no se transcriben a RNA",
+      "La transcriptasa inversa solo funciona con RNAs eucariotas"
+    ],
+    "correcta": 0,
+    "explicacion": "En procariotas se necesitan estrategias distintas a la selección poliA típica de mRNA eucariota."
+  },
+  {
+    "id": 25,
+    "enunciado": "Un aumento de RNA naciente sin aumento de mRNA maduro puede indicar:",
+    "opciones": [
+      "Activación transcripcional reciente o regulación durante procesamiento/degradación",
+      "Que la proteína final aumenta necesariamente en la misma proporción",
+      "Que el gen no se está transcribiendo",
+      "Que la muestra contiene solo rRNA"
+    ],
+    "correcta": 0,
+    "explicacion": "Distinguir RNA naciente y maduro ayuda a separar transcripción, procesamiento y estabilidad."
   }
 ]

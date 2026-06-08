@@ -298,5 +298,41 @@
     ],
     "correcta": 0,
     "explicacion": "Cada capa añade información funcional."
+  },
+  {
+    "id": 26,
+    "enunciado": "Tras bisulfito, una citosina que se lee como C suele interpretarse como:",
+    "opciones": [
+      "Citosina no metilada convertida a uracilo",
+      "Citosina protegida frente a conversión, compatible con metilación",
+      "Adenina metilada detectada por fluorescencia",
+      "Histona acetilada en una región abierta"
+    ],
+    "correcta": 1,
+    "explicacion": "El bisulfito convierte C no metiladas; las protegidas permanecen como C tras PCR/secuenciación."
+  },
+  {
+    "id": 27,
+    "enunciado": "Un pico ATAC-Seq en un promotor indica principalmente:",
+    "opciones": [
+      "Cromatina accesible, no necesariamente aumento de mRNA por sí solo",
+      "Metilación completa de todas las CpG del promotor",
+      "Unión demostrada de un factor de transcripción concreto",
+      "Abundancia proteica de la enzima regulada"
+    ],
+    "correcta": 0,
+    "explicacion": "ATAC-Seq mide accesibilidad; para función reguladora conviene integrar expresión, motivos, ChIP u otras evidencias."
+  },
+  {
+    "id": 28,
+    "enunciado": "En un estudio multiómico, lo ideal para relacionar metilación, expresión y fenotipo es:",
+    "opciones": [
+      "Usar capas de estudios distintos aunque cambien lotes y poblaciones",
+      "Medir capas en las mismas muestras o en muestras cuidadosamente emparejadas",
+      "Analizar cada capa sin metadatos para evitar sesgos",
+      "Concluir causalidad si dos capas tienen correlación alta"
+    ],
+    "correcta": 1,
+    "explicacion": "La integración es más interpretable cuando las capas comparten muestra, condición y metadatos controlados."
   }
 ]

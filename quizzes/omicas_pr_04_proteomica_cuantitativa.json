@@ -441,7 +441,7 @@
       "Las dos isoformas cambian de manera similar"
     ],
     "correcta": 0,
-    "explicacion": "En SILAC se comparan intensidades de pares ligero/pesado del mismo peptido; en el espectro, el cambio observado corresponde a la isoforma A.",
+    "explicacion": "En SILAC se comparan intensidades de pares ligero/pesado del mismo péptido; en el espectro, el cambio observado corresponde a la isoforma A.",
     "imagen": "../assets/pdf-page-07-image-1.png",
     "imagenAlt": "Espectro SILAC de dos isoformas"
   },
@@ -455,8 +455,188 @@
       "No podemos saber la abundancia relativa de las isoformas a partir del espectro"
     ],
     "correcta": 3,
-    "explicacion": "Como los peptidos de A y B son distintos, el espectro no permite comparar directamente la abundancia basal relativa de ambas isoformas.",
+    "explicacion": "Como los péptidos de A y B son distintos, el espectro no permite comparar directamente la abundancia basal relativa de ambas isoformas.",
     "imagen": "../assets/pdf-page-07-image-1.png",
     "imagenAlt": "Espectro SILAC de dos isoformas"
+  },
+  {
+    "id": 39,
+    "enunciado": "Los marcadores fluorescentes usados en estudios DIGE deben ser:",
+    "opciones": [
+      "Fotoestables",
+      "Poco sensibles a cambios de pH",
+      "Equilibrados en carga y masa para no desplazar diferencialmente las proteínas",
+      "Todas las anteriores"
+    ],
+    "correcta": 3,
+    "explicacion": "En DIGE interesa que la etiqueta mida abundancia sin introducir diferencias artificiales de migración o señal."
+  },
+  {
+    "id": 40,
+    "enunciado": "Indica la frase falsa sobre SILAC:",
+    "opciones": [
+      "Es ideal para biopsias clínicas por su reproducibilidad y exactitud",
+      "La cuantificación puede hacerse a partir de espectros de masas",
+      "La cuantificación puede hacerse integrando picos cromatográficos de cada péptido",
+      "En principio se puede usar un aminoácido marcado que se incorpore a las proteínas"
+    ],
+    "correcta": 0,
+    "explicacion": "SILAC requiere marcaje metabólico en cultivo; una biopsia ya formada no incorpora de forma controlada los aminoácidos pesados."
+  },
+  {
+    "id": 41,
+    "enunciado": "La cuantificación mediante iTRAQ/TMT se obtiene principalmente de:",
+    "opciones": [
+      "La masa intacta de proteínas completas",
+      "La ausencia de marcaje en las muestras",
+      "La intensidad de los iones reporteros en MS/MS",
+      "La intensidad del spot antes de la digestión"
+    ],
+    "correcta": 2,
+    "explicacion": "Las etiquetas son isobáricas en MS1; la información cuantitativa aparece al fragmentarlas y liberar reporteros de masas distintas."
+  },
+  {
+    "id": 42,
+    "enunciado": "En cuantificación label-free basada en LC-MS/MS, lo correcto es:",
+    "opciones": [
+      "Cuantificar antes de identificar, porque la identidad no afecta a la integración",
+      "Identificar péptidos y luego asociar sus XICs o recuentos a proteínas",
+      "Prescindir siempre de identificación si los picos son reproducibles",
+      "Mezclar todas las muestras antes de la carrera para eliminar variabilidad"
+    ],
+    "correcta": 1,
+    "explicacion": "La señal cuantitativa se interpreta cuando sabemos qué péptido o proteína representa; en label-free las muestras se corren por separado."
+  },
+  {
+    "id": 43,
+    "enunciado": "En métodos label-free se cuantifican:",
+    "opciones": [
+      "Solo péptidos individuales, sin inferir proteínas",
+      "Solo proteínas completas, sin información peptídica",
+      "Péptidos y, por inferencia, proteínas",
+      "Únicamente proteínas con cobertura superior al 50 %"
+    ],
+    "correcta": 2,
+    "explicacion": "La medida primaria suele ser peptídica, pero se agrupa o resume para obtener abundancias de proteína."
+  },
+  {
+    "id": 44,
+    "enunciado": "Queremos descubrir proteínas inducidas por un fármaco en un cultivo celular. ¿Qué procedimiento NO sería adecuado como estrategia de descubrimiento global?",
+    "opciones": [
+      "SILAC",
+      "iTRAQ/TMT",
+      "DIGE",
+      "SRM/MRM"
+    ],
+    "correcta": 3,
+    "explicacion": "SRM/MRM es dirigido: exige conocer de antemano los péptidos diana. Sirve para validar o medir paneles, no para descubrir candidatos globales."
+  },
+  {
+    "id": 45,
+    "enunciado": "En un experimento de cuantificación por SRM/MRM se cuantifica usando:",
+    "opciones": [
+      "La intensidad de los fragmentos monitorizados en transiciones precursor-fragmento",
+      "La intensidad de iones reporteros isobáricos",
+      "La imagen del gel antes de recortar spots",
+      "Un espectro MS/MS completo adquirido para cada precursor"
+    ],
+    "correcta": 0,
+    "explicacion": "MRM no registra un espectro completo; monitoriza transiciones concretas y reconstruye sus perfiles cromatográficos."
+  },
+  {
+    "id": 46,
+    "enunciado": "Sobre SRM/MRM y SWATH, ¿qué afirmación NO es cierta?",
+    "opciones": [
+      "En ambos hay fragmentación de péptidos",
+      "En ambos se registran espectros completos de fragmentación para cada precursor individual",
+      "En ambos puede cuantificarse a partir de perfiles cromatográficos",
+      "Ambos usan espectrometría de masas en tándem"
+    ],
+    "correcta": 1,
+    "explicacion": "MRM monitoriza transiciones predefinidas; SWATH/DIA registra espectros por ventanas de m/z, no un espectro limpio de cada precursor individual."
+  },
+  {
+    "id": 47,
+    "enunciado": "Queremos estimar la estequiometría de un complejo multiproteico. La estrategia más razonable entre estas es:",
+    "opciones": [
+      "SILAC, porque compara condiciones de cultivo",
+      "iTRAQ/TMT, porque multiplexa muestras",
+      "Label-free basado en intensidad de señal",
+      "Ninguna, porque la MS no puede aproximar abundancias relativas"
+    ],
+    "correcta": 2,
+    "explicacion": "Para comparar proteínas distintas dentro del mismo complejo hacen falta aproximaciones de abundancia absoluta o pseudoabsoluta, como Top3/intensidad."
+  },
+  {
+    "id": 48,
+    "enunciado": "DIGE y SILAC correlacionan bien, pero un grupo de proteínas solo aparece diferencial en DIGE. La explicación más probable es:",
+    "opciones": [
+      "Un artefacto inevitable del gel",
+      "Una modificación postraduccional que cambia la migración del spot sin cambiar la abundancia total",
+      "Mayor sensibilidad universal de DIGE frente a SILAC",
+      "Que dos métodos distintos no deberían compararse"
+    ],
+    "correcta": 1,
+    "explicacion": "DIGE separa proteoformas; una fosforilación u otra PTM puede desplazar un spot aunque la proteína total no cambie en SILAC."
+  },
+  {
+    "id": 49,
+    "enunciado": "En biopsias de pacientes respondedores y no respondedores a un tratamiento, el método cuantitativo que NO podríamos usar directamente es:",
+    "opciones": [
+      "iTRAQ/TMT",
+      "SILAC",
+      "DIGE",
+      "Label-free"
+    ],
+    "correcta": 1,
+    "explicacion": "Las biopsias no pueden marcarse metabólicamente desde el inicio como un cultivo celular SILAC."
+  },
+  {
+    "id": 50,
+    "enunciado": "Queremos analizar cambios muy iniciales de un tratamiento, cuando esperamos PTMs más que cambios de expresión. Si interesa conservar información a nivel de proteína completa, usaríamos:",
+    "opciones": [
+      "iTRAQ/TMT",
+      "SILAC",
+      "SRM/MRM",
+      "DIGE"
+    ],
+    "correcta": 3,
+    "explicacion": "DIGE puede separar spots correspondientes a proteoformas modificadas; los enfoques bottom-up mezclan la información a nivel de péptidos."
+  },
+  {
+    "id": 51,
+    "enunciado": "Para determinar la vida media de proteínas en una línea celular, la estrategia cuantitativa más apropiada es:",
+    "opciones": [
+      "SILAC con cambio temporal de medio ligero/pesado",
+      "iTRAQ/TMT tras mezclar biopsias independientes",
+      "DIGE de un único gel sin seguimiento temporal",
+      "SRM/MRM sin marcaje metabólico ni serie temporal"
+    ],
+    "correcta": 0,
+    "explicacion": "El pulse-chase SILAC permite seguir incorporación y desaparición de etiquetas para estimar síntesis y degradación."
+  },
+  {
+    "id": 52,
+    "enunciado": "En un XIC de un péptido concreto se obtiene el perfil cromatográfico:",
+    "opciones": [
+      "Repitiendo un experimento independiente para cada péptido",
+      "Extrayendo la intensidad del rango m/z del péptido en los espectros MS a lo largo de la cromatografía",
+      "Usando solo espectros MS/MS en DDA, aunque el péptido se fragmente una vez",
+      "Especificando la masa antes del análisis para que el instrumento ignore el resto"
+    ],
+    "correcta": 1,
+    "explicacion": "En DDA label-free, el XIC se reconstruye desde MS1 a través del tiempo de retención."
+  },
+  {
+    "id": 53,
+    "enunciado": "Estamos estudiando un complejo multiproteico y queremos la abundancia relativa de cada proteína del complejo. Elegiríamos:",
+    "opciones": [
+      "SILAC, porque compara cada proteína consigo misma entre condiciones",
+      "iTRAQ/TMT, porque sus reporteros comparan muestras, no proteínas distintas",
+      "Label-free basado en intensidad de señal",
+      "Ninguno; solo puede medirse expresión diferencial"
+    ],
+    "correcta": 2,
+    "explicacion": "La pregunta exige comparar proteínas diferentes dentro de una muestra, por lo que encaja mejor con estimadores de abundancia por intensidad."
   }
 ]

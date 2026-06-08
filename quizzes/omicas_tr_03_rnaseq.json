@@ -310,5 +310,41 @@
     ],
     "correcta": 1,
     "explicacion": "Por eso se estudia RNA naciente."
+  },
+  {
+    "id": 27,
+    "enunciado": "En un RNA-Seq diferencial, tres alícuotas de la misma extracción secuenciadas por separado son:",
+    "opciones": [
+      "Réplicas biológicas suficientes para inferir variabilidad entre individuos",
+      "Réplicas técnicas que ayudan a medir variabilidad del proceso",
+      "Tres condiciones biológicas independientes",
+      "Controles negativos de contaminación por DNA"
+    ],
+    "correcta": 1,
+    "explicacion": "Las réplicas biológicas deben capturar variación entre cultivos, individuos o muestras independientes."
+  },
+  {
+    "id": 28,
+    "enunciado": "Para detectar cambios modestos en genes de baja expresión, lo más importante es:",
+    "opciones": [
+      "Reducir réplicas y concentrar todo el presupuesto en una muestra",
+      "Aumentar potencia con más réplicas y/o profundidad adecuada",
+      "Usar únicamente genes housekeeping como sustitutos",
+      "Filtrar todos los genes con conteos bajos antes de diseñar el experimento"
+    ],
+    "correcta": 1,
+    "explicacion": "Los genes poco expresados tienen más ruido relativo; requieren diseño con potencia suficiente."
+  },
+  {
+    "id": 29,
+    "enunciado": "En un diseño longitudinal donde se toman alícuotas sucesivas del mismo cultivo, un problema potencial es:",
+    "opciones": [
+      "Que las muestras dejan de estar temporalmente ordenadas",
+      "Que el muestreo modifica volumen, densidad o estado del cultivo",
+      "Que no puede medirse ningún cambio temporal",
+      "Que las alícuotas son automáticamente réplicas biológicas independientes"
+    ],
+    "correcta": 1,
+    "explicacion": "El propio muestreo puede introducir un efecto experimental que se confunda con la dinámica biológica."
   }
 ]
